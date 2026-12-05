@@ -204507,10 +204507,6 @@
     "track_id": "8117"
   },
   {
-    "individual_id": "Strong Bad",
-    "track_id": "8117"
-  },
-  {
     "individual_id": "David Roback",
     "track_id": "8118"
   },
@@ -257399,7 +257395,7 @@
     "individual_id": "Woody Goss"
   },
   {
-    "individual_id": "Strong Bad",
+    "individual_id": "Matt Chapman",
     "track_id": "13483"
   },
   {
@@ -272156,6 +272152,153 @@
     "track_id": "13832",
     "credits": [
       "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Matt Chapman",
+    "track_id": "13833",
+    "credits": [
+      "spoken vocals"
+    ]
+  },
+  {
+    "individual_id": "Steve Albini",
+    "track_id": "13833",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Robert Weston",
+    "track_id": "13833",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Todd Trainer",
+    "track_id": "13833",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Ken Nordine",
+    "track_id": "13833",
+    "credits": [
+      "spoken vocals"
+    ]
+  },
+  {
+    "individual_id": "Matt Chapman",
+    "track_id": "13834",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Christian Jacobs",
+    "track_id": "13834",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Chad Larson",
+    "track_id": "13834",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "James Briggs",
+    "track_id": "13834",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Ian Fowles",
+    "track_id": "13834",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Ricky Falomir",
+    "track_id": "13834",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Matt Chapman",
+    "track_id": "13835",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "J. Christopher Arrison",
+    "track_id": "13835",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Matt Sonnicksen",
+    "track_id": "13835",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Matt Chapman",
+    "track_id": "13836",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "J. Christopher Arrison",
+    "track_id": "13836",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Nick Niespodziani",
+    "track_id": "13836",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Matt Sonnicksen",
+    "track_id": "13836",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Eric Harlan Park",
+    "track_id": "13836",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Mark Cobb",
+    "track_id": "13836",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Peter Olson",
+    "track_id": "13836",
+    "credits": [
+      "bass"
     ]
   }
 ]
