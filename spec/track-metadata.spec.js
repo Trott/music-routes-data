@@ -1,3 +1,5 @@
+const { describe, it } = require("node:test");
+const assert = require("node:assert/strict");
 const fs = require("fs");
 const os = require("os");
 const path = require("path");
@@ -23,9 +25,15 @@ describe("track metadata", function () {
       it(`rejects sparse ${field} names of length ${names.length} on creation`, function () {
         const data = new Data();
         const entry = { ...track(), [field]: [{ names }] };
-        expect(() => validateTrack(entry)).toThrowError(new RegExp(field));
-        expect(data.create("tracks", entry).status).toBe(data.StatusEnum.ERROR);
-        expect(data.search({ collection: "tracks" }).results).toEqual([]);
+        assert.throws(() => validateTrack(entry), new RegExp(field));
+        assert.strictEqual(
+          data.create("tracks", entry).status,
+          data.StatusEnum.ERROR,
+        );
+        assert.deepStrictEqual(
+          data.search({ collection: "tracks" }).results,
+          [],
+        );
       });
     }
 
@@ -35,20 +43,25 @@ describe("track metadata", function () {
       );
       try {
         const data = new Data();
-        expect(data.create("tracks", track()).status).toBe(data.StatusEnum.OK);
-        expect(data.write(dir).status).toBe(data.StatusEnum.OK);
+        assert.strictEqual(
+          data.create("tracks", track()).status,
+          data.StatusEnum.OK,
+        );
+        assert.strictEqual(data.write(dir).status, data.StatusEnum.OK);
         const saved = fs.readFileSync(path.join(dir, "tracks.json"), "utf8");
         delete data.search({ collection: "tracks" }).results[0][field][0]
           .names[0];
-        expect(data.write(dir).status).toBe(data.StatusEnum.ERROR);
-        expect(fs.readFileSync(path.join(dir, "tracks.json"), "utf8")).toBe(
+        assert.strictEqual(data.write(dir).status, data.StatusEnum.ERROR);
+        assert.strictEqual(
+          fs.readFileSync(path.join(dir, "tracks.json"), "utf8"),
           saved,
         );
         const loaded = new Data();
-        expect(loaded.read(dir).status).toBe(loaded.StatusEnum.OK);
-        expect(loaded.search({ collection: "tracks" }).results).toEqual([
-          track(),
-        ]);
+        assert.strictEqual(loaded.read(dir).status, loaded.StatusEnum.OK);
+        assert.deepStrictEqual(
+          loaded.search({ collection: "tracks" }).results,
+          [track()],
+        );
       } finally {
         fs.rmSync(dir, { recursive: true, force: true });
       }
@@ -73,9 +86,15 @@ describe("track metadata", function () {
       it(`rejects ${field} = ${JSON.stringify(value)} without adding the track`, function () {
         const data = new Data();
         const entry = { ...track(), [field]: value };
-        expect(() => validateTrack(entry)).toThrowError(new RegExp(field));
-        expect(data.create("tracks", entry).status).toBe(data.StatusEnum.ERROR);
-        expect(data.search({ collection: "tracks" }).results).toEqual([]);
+        assert.throws(() => validateTrack(entry), new RegExp(field));
+        assert.strictEqual(
+          data.create("tracks", entry).status,
+          data.StatusEnum.ERROR,
+        );
+        assert.deepStrictEqual(
+          data.search({ collection: "tracks" }).results,
+          [],
+        );
       });
     }
   }
@@ -86,16 +105,19 @@ describe("track metadata", function () {
     );
     try {
       const data = new Data();
-      expect(data.create("tracks", track()).status).toBe(data.StatusEnum.OK);
-      expect(data.write(dir).status).toBe(data.StatusEnum.OK);
-      expect(fs.readdirSync(dir).sort()).toEqual([
+      assert.strictEqual(
+        data.create("tracks", track()).status,
+        data.StatusEnum.OK,
+      );
+      assert.strictEqual(data.write(dir).status, data.StatusEnum.OK);
+      assert.deepStrictEqual(fs.readdirSync(dir).sort(), [
         "individual_track.json",
         "individuals.json",
         "tracks.json",
       ]);
       const loaded = new Data();
-      expect(loaded.read(dir).status).toBe(loaded.StatusEnum.OK);
-      expect(loaded.search({ collection: "tracks" }).results).toEqual([
+      assert.strictEqual(loaded.read(dir).status, loaded.StatusEnum.OK);
+      assert.deepStrictEqual(loaded.search({ collection: "tracks" }).results, [
         track(),
       ]);
       // Direct JSON edits must be rejected on load, as used by bin/verify.
@@ -103,10 +125,10 @@ describe("track metadata", function () {
         path.join(dir, "tracks.json"),
         JSON.stringify([{ ...track(), artists: [] }]),
       );
-      expect(new Data().read(dir).status).toBe(data.StatusEnum.ERROR);
+      assert.strictEqual(new Data().read(dir).status, data.StatusEnum.ERROR);
       // Mutating a returned entry must not allow invalid metadata to be saved.
       loaded.search({ collection: "tracks" }).results[0].releases = [];
-      expect(loaded.write(dir).status).toBe(data.StatusEnum.ERROR);
+      assert.strictEqual(loaded.write(dir).status, data.StatusEnum.ERROR);
     } finally {
       fs.rmSync(dir, { recursive: true, force: true });
     }
@@ -114,6 +136,6 @@ describe("track metadata", function () {
 
   it("returns an error rather than throwing when a new entry has neither an ID nor names", function () {
     const data = new Data();
-    expect(data.create("tracks", {}).status).toBe(data.StatusEnum.ERROR);
+    assert.strictEqual(data.create("tracks", {}).status, data.StatusEnum.ERROR);
   });
 });

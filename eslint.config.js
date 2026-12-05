@@ -11,8 +11,4 @@ module.exports = [
     },
     rules: js.configs.recommended.rules,
   },
-  {
-    files: ["spec/**/*.js"],
-    languageOptions: { globals: globals.jasmine },
-  },
 ];
