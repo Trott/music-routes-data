@@ -3,20 +3,44 @@ on:
   push:
     branches:
       - main
+  workflow_dispatch:
 
 permissions:
-  id-token: write # Authenticate to npm using trusted publishing.
-  contents: write # Push release commits and tags.
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   release:
-    name: Release
+    name: Prepare release
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: write
+    outputs:
+      release_created: ${{ steps.release.outputs.release_created }}
+      sha: ${{ steps.release.outputs.sha }}
     steps:
-      - name: Checkout
+      - name: Release please
+        id: release
+        uses: googleapis/release-please-action@v4
+
+  publish:
+    name: Publish to npm
+    needs: release
+    if: needs.release.outputs.release_created == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write # Authenticate to npm using trusted publishing.
+    steps:
+      - name: Checkout released commit
         uses: actions/checkout@v7
         with:
-          fetch-depth: 0
+          ref: ${{ needs.release.outputs.sha }}
           persist-credentials: false
       - name: Setup Node.js
         uses: actions/setup-node@v7
@@ -24,7 +48,7 @@ jobs:
           node-version: lts/*
       - name: Install dependencies
         run: npm ci --ignore-scripts
-      - name: Release
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npx semantic-release
+      - name: Test
+        run: npm test
+      - name: Publish
+        run: npm publish
