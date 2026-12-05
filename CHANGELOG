@@ -1,3 +1,9 @@
+## [6.0.10](https://github.com/Trott/music-routes-data/compare/v6.0.9...v6.0.10) (2026-12-05)
+
+### Bug Fixes
+
+* add Cassandra Wilson ([9d0c0e8](https://github.com/Trott/music-routes-data/commit/9d0c0e8d16e15e48e0b6d16e6ee5b635e2dd0347))
+
 ## [6.0.9](https://github.com/Trott/music-routes-data/compare/v6.0.8...v6.0.9) (2026-12-05)
 
 ### Bug Fixes
