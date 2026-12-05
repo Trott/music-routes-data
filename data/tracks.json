@@ -276376,5 +276376,85 @@
         ]
       }
     ]
+  },
+  {
+    "_id": "13833",
+    "names": [
+      "Genuine Lulabelle"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Shellac"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Excellent Italian Greyhound"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13834",
+    "names": [
+      "Pink Pants!"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The Aquabats"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Hi-Five Soup!"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13835",
+    "names": [
+      "Trogdor"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Strong Bad"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Strong Bad Sings and Other Type Hits"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13836",
+    "names": [
+      "Because, It's Midnite"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Limozeen"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Strong Bad Sings and Other Type Hits"
+        ]
+      }
+    ]
   }
 ]
