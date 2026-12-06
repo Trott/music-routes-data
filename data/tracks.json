@@ -276941,5 +276941,105 @@
         ]
       }
     ]
+  },
+  {
+    "_id": "13858",
+    "names": [
+      "How Could I Survive"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Neverending White Lights"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Act I: Goodbye Friends of the Heavenly Bodies"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13859",
+    "names": [
+      "Invitation"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The High Violets"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "To Where You Are"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13860",
+    "names": [
+      "Talking At The Same Time"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Tom Waits"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bad As Me"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13861",
+    "names": [
+      "Hell Broke Luce"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Tom Waits"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bad As Me"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13862",
+    "names": [
+      "New Year's Eve"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Tom Waits"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bad As Me"
+        ]
+      }
+    ]
   }
 ]
