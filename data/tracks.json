@@ -276741,5 +276741,205 @@
         ]
       }
     ]
+  },
+  {
+    "_id": "13848",
+    "names": [
+      "Ballad 1"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Masabumi Kikuchi Trio"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Sunrise"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13849",
+    "names": [
+      "New Day"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Masabumi Kikuchi Trio"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Sunrise"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13850",
+    "names": [
+      "Short Stuff"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Masabumi Kikuchi Trio"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Sunrise"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13851",
+    "names": [
+      "So What Variations"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Masabumi Kikuchi Trio"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Sunrise"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13852",
+    "names": [
+      "Ballad 2"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Masabumi Kikuchi Trio"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Sunrise"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13853",
+    "names": [
+      "Sunrise"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Masabumi Kikuchi Trio"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Sunrise"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13854",
+    "names": [
+      "Sticks And Cymbals"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Masabumi Kikuchi Trio"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Sunrise"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13855",
+    "names": [
+      "End Of Day"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Masabumi Kikuchi Trio"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Sunrise"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13856",
+    "names": [
+      "Uptempo"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Masabumi Kikuchi Trio"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Sunrise"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13857",
+    "names": [
+      "Last Ballad"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Masabumi Kikuchi Trio"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Sunrise"
+        ]
+      }
+    ]
   }
 ]
