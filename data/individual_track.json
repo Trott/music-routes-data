@@ -274274,5 +274274,121 @@
     "credits": [
       "vocals"
     ]
+  },
+  {
+    "individual_id": "Micky Dolenz",
+    "track_id": "13897",
+    "credits": [
+      "lead vocals"
+    ]
+  },
+  {
+    "individual_id": "Jim Cox",
+    "track_id": "13897",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Michael Lloyd",
+    "track_id": "13897",
+    "credits": [
+      "synthesizer",
+      "background vocals"
+    ]
+  },
+  {
+    "individual_id": "Laurence Juber",
+    "track_id": "13897",
+    "credits": [
+      "electric guitar"
+    ]
+  },
+  {
+    "individual_id": "Dennis Belfield",
+    "track_id": "13897",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Dean Parks",
+    "track_id": "13897",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Paul Leim",
+    "track_id": "13897",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Peter Tork",
+    "track_id": "13897",
+    "credits": [
+      "background vocals"
+    ]
+  },
+  {
+    "individual_id": "Tommy James",
+    "track_id": "13898",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "T.O.N.E-z",
+    "track_id": "13898",
+    "credits": [
+      "rap"
+    ]
+  },
+  {
+    "individual_id": "Steve Van Zandt",
+    "track_id": "13898",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Michael Andrews",
+    "track_id": "13899",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Karl Denson",
+    "track_id": "13899",
+    "credits": [
+      "saxophone",
+      "flute",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Robert Walter",
+    "track_id": "13899",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Chris Stillwell",
+    "track_id": "13899",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Zak Najor",
+    "track_id": "13899",
+    "credits": [
+      "drums",
+      "percussion"
+    ]
   }
 ]
