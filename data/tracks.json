@@ -277686,5 +277686,85 @@
         ]
       }
     ]
+  },
+  {
+    "_id": "13893",
+    "names": [
+      "Born in Flames"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The Red Crayola"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Fanfare in the Garden"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13894",
+    "names": [
+      "Poison in the Well"
+    ],
+    "artists": [
+      {
+        "names": [
+          "William Bell"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "This Is Where I Live"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13895",
+    "names": [
+      "Paint Pastel Princess"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Silverchair"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Neon Ballroom"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13896",
+    "names": [
+      "A Life All Mine"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The Gathering"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Souvenirs"
+        ]
+      }
+    ]
   }
 ]
