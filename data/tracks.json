@@ -277041,5 +277041,545 @@
         ]
       }
     ]
+  },
+  {
+    "_id": "13863",
+    "names": [
+      "From Grace"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Judy Collins"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Strangers Again"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13864",
+    "names": [
+      "As This Moment Slips Away"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The Bad Plus"
+        ]
+      },
+      {
+        "names": [
+          "Joshua Redman"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Bad Plus Joshua Redman"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13865",
+    "names": [
+      "From Can to Can't"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Corey Taylor"
+        ]
+      },
+      {
+        "names": [
+          "Dave Grohl"
+        ]
+      },
+      {
+        "names": [
+          "Rick Nielsen"
+        ]
+      },
+      {
+        "names": [
+          "Scott Reeder"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Sound City - Real to Reel"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13866",
+    "names": [
+      "Miracle River"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Judy Collins"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Strangers Again"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13867",
+    "names": [
+      "Seventh World"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The Sleepers"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Sleepers"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13868",
+    "names": [
+      "Ride Along Sparks Nevada"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Eban Schletter"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "A Thrilling Adventure in Music"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13869",
+    "names": [
+      "Then Came You"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The Spinners"
+        ]
+      },
+      {
+        "names": [
+          "Dionne Warwick"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "New and Improved"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13870",
+    "names": [
+      "Cross Off"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mark Morton"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Anesthetic"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13871",
+    "names": [
+      "Books of Moses"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Lee \"Scratch\" Perry"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Revelation"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13872",
+    "names": [
+      "The Sinking Belle (Blue Sheep)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "SUNN O)))"
+        ]
+      },
+      {
+        "names": [
+          "Boris"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Altar"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13873",
+    "names": [
+      "Full Steam"
+    ],
+    "artists": [
+      {
+        "names": [
+          "David Gray"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Draw the Line"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13874",
+    "names": [
+      "Who'll Stop the Rain"
+    ],
+    "artists": [
+      {
+        "names": [
+          "John Fogerty"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Wrote a Song for Everyone"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13875",
+    "names": [
+      "Colony of Birchmen"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mastodon"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Blood Mountain"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13876",
+    "names": [
+      "Dirty Diana"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Michael Jackson"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bad"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13877",
+    "names": [
+      "Asteroid"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Killing Joke"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Killing Joke"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13878",
+    "names": [
+      "Meet on the Ledge"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Fairport Convention"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "What We Did on Our Holidays"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13879",
+    "names": [
+      "Don't Be Light"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Air"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "10 000 Hz Legend"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13880",
+    "names": [
+      "Milwaukee"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The Both"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Both"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13881",
+    "names": [
+      "Who's Making Love"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Johnnie Taylor"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Who's Making Love"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13882",
+    "names": [
+      "Povo que lavas no rio"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Amália Rodrigues"
+        ]
+      },
+      {
+        "names": [
+          "Don Byas"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Encontro"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13883",
+    "names": [
+      "I Got Rhythm"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Don Byas"
+        ]
+      },
+      {
+        "names": [
+          "Slam Stewart"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Smithsonian Collection of Classic Jazz"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13884",
+    "names": [
+      "Bobo on the Corner (Alternate Mix)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Beastie Boys"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The In Sound from Way Out!"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13885",
+    "names": [
+      "He'd Be a Diamond"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The Bevis Frond"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Live at the Great American Music Hall"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13886",
+    "names": [
+      "Come On with the \"Come On\""
+    ],
+    "artists": [
+      {
+        "names": [
+          "Cab Calloway and His Orchestra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "1940"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13887",
+    "names": [
+      "The Rich Man"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Roadrunner United"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The All-Star Sessions"
+        ]
+      }
+    ]
   }
 ]
