@@ -274743,5 +274743,125 @@
     "credits": [
       "drums"
     ]
+  },
+  {
+    "individual_id": "Perry Como",
+    "track_id": "13908",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Abraham Richman",
+    "track_id": "13908",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Eddie Bert",
+    "track_id": "13908",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Henry Rowland",
+    "track_id": "13908",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Danny Perri",
+    "track_id": "13908",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Tony Mottola",
+    "track_id": "13908",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Robert Haggart",
+    "track_id": "13908"
+  },
+  {
+    "individual_id": "Terry Snyder",
+    "track_id": "13908"
+  },
+  {
+    "individual_id": "Robert Rex Waller Jr.",
+    "track_id": "13909",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Chip Kinman",
+    "track_id": "13909",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Carla Olson",
+    "track_id": "13909",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Paul Marshall",
+    "track_id": "13909",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Rick Hemmert",
+    "track_id": "13909",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Robert Rex Waller Jr.",
+    "track_id": "13910",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Todd Wolfe",
+    "track_id": "13910",
+    "credits": [
+      "slide guitar"
+    ]
+  },
+  {
+    "individual_id": "Carla Olson",
+    "track_id": "13910",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Paul Marshall",
+    "track_id": "13910",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Rick Hemmert",
+    "track_id": "13910",
+    "credits": [
+      "drums"
+    ]
   }
 ]
