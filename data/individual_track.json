@@ -274390,5 +274390,171 @@
       "drums",
       "percussion"
     ]
+  },
+  {
+    "individual_id": "Adrian Reid",
+    "track_id": "13900",
+    "credits": [
+      "Wurlitzer",
+      "Rhodes piano"
+    ]
+  },
+  {
+    "individual_id": "Richard Bailey",
+    "track_id": "13900",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Steve Scipio",
+    "track_id": "13900",
+    "credits": [
+      "bass",
+      "background vocals"
+    ]
+  },
+  {
+    "individual_id": "Patrick Patterson",
+    "track_id": "13900",
+    "credits": [
+      "guitar",
+      "background vocals"
+    ]
+  },
+  {
+    "individual_id": "Ray Simpson",
+    "track_id": "13900",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Tony Kofi",
+    "track_id": "13900",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Denys Baptiste",
+    "track_id": "13900",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Donald Gamble",
+    "track_id": "13900",
+    "credits": [
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Ben Baptie",
+    "track_id": "13900",
+    "credits": [
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Jazzie B",
+    "track_id": "13900",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Jeff Beck",
+    "track_id": "13901",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Richard Bailey",
+    "track_id": "13901",
+    "credits": [
+      "drums",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Max Middleton",
+    "track_id": "13901",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Phil Chen",
+    "track_id": "13901",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Tony Scott",
+    "track_id": "13902",
+    "credits": [
+      "clarinet",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Jan Akkerman",
+    "track_id": "13902",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Cees Schrama",
+    "track_id": "13902",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Wim Essed",
+    "track_id": "13902",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bruno Castellucci",
+    "track_id": "13902",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Nils Petter Molvær",
+    "track_id": "13903",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Erland Dahlen",
+    "track_id": "13903",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Geir Sundstøl",
+    "track_id": "13903",
+    "credits": [
+      "pedal steel guitar"
+    ]
+  },
+  {
+    "individual_id": "Morten Qvenild",
+    "track_id": "13903",
+    "credits": [
+      "keyboards"
+    ]
   }
 ]
