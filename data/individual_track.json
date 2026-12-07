@@ -273952,5 +273952,169 @@
     "credits": [
       "drums"
     ]
+  },
+  {
+    "individual_id": "Stewart Copeland",
+    "track_id": "13888",
+    "credits": [
+      "guitar",
+      "drums",
+      "bass",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Stan Ridgway",
+    "track_id": "13888",
+    "credits": [
+      "vocals",
+      "harmonica"
+    ]
+  },
+  {
+    "individual_id": "Craig Fuller",
+    "track_id": "13889",
+    "credits": [
+      "lead vocals"
+    ]
+  },
+  {
+    "individual_id": "Bill Payne",
+    "track_id": "13889",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Paul Barrère",
+    "track_id": "13889",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Fred Tackett",
+    "track_id": "13889",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Kenny Gradney",
+    "track_id": "13889",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Richie Hayward",
+    "track_id": "13889",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Sam Clayton",
+    "track_id": "13889",
+    "credits": [
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Alec Ounsworth",
+    "track_id": "13890",
+    "credits": [
+      "vocals",
+      "harmonica",
+      "acoustic guitar"
+    ]
+  },
+  {
+    "individual_id": "George Porter, Jr.",
+    "track_id": "13890",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Stanton Moore",
+    "track_id": "13890",
+    "credits": [
+      "drums",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Robert Walter",
+    "track_id": "13890",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Matt Sutton",
+    "track_id": "13890",
+    "credits": [
+      "pedal steel guitar",
+      "baritone guitar"
+    ]
+  },
+  {
+    "individual_id": "Steve Berlin",
+    "track_id": "13890",
+    "credits": [
+      "baritone saxophone"
+    ]
+  },
+  {
+    "individual_id": "Chrissie Hynde",
+    "track_id": "13891",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Björn Yttling",
+    "track_id": "13891",
+    "credits": [
+      "acoustic guitar",
+      "celesta",
+      "organ"
+    ]
+  },
+  {
+    "individual_id": "Victoria Bergsman",
+    "track_id": "13892",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Peter Morén",
+    "track_id": "13892",
+    "credits": [
+      "vocals",
+      "flamenco guitar"
+    ]
+  },
+  {
+    "individual_id": "Björn Yttling",
+    "track_id": "13892",
+    "credits": [
+      "keyboards",
+      "bass",
+      "whistle"
+    ]
+  },
+  {
+    "individual_id": "John Eriksson",
+    "track_id": "13892",
+    "credits": [
+      "percussion",
+      "drums",
+      "shaker",
+      "tubular bells",
+      "bongos"
+    ]
   }
 ]
