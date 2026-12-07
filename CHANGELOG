@@ -4,6 +4,20 @@
 
 * add Cassandra Wilson ([9d0c0e8](https://github.com/Trott/music-routes-data/commit/9d0c0e8d16e15e48e0b6d16e6ee5b635e2dd0347))
 
+## [6.0.14](https://github.com/Trott/music-routes-data/compare/v6.0.13...v6.0.14) (2026-12-07)
+
+
+### Bug Fixes
+
+* add missing connections ([487d140](https://github.com/Trott/music-routes-data/commit/487d1400136cf31718da4595b5dbe4e756ab776f))
+* add more data ([21b8e49](https://github.com/Trott/music-routes-data/commit/21b8e49dd35f7084a142a9117195ff9a1c579b72))
+* connect Adrian Reid and others ([cf1da86](https://github.com/Trott/music-routes-data/commit/cf1da867613854679d23a0f222dca710e208370f))
+* connect disconnected musicians ([9d985ad](https://github.com/Trott/music-routes-data/commit/9d985adac4bd0e9ee9e288eca3739fb18626f7c1))
+* connect disconnected musicians ([cbddd81](https://github.com/Trott/music-routes-data/commit/cbddd8130bfadc4b6cd90b08fa4cbf7df3ed5060))
+* fill gaps ([b7254a7](https://github.com/Trott/music-routes-data/commit/b7254a7f6f31ad7dbbe950ed01a90b925defc3df))
+* reduce disconnected components ([78f7b7e](https://github.com/Trott/music-routes-data/commit/78f7b7e677f21a395d0bf86d86e46e5f22c5b11e))
+* remove disconnected nodes, connect others ([d7a06fa](https://github.com/Trott/music-routes-data/commit/d7a06faa4da182427cef44d8d2c8f0ba0f737a3d))
+
 ## [6.0.13](https://github.com/Trott/music-routes-data/compare/v6.0.12...v6.0.13) (2026-12-06)
 
 
