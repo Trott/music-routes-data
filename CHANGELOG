@@ -4,6 +4,14 @@
 
 * add Cassandra Wilson ([9d0c0e8](https://github.com/Trott/music-routes-data/commit/9d0c0e8d16e15e48e0b6d16e6ee5b635e2dd0347))
 
+## [6.1.1](https://github.com/Trott/music-routes-data/compare/v6.1.0...v6.1.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* add more connections for Rich Trott ([8fe98d9](https://github.com/Trott/music-routes-data/commit/8fe98d9162960f7c73e1e8ab9d68791b3bfa5e90))
+* improve Adam Theis connections ([ad81772](https://github.com/Trott/music-routes-data/commit/ad8177295b6e882d8754e3b7665a2ecfcf51672d))
+
 ## [6.1.0](https://github.com/Trott/music-routes-data/compare/v6.0.16...v6.1.0) (2026-12-12)
 
 
