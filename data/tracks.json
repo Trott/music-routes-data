@@ -276926,5 +276926,345 @@
         ]
       }
     ]
+  },
+  {
+    "_id": "13947",
+    "names": [
+      "Halloween"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Phoebe Bridgers"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Punisher"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13948",
+    "names": [
+      "Graceland Too"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Phoebe Bridgers"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Punisher"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13949",
+    "names": [
+      "ICU"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Phoebe Bridgers"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Punisher"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13950",
+    "names": [
+      "So Much Wine"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Phoebe Bridgers"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "So Much Wine"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13951",
+    "names": [
+      "Christmas Song"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Phoebe Bridgers"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Christmas Song"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13952",
+    "names": [
+      "7 O'Clock News/Silent Night"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Phoebe Bridgers"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "If We Make It Through December"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13953",
+    "names": [
+      "Nothing New (Taylor's Version) (From the Vault)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Taylor Swift"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Red (Taylor's Version)"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13954",
+    "names": [
+      "Lovin' Me"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Kid Cudi"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Man on the Moon III: The Chosen"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13955",
+    "names": [
+      "Seize the Day"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Paul McCartney"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "McCartney III Imagined"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13956",
+    "names": [
+      "Solar Power"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Lorde"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Solar Power"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13957",
+    "names": [
+      "Roses/Lotus/Violet/Iris"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Hayley Williams"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Petals for Armor"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13958",
+    "names": [
+      "Killer"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Phoebe Bridgers"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Stranger in the Alps"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13959",
+    "names": [
+      "Miracle of Life"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bright Eyes"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Miracle of Life"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13960",
+    "names": [
+      "The Outside"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Phoebe Bridgers"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Lost Weekend"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13961",
+    "names": [
+      "Panorama"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Phoebe Bridgers"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Lost Weekend"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13962",
+    "names": [
+      "Runaway Horses"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The Killers"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Pressure Machine"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13963",
+    "names": [
+      "Laugh Track"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The National"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Laugh Track"
+        ]
+      }
+    ]
   }
 ]
