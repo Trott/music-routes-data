@@ -4,6 +4,13 @@
 
 * add Cassandra Wilson ([9d0c0e8](https://github.com/Trott/music-routes-data/commit/9d0c0e8d16e15e48e0b6d16e6ee5b635e2dd0347))
 
+## [6.1.2](https://github.com/Trott/music-routes-data/compare/v6.1.1...v6.1.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* expand Justin Meldal-Johnsen data ([e80e03d](https://github.com/Trott/music-routes-data/commit/e80e03d251eb6cfe26ca27d96249957f79db63e6))
+
 ## [6.1.1](https://github.com/Trott/music-routes-data/compare/v6.1.0...v6.1.1) (2026-12-12)
 
 
