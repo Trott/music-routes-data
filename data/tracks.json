@@ -277426,5 +277426,145 @@
         ]
       }
     ]
+  },
+  {
+    "_id": "13972",
+    "names": [
+      "Melting Inside"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Digital Noise Academy"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Synemy"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13973",
+    "names": [
+      "Thursday Night Party"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Digital Noise Academy"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Synemy"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13974",
+    "names": [
+      "Star Clusters"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Digital Noise Academy"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Synemy"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13975",
+    "names": [
+      "The Golden Age"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Beck"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Sea Change"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13976",
+    "names": [
+      "Paper Tiger"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Beck"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Sea Change"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13977",
+    "names": [
+      "Strange Invitation"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Beck"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Jack-Ass"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13978",
+    "names": [
+      "Hard Times"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Paramore"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "After Laughter"
+        ]
+      }
+    ]
   }
 ]
