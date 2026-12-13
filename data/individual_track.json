@@ -275763,5 +275763,68 @@
       "keyboards",
       "background vocals"
     ]
+  },
+  {
+    "individual_id": "Lewis Wright",
+    "track_id": "13979",
+    "credits": [
+      "vibraphone"
+    ]
+  },
+  {
+    "individual_id": "Matt Brewer",
+    "track_id": "13979",
+    "credits": [
+      "double bass"
+    ]
+  },
+  {
+    "individual_id": "Marcus Gilmore",
+    "track_id": "13979",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Chick Corea",
+    "track_id": "13980",
+    "credits": [
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Tim Garland",
+    "track_id": "13980",
+    "credits": [
+      "soprano saxophone"
+    ]
+  },
+  {
+    "individual_id": "Charles Altura",
+    "track_id": "13980",
+    "credits": [
+      "electric guitar"
+    ]
+  },
+  {
+    "individual_id": "Hadrien Feraud",
+    "track_id": "13980",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Marcus Gilmore",
+    "track_id": "13980",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Pernell Saturnino",
+    "track_id": "13980",
+    "credits": [
+      "percussion"
+    ]
   }
 ]

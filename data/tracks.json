@@ -277566,5 +277566,55 @@
         ]
       }
     ]
+  },
+  {
+    "_id": "13979",
+    "names": [
+      "Mettle"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Lewis Wright"
+        ]
+      },
+      {
+        "names": [
+          "Matt Brewer"
+        ]
+      },
+      {
+        "names": [
+          "Marcus Gilmore"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Colour of Intention"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13980",
+    "names": [
+      "Galaxy 32 Star 4"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Chick Corea"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Vigil"
+        ]
+      }
+    ]
   }
 ]
