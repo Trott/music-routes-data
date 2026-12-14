@@ -277616,5 +277616,915 @@
         ]
       }
     ]
+  },
+  {
+    "_id": "13981",
+    "names": [
+      "All You Need Is A Quarter"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      },
+      {
+        "names": [
+          "Margaret Whiting"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Broadway, Right Now!"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13982",
+    "names": [
+      "Tall Hopes"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      },
+      {
+        "names": [
+          "Margaret Whiting"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Broadway, Right Now!"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13983",
+    "names": [
+      "Hey, Look Me Over"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      },
+      {
+        "names": [
+          "Margaret Whiting"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Broadway, Right Now!"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13984",
+    "names": [
+      "Fireworks"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      },
+      {
+        "names": [
+          "Margaret Whiting"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Broadway, Right Now!"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13985",
+    "names": [
+      "Summer Wind"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Frank Sinatra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Strangers In The Night"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13986",
+    "names": [
+      "Azure-Té"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Nat King Cole"
+        ]
+      },
+      {
+        "names": [
+          "George Shearing"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Nat King Cole Sings/George Shearing Plays"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13987",
+    "names": [
+      "A Beautiful Friendship"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Nat King Cole"
+        ]
+      },
+      {
+        "names": [
+          "George Shearing"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Nat King Cole Sings/George Shearing Plays"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13988",
+    "names": [
+      "Everything Happens To Me"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Nat King Cole"
+        ]
+      },
+      {
+        "names": [
+          "George Shearing"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Nat King Cole Sings/George Shearing Plays"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13989",
+    "names": [
+      "Too Close For Comfort"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Mel Tormé Swings Shubert Alley"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13990",
+    "names": [
+      "Once In Love With Amy"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Mel Tormé Swings Shubert Alley"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13991",
+    "names": [
+      "Whatever Lola Wants"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Mel Tormé Swings Shubert Alley"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13992",
+    "names": [
+      "Hello, Young Lovers"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Mel Tormé Swings Shubert Alley"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13993",
+    "names": [
+      "Too Darn Hot"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Mel Tormé Swings Shubert Alley"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13994",
+    "names": [
+      "A Sleepin' Bee"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Mel Tormé Swings Shubert Alley"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13995",
+    "names": [
+      "All I Need Is A Girl"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Mel Tormé Swings Shubert Alley"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13996",
+    "names": [
+      "Lonely Town"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Mel Tormé Swings Shubert Alley"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13997",
+    "names": [
+      "The Surrey With The Fringe On Top"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Mel Tormé Swings Shubert Alley"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13998",
+    "names": [
+      "On The Street Where You Live"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Mel Tormé Swings Shubert Alley"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "13999",
+    "names": [
+      "Just In Time"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Mel Tormé Swings Shubert Alley"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14000",
+    "names": [
+      "Old Devil Moon"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Mel Tormé Swings Shubert Alley"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14001",
+    "names": [
+      "Reminiscing In Tempo"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "I Dig The Duke, I Dig The Count"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14002",
+    "names": [
+      "Don't Get Around Much Anymore"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "I Dig The Duke, I Dig The Count"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14003",
+    "names": [
+      "Just A-Sittin' And A-Rockin'"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "I Dig The Duke, I Dig The Count"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14004",
+    "names": [
+      "I'm Gonna Go Fishin'"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "I Dig The Duke, I Dig The Count"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14005",
+    "names": [
+      "Take The \"A\" Train"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "I Dig The Duke, I Dig The Count"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14006",
+    "names": [
+      "I Like The Sunrise"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "I Dig The Duke, I Dig The Count"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14007",
+    "names": [
+      "A Shine On Your Shoes"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      },
+      {
+        "names": [
+          "George Shearing"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Top Drawer"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14008",
+    "names": [
+      "How Do You Say Auf Wiedersehen?"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      },
+      {
+        "names": [
+          "George Shearing"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Top Drawer"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14009",
+    "names": [
+      "Stardust"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      },
+      {
+        "names": [
+          "George Shearing"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Top Drawer"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14010",
+    "names": [
+      "Hi Fly"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      },
+      {
+        "names": [
+          "George Shearing"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Top Drawer"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14011",
+    "names": [
+      "Smoke Gets In Your Eyes"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      },
+      {
+        "names": [
+          "George Shearing"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Top Drawer"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14012",
+    "names": [
+      "What's This?"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      },
+      {
+        "names": [
+          "George Shearing"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Top Drawer"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14013",
+    "names": [
+      "Here's To My Lady"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mel Tormé"
+        ]
+      },
+      {
+        "names": [
+          "George Shearing"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Top Drawer"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14014",
+    "names": [
+      "Daddy, He Got a Cessna"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The Fearless Flyers"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Fearless Flyers II"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14015",
+    "names": [
+      "Swampers"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The Fearless Flyers"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Fearless Flyers II"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14016",
+    "names": [
+      "Dean Town (Live with Chris Thile)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Vulfpeck"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Dean Town (Live with Chris Thile)"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14017",
+    "names": [
+      "Darlin' Don't Be Late (Live)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Theo Katzman"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Modern Johnny Sings: Songs in the Age of Live"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14018",
+    "names": [
+      "Best (Live)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Theo Katzman"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Modern Johnny Sings: Songs in the Age of Live"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14019",
+    "names": [
+      "Lily of Casablanca (Live)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Theo Katzman"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Modern Johnny Sings: Songs in the Age of Live"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14020",
+    "names": [
+      "She's In My Shoe"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Theo Katzman"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Be The Wheel"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14021",
+    "names": [
+      "Desperate Times"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Theo Katzman"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Be The Wheel"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14022",
+    "names": [
+      "5-Watt Rock"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Theo Katzman"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Be The Wheel"
+        ]
+      }
+    ]
   }
 ]
