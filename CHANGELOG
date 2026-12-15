@@ -4,6 +4,13 @@
 
 * add Cassandra Wilson ([9d0c0e8](https://github.com/Trott/music-routes-data/commit/9d0c0e8d16e15e48e0b6d16e6ee5b635e2dd0347))
 
+## [6.3.1](https://github.com/Trott/music-routes-data/compare/v6.3.0...v6.3.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* add data for purdie, cato, barbash ([96d8e51](https://github.com/Trott/music-routes-data/commit/96d8e514c8e39af098614e209591fc15baf9238d))
+
 ## [6.3.0](https://github.com/Trott/music-routes-data/compare/v6.2.1...v6.3.0) (2026-12-15)
 
 
