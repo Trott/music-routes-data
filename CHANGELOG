@@ -4,6 +4,18 @@
 
 * add Cassandra Wilson ([9d0c0e8](https://github.com/Trott/music-routes-data/commit/9d0c0e8d16e15e48e0b6d16e6ee5b635e2dd0347))
 
+## [6.3.0](https://github.com/Trott/music-routes-data/compare/v6.2.1...v6.3.0) (2026-12-15)
+
+
+### Features
+
+* add chappell roan ([b81de16](https://github.com/Trott/music-routes-data/commit/b81de16772d72b401d19ffcdfbe0f9a19ba56f63))
+
+
+### Bug Fixes
+
+* add jerry garcia data ([f2f4284](https://github.com/Trott/music-routes-data/commit/f2f42848b83e26d4b442a729bec12f79459b5856))
+
 ## [6.2.1](https://github.com/Trott/music-routes-data/compare/v6.2.0...v6.2.1) (2026-12-14)
 
 
