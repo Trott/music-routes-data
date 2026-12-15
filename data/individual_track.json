@@ -46675,10 +46675,6 @@
   },
   {
     "individual_id": "Jorma Kaukonen",
-    "track_id": "1596"
-  },
-  {
-    "individual_id": "Jorma Kaukonen",
     "track_id": "1597"
   },
   {
@@ -80948,10 +80944,6 @@
   },
   {
     "individual_id": "Paul Kantner",
-    "track_id": "1596"
-  },
-  {
-    "individual_id": "Paul Kantner",
     "track_id": "1597"
   },
   {
@@ -81025,10 +81017,6 @@
   {
     "individual_id": "Spencer Dryden",
     "track_id": "1595"
-  },
-  {
-    "individual_id": "Spencer Dryden",
-    "track_id": "1596"
   },
   {
     "individual_id": "Spencer Dryden",
@@ -279225,6 +279213,2110 @@
     "track_id": "14022",
     "credits": [
       "baritone saxophone"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "1595",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "1596",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "David Crosby",
+    "track_id": "14023",
+    "credits": [
+      "guitar",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14023",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Phil Lesh",
+    "track_id": "14023",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Kreutzmann",
+    "track_id": "14023",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jorma Kaukonen",
+    "track_id": "14023",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "David Crosby",
+    "track_id": "14024",
+    "credits": [
+      "guitar",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Phil Lesh",
+    "track_id": "14024",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Kreutzmann",
+    "track_id": "14024",
+    "credits": [
+      "drums",
+      "tambourine"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14024",
+    "credits": [
+      "pedal steel guitar"
+    ]
+  },
+  {
+    "individual_id": "Joni Mitchell",
+    "track_id": "14024",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "David Crosby",
+    "track_id": "14025",
+    "credits": [
+      "guitar",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14025",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Graham Nash",
+    "track_id": "14025",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Jorma Kaukonen",
+    "track_id": "14025",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Jack Casady",
+    "track_id": "14025",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Michael Shrieve",
+    "track_id": "14025",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Gregg Rolie",
+    "track_id": "14025",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "David Crosby",
+    "track_id": "14026",
+    "credits": [
+      "guitar",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Neil Young",
+    "track_id": "14026",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14026",
+    "credits": [
+      "guitar",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Phil Lesh",
+    "track_id": "14026",
+    "credits": [
+      "bass",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Paul Kantner",
+    "track_id": "14026",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Joni Mitchell",
+    "track_id": "14026",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Grace Slick",
+    "track_id": "14026",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "David Freiberg",
+    "track_id": "14026",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Graham Nash",
+    "track_id": "14026",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14027",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Bruce Hornsby",
+    "track_id": "14027",
+    "credits": [
+      "vocals",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "George Marinelli",
+    "track_id": "14027",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "John Molo",
+    "track_id": "14027",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Joe Puerta",
+    "track_id": "14027",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Shawn Colvin",
+    "track_id": "14027",
+    "credits": [
+      "background vocals"
+    ]
+  },
+  {
+    "individual_id": "Béla Fleck",
+    "track_id": "14027",
+    "credits": [
+      "banjo"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14028",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Bruce Hornsby",
+    "track_id": "14028",
+    "credits": [
+      "vocals",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "George Marinelli",
+    "track_id": "14028",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "John Molo",
+    "track_id": "14028",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Joe Puerta",
+    "track_id": "14028",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Laura Creamer",
+    "track_id": "14028",
+    "credits": [
+      "background vocals"
+    ]
+  },
+  {
+    "individual_id": "Shaun Murphy",
+    "track_id": "14028",
+    "credits": [
+      "background vocals"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14029",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Bruce Hornsby",
+    "track_id": "14029",
+    "credits": [
+      "vocals",
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Jimmy Haslip",
+    "track_id": "14029",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "John Molo",
+    "track_id": "14029",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "John Bigham",
+    "track_id": "14029",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Laura Creamer",
+    "track_id": "14029",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Jean McClain",
+    "track_id": "14029",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14030",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Bruce Hornsby",
+    "track_id": "14030",
+    "credits": [
+      "vocals",
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Jimmy Haslip",
+    "track_id": "14030",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "John Molo",
+    "track_id": "14030",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "John McLaughlin Williams",
+    "track_id": "14030",
+    "credits": [
+      "violin"
+    ]
+  },
+  {
+    "individual_id": "Laura Roelofs Park",
+    "track_id": "14030",
+    "credits": [
+      "violin"
+    ]
+  },
+  {
+    "individual_id": "Beverly Baker",
+    "track_id": "14030",
+    "credits": [
+      "viola"
+    ]
+  },
+  {
+    "individual_id": "William Comita",
+    "track_id": "14030",
+    "credits": [
+      "cello"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14031",
+    "credits": [
+      "lead guitar"
+    ]
+  },
+  {
+    "individual_id": "Randy Jacobs",
+    "track_id": "14031",
+    "credits": [
+      "rhythm guitar"
+    ]
+  },
+  {
+    "individual_id": "Dave Hollister",
+    "track_id": "14031",
+    "credits": [
+      "background vocals"
+    ]
+  },
+  {
+    "individual_id": "Levi Little",
+    "track_id": "14031",
+    "credits": [
+      "background vocals"
+    ]
+  },
+  {
+    "individual_id": "Bruce Hornsby",
+    "track_id": "14031",
+    "credits": [
+      "vocals",
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "John Molo",
+    "track_id": "14031",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14032",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Ornette Coleman",
+    "track_id": "14032",
+    "credits": [
+      "alto saxophone"
+    ]
+  },
+  {
+    "individual_id": "Charlie Ellerbee",
+    "track_id": "14032",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Bern Nix",
+    "track_id": "14032",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Al MacDowell",
+    "track_id": "14032",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Chris Walker",
+    "track_id": "14032",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Calvin Weston",
+    "track_id": "14032",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Denardo Coleman",
+    "track_id": "14032",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14033",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Ornette Coleman",
+    "track_id": "14033",
+    "credits": [
+      "alto saxophone"
+    ]
+  },
+  {
+    "individual_id": "Charlie Ellerbee",
+    "track_id": "14033",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Bern Nix",
+    "track_id": "14033",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Al MacDowell",
+    "track_id": "14033",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Chris Walker",
+    "track_id": "14033",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Calvin Weston",
+    "track_id": "14033",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Denardo Coleman",
+    "track_id": "14033",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14034",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Ornette Coleman",
+    "track_id": "14034",
+    "credits": [
+      "alto saxophone"
+    ]
+  },
+  {
+    "individual_id": "Charlie Ellerbee",
+    "track_id": "14034",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Bern Nix",
+    "track_id": "14034",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Al MacDowell",
+    "track_id": "14034",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Chris Walker",
+    "track_id": "14034",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Calvin Weston",
+    "track_id": "14034",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Denardo Coleman",
+    "track_id": "14034",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14035",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14035",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14035",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Vitt",
+    "track_id": "14035",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Tom Fogerty",
+    "track_id": "14035",
+    "credits": [
+      "vocals",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14036",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14036",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14036",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Vitt",
+    "track_id": "14036",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Tom Fogerty",
+    "track_id": "14036",
+    "credits": [
+      "vocals",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14037",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14037",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14037",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Vitt",
+    "track_id": "14037",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Tom Fogerty",
+    "track_id": "14037",
+    "credits": [
+      "vocals",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14038",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14038",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14038",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Vitt",
+    "track_id": "14038",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Tom Fogerty",
+    "track_id": "14038",
+    "credits": [
+      "vocals",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14039",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14039",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14039",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Vitt",
+    "track_id": "14039",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Tom Fogerty",
+    "track_id": "14039",
+    "credits": [
+      "vocals",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14040",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14040",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14040",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Vitt",
+    "track_id": "14040",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Tom Fogerty",
+    "track_id": "14040",
+    "credits": [
+      "vocals",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14041",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14041",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14041",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Vitt",
+    "track_id": "14041",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Tom Fogerty",
+    "track_id": "14041",
+    "credits": [
+      "vocals",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14042",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14042",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14042",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Vitt",
+    "track_id": "14042",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Tom Fogerty",
+    "track_id": "14042",
+    "credits": [
+      "vocals",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14043",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14043",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14043",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Vitt",
+    "track_id": "14043",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Tom Fogerty",
+    "track_id": "14043",
+    "credits": [
+      "vocals",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14044",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14044",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14044",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Vitt",
+    "track_id": "14044",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Tom Fogerty",
+    "track_id": "14044",
+    "credits": [
+      "vocals",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14045",
+    "credits": [
+      "guitar",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14045",
+    "credits": [
+      "electric piano",
+      "organ"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14045",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Vitt",
+    "track_id": "14045",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Tom Fogerty",
+    "track_id": "14045",
+    "credits": [
+      "rhythm guitar"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14046",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14046",
+    "credits": [
+      "organ"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14046",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Vitt",
+    "track_id": "14046",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Tom Fogerty",
+    "track_id": "14046",
+    "credits": [
+      "rhythm guitar"
+    ]
+  },
+  {
+    "individual_id": "Gaylord Birch",
+    "track_id": "14046",
+    "credits": [
+      "congas"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14047",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14047",
+    "credits": [
+      "electric piano",
+      "clavinet"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14047",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Vitt",
+    "track_id": "14047",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Tom Fogerty",
+    "track_id": "14047",
+    "credits": [
+      "rhythm guitar"
+    ]
+  },
+  {
+    "individual_id": "Walter Hawkins",
+    "track_id": "14047",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14048",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14048",
+    "credits": [
+      "piano",
+      "organ",
+      "synthesizer",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14048",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Vitt",
+    "track_id": "14048",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Tom Fogerty",
+    "track_id": "14048",
+    "credits": [
+      "rhythm guitar"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14049",
+    "credits": [
+      "guitar",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14049",
+    "credits": [
+      "electric piano",
+      "organ"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14049",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Vitt",
+    "track_id": "14049",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Bill Kreutzmann",
+    "track_id": "14049",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14050",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14050",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14050",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Martin Fierro",
+    "track_id": "14050"
+  },
+  {
+    "individual_id": "Paul Humphrey",
+    "track_id": "14050",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14051",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14051",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14051",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Martin Fierro",
+    "track_id": "14051"
+  },
+  {
+    "individual_id": "Paul Humphrey",
+    "track_id": "14051",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14052",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14052",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14052",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Martin Fierro",
+    "track_id": "14052"
+  },
+  {
+    "individual_id": "Paul Humphrey",
+    "track_id": "14052",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14053",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14053",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14053",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Martin Fierro",
+    "track_id": "14053"
+  },
+  {
+    "individual_id": "Paul Humphrey",
+    "track_id": "14053",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14054",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14054",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14054",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Martin Fierro",
+    "track_id": "14054"
+  },
+  {
+    "individual_id": "Paul Humphrey",
+    "track_id": "14054",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14055",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14055",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14055",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Martin Fierro",
+    "track_id": "14055"
+  },
+  {
+    "individual_id": "Paul Humphrey",
+    "track_id": "14055",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14056",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14056",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14056",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Martin Fierro",
+    "track_id": "14056"
+  },
+  {
+    "individual_id": "Paul Humphrey",
+    "track_id": "14056",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14057",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14057",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14057",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Martin Fierro",
+    "track_id": "14057"
+  },
+  {
+    "individual_id": "Ronnie Tutt",
+    "track_id": "14057",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14058",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14058",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14058",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Martin Fierro",
+    "track_id": "14058"
+  },
+  {
+    "individual_id": "Ronnie Tutt",
+    "track_id": "14058",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14059",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14059",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14059",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Martin Fierro",
+    "track_id": "14059"
+  },
+  {
+    "individual_id": "Ronnie Tutt",
+    "track_id": "14059",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14060",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14060",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "John Kahn",
+    "track_id": "14060",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Martin Fierro",
+    "track_id": "14060"
+  },
+  {
+    "individual_id": "Ronnie Tutt",
+    "track_id": "14060",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14061",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Phil Lesh",
+    "track_id": "14061",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Kreutzmann",
+    "track_id": "14061",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Bob Weir",
+    "track_id": "14061",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Brent Mydland",
+    "track_id": "14061",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Mickey Hart",
+    "track_id": "14061",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Branford Marsalis",
+    "track_id": "14061",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14062",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Phil Lesh",
+    "track_id": "14062",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Kreutzmann",
+    "track_id": "14062",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Bob Weir",
+    "track_id": "14062",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Brent Mydland",
+    "track_id": "14062",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Mickey Hart",
+    "track_id": "14062",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Branford Marsalis",
+    "track_id": "14062",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14063",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Phil Lesh",
+    "track_id": "14063",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Kreutzmann",
+    "track_id": "14063",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Bob Weir",
+    "track_id": "14063",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Brent Mydland",
+    "track_id": "14063",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Mickey Hart",
+    "track_id": "14063",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Branford Marsalis",
+    "track_id": "14063",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14064",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Phil Lesh",
+    "track_id": "14064",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Kreutzmann",
+    "track_id": "14064",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Bob Weir",
+    "track_id": "14064",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Brent Mydland",
+    "track_id": "14064",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Mickey Hart",
+    "track_id": "14064",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Branford Marsalis",
+    "track_id": "14064",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14065",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Phil Lesh",
+    "track_id": "14065",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Kreutzmann",
+    "track_id": "14065",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Bob Weir",
+    "track_id": "14065",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Brent Mydland",
+    "track_id": "14065",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Mickey Hart",
+    "track_id": "14065",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Branford Marsalis",
+    "track_id": "14065",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14066",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Phil Lesh",
+    "track_id": "14066",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Kreutzmann",
+    "track_id": "14066",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Bob Weir",
+    "track_id": "14066",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Brent Mydland",
+    "track_id": "14066",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Mickey Hart",
+    "track_id": "14066",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Branford Marsalis",
+    "track_id": "14066",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14067",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Phil Lesh",
+    "track_id": "14067",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Kreutzmann",
+    "track_id": "14067",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Bob Weir",
+    "track_id": "14067",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Keith Godchaux",
+    "track_id": "14067",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Dickey Betts",
+    "track_id": "14067",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14067",
+    "credits": [
+      "organ"
+    ]
+  },
+  {
+    "individual_id": "Butch Trucks",
+    "track_id": "14067",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14068",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Phil Lesh",
+    "track_id": "14068",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Kreutzmann",
+    "track_id": "14068",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Bob Weir",
+    "track_id": "14068",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Keith Godchaux",
+    "track_id": "14068",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Dickey Betts",
+    "track_id": "14068",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14068",
+    "credits": [
+      "organ"
+    ]
+  },
+  {
+    "individual_id": "Butch Trucks",
+    "track_id": "14068",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14069",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Phil Lesh",
+    "track_id": "14069",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Kreutzmann",
+    "track_id": "14069",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Bob Weir",
+    "track_id": "14069",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Keith Godchaux",
+    "track_id": "14069",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Dickey Betts",
+    "track_id": "14069",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14069",
+    "credits": [
+      "organ"
+    ]
+  },
+  {
+    "individual_id": "Butch Trucks",
+    "track_id": "14069",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14070",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Phil Lesh",
+    "track_id": "14070",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Kreutzmann",
+    "track_id": "14070",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Bob Weir",
+    "track_id": "14070",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Keith Godchaux",
+    "track_id": "14070",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Dickey Betts",
+    "track_id": "14070",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14070",
+    "credits": [
+      "organ"
+    ]
+  },
+  {
+    "individual_id": "Butch Trucks",
+    "track_id": "14070",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jerry Garcia",
+    "track_id": "14071",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Phil Lesh",
+    "track_id": "14071",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Bill Kreutzmann",
+    "track_id": "14071",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Bob Weir",
+    "track_id": "14071",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Keith Godchaux",
+    "track_id": "14071",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Dickey Betts",
+    "track_id": "14071",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Merl Saunders",
+    "track_id": "14071",
+    "credits": [
+      "organ"
+    ]
+  },
+  {
+    "individual_id": "Butch Trucks",
+    "track_id": "14071",
+    "credits": [
+      "drums"
     ]
   }
 ]
