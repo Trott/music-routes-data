@@ -290086,5 +290086,960 @@
         ]
       }
     ]
+  },
+  {
+    "_id": "14579",
+    "names": [
+      "Boxer Rebellion"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Joe and Pat LaBarbera Quartet"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Little Drummer Boy"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14580",
+    "names": [
+      "Con Alma"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Joe LaBarbera Quartet featuring Pat LaBarbera"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Message From Art - For Art Blakey"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14581",
+    "names": [
+      "Native Land"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The Joe LaBarbera Quintet"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Native Land"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14582",
+    "names": [
+      "Pass It On"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Pat LaBarbera"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Pass It On"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14583",
+    "names": [
+      "Aurobindo"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Pat LaBarbera"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Pass It On"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14584",
+    "names": [
+      "Mayreh"
+    ],
+    "artists": [
+      {
+        "names": [
+          "John LaBarbera Big Band"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "On the Wild Side"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14585",
+    "names": [
+      "So What"
+    ],
+    "artists": [
+      {
+        "names": [
+          "John LaBarbera Big Band"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "On the Wild Side"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14586",
+    "names": [
+      "Pythodd Fellows"
+    ],
+    "artists": [
+      {
+        "names": [
+          "John LaBarbera Big Band"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Fantazm"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14587",
+    "names": [
+      "Caravan"
+    ],
+    "artists": [
+      {
+        "names": [
+          "John LaBarbera Big Band"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Caravan"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14588",
+    "names": [
+      "Comrade Conrad"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bill Evans"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "We Will Meet Again"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14589",
+    "names": [
+      "Back for More"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Hadley Caliman"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Gratitude"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14590",
+    "names": [
+      "Softly, as in a Morning Sunrise"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Conte Candoli"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Portrait of a Count"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14591",
+    "names": [
+      "I'm Getting Sentimental Over You"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Jack Nimitz"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Confirmation"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14592",
+    "names": [
+      "Funkallero"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bud Shank"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bud Shank Plays the Music of Bill Evans"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14593",
+    "names": [
+      "All of My Life"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Tony Bennett"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bennett/Berlin"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14594",
+    "names": [
+      "Cheek to Cheek"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Tony Bennett"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bennett/Berlin"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14595",
+    "names": [
+      "The Song Is Ended"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Tony Bennett"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bennett/Berlin"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14596",
+    "names": [
+      "Some Other Blues"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Elvin Jones Quartet"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Jazz Na Koncertnom Podiju Vol. 1"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14597",
+    "names": [
+      "Sweet Mama"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Elvin Jones"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Main Force"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14598",
+    "names": [
+      "Mini Modes"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Elvin Jones"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Main Force"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14599",
+    "names": [
+      "Giraffe"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The Elvin Jones Jazz Machine"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Remembrance"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14600",
+    "names": [
+      "Necessary Evil"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Elvin Jones"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Brother John"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14601",
+    "names": [
+      "Front Line"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Elvin Jones"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Live at the Village Vanguard Volume One"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14602",
+    "names": [
+      "Shinjitsu"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Elvin Jones Jazz Machine"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Live at Pit Inn"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14603",
+    "names": [
+      "Channel One Suite"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The Buddy Rich Big Band"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Mercy, Mercy"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14604",
+    "names": [
+      "Nutville"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Buddy Rich"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Roar of '74"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14605",
+    "names": [
+      "Wave"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Buddy Rich"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Stick It!"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14606",
+    "names": [
+      "Time Being"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Buddy Rich and His Orchestra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Very Alive at Ronnie Scott's"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14607",
+    "names": [
+      "Groovin' Hard"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Buddy Rich Big Band"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Keep the Customer Satisfied"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14608",
+    "names": [
+      "On a Misty Night"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Pat LaBarbera"
+        ]
+      },
+      {
+        "names": [
+          "Kirk MacDonald"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Trane of Thought - Live at the Rex"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14609",
+    "names": [
+      "Days of Old"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Pat LaBarbera Kirk MacDonald Quartet"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Silent Voices"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14610",
+    "names": [
+      "Vista Obscura"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Kirk MacDonald Quintet"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Vista Obscura"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14611",
+    "names": [
+      "Vanda Justina"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Kirk MacDonald Jazz Orchestra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Common Ground"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14612",
+    "names": [
+      "Calendula"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Kirk MacDonald Jazz Orchestra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Deep Shadows"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14613",
+    "names": [
+      "Bellavia"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The Chuck Mangione Quartet"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bellavia"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14614",
+    "names": [
+      "Soft"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Chuck Mangione"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Chase the Clouds Away"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14615",
+    "names": [
+      "Kind of Bill"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Dado Moroni"
+        ]
+      },
+      {
+        "names": [
+          "Eddie Gomez"
+        ]
+      },
+      {
+        "names": [
+          "Joe LaBarbera"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Kind of Bill - Live at Casinò di Sanremo"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14616",
+    "names": [
+      "Seems Like Old Times"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Lennie Niehaus"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Seems Like Old Times"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14617",
+    "names": [
+      "Joy Spring"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Frank Collett"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Perfectly Frank"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14618",
+    "names": [
+      "The Lamp Is Low"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Pete Jolly & Jan Lundgren Quartet"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Collaboration"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14619",
+    "names": [
+      "Hocus Pocus"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The H2 Big Band"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "It Could Happen"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14620",
+    "names": [
+      "The Look of Love"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The H2 Big Band"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "It Could Happen"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14621",
+    "names": [
+      "Tranesome"
+    ],
+    "artists": [
+      {
+        "names": [
+          "John LaBarbera Big Band"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Grooveyard"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14622",
+    "names": [
+      "Grooveyard"
+    ],
+    "artists": [
+      {
+        "names": [
+          "John LaBarbera Big Band"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Grooveyard"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14623",
+    "names": [
+      "Blues for Jerome"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Kirk MacDonald Jazz Orchestra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Family Suite for Large Ensemble"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14624",
+    "names": [
+      "Yours or Mine or Blues"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Humber Studio Jazz Ensemble"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "https://www.youtube.com/watch?v=ByaX0A5Qk04"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14625",
+    "names": [
+      "Domino"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Buddy Rich"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "A Different Drummer"
+        ]
+      }
+    ]
   }
 ]
