@@ -4,6 +4,13 @@
 
 * add Cassandra Wilson ([9d0c0e8](https://github.com/Trott/music-routes-data/commit/9d0c0e8d16e15e48e0b6d16e6ee5b635e2dd0347))
 
+## [6.3.3](https://github.com/Trott/music-routes-data/compare/v6.3.2...v6.3.3) (2026-12-16)
+
+
+### Bug Fixes
+
+* extend data for gray and theis ([6e352ff](https://github.com/Trott/music-routes-data/commit/6e352ff580f31a0b8ab543c32bc316aa7e340e25))
+
 ## [6.3.2](https://github.com/Trott/music-routes-data/compare/v6.3.1...v6.3.2) (2026-12-15)
 
 
