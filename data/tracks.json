@@ -291781,5 +291781,636 @@
         ]
       }
     ]
+  },
+  {
+    "_id": "14652",
+    "names": [
+      "House featuring John Cale",
+      "House"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Charli xcx"
+        ]
+      },
+      {
+        "names": [
+          "John Cale"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Wuthering Heights"
+        ]
+      },
+      {
+        "names": [
+          "House featuring John Cale"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14653",
+    "names": [
+      "What I Like"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Charli xcx"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "True Romance"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14654",
+    "names": [
+      "Break the Rules"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Charli xcx"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Sucker"
+        ]
+      },
+      {
+        "names": [
+          "Break the Rules"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14655",
+    "names": [
+      "Gold Coins"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Charli xcx"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Sucker"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14656",
+    "names": [
+      "Famous"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Charli xcx"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Sucker"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14657",
+    "names": [
+      "So Over You"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Charli xcx"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Sucker"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14658",
+    "names": [
+      "Kingdom"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Charli xcx"
+        ]
+      },
+      {
+        "names": [
+          "Simon Le Bon"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Hunger Games: Mockingjay, Part 1 – Original Motion Picture Soundtrack"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14659",
+    "names": [
+      "Same Old Love"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Selena Gomez"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Revival"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14660",
+    "names": [
+      "Femmebot"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Charli xcx"
+        ]
+      },
+      {
+        "names": [
+          "Dorian Electra"
+        ]
+      },
+      {
+        "names": [
+          "Mykki Blanco"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Pop 2"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14661",
+    "names": [
+      "Dirty Sexy Money"
+    ],
+    "artists": [
+      {
+        "names": [
+          "David Guetta"
+        ]
+      },
+      {
+        "names": [
+          "Afrojack"
+        ]
+      },
+      {
+        "names": [
+          "Charli xcx"
+        ]
+      },
+      {
+        "names": [
+          "French Montana"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "7"
+        ]
+      },
+      {
+        "names": [
+          "Dirty Sexy Money"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14662",
+    "names": [
+      "Shake It Off"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Taylor Swift"
+        ]
+      },
+      {
+        "names": [
+          "Camila Cabello"
+        ]
+      },
+      {
+        "names": [
+          "Charli xcx"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Taylor Swift: Reputation Stadium Tour"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14663",
+    "names": [
+      "1999"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Charli xcx"
+        ]
+      },
+      {
+        "names": [
+          "Troye Sivan"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Charli"
+        ]
+      },
+      {
+        "names": [
+          "1999"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14664",
+    "names": [
+      "White Mercedes"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Charli xcx"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Charli"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14665",
+    "names": [
+      "911 (Charli XCX & A. G. Cook Remix)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Lady Gaga"
+        ]
+      },
+      {
+        "names": [
+          "Charli xcx"
+        ]
+      },
+      {
+        "names": [
+          "A. G. Cook"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Dawn of Chromatica"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14666",
+    "names": [
+      "Hot in It"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Tiësto"
+        ]
+      },
+      {
+        "names": [
+          "Charli xcx"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Drive"
+        ]
+      },
+      {
+        "names": [
+          "Hot in It"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14667",
+    "names": [
+      "360 featuring robyn & yung lean"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Charli xcx"
+        ]
+      },
+      {
+        "names": [
+          "Robyn"
+        ]
+      },
+      {
+        "names": [
+          "Yung Lean"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Brat and it's completely different but also still brat"
+        ]
+      },
+      {
+        "names": [
+          "360 featuring robyn & yung lean"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14668",
+    "names": [
+      "Girl, so confusing featuring lorde"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Charli xcx"
+        ]
+      },
+      {
+        "names": [
+          "Lorde"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Brat and it's completely different but also still brat"
+        ]
+      },
+      {
+        "names": [
+          "Girl, so confusing featuring lorde"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14669",
+    "names": [
+      "Mean girls featuring julian casablancas"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Charli xcx"
+        ]
+      },
+      {
+        "names": [
+          "Julian Casablancas"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Brat and it's completely different but also still brat"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14670",
+    "names": [
+      "I think about it all the time featuring bon iver"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Charli xcx"
+        ]
+      },
+      {
+        "names": [
+          "Bon Iver"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Brat and it's completely different but also still brat"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14671",
+    "names": [
+      "Spring breakers featuring kesha"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Charli xcx"
+        ]
+      },
+      {
+        "names": [
+          "Kesha"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Brat and it's completely different but also still brat"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14672",
+    "names": [
+      "Wall of Sound"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Charli xcx"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Wuthering Heights"
+        ]
+      },
+      {
+        "names": [
+          "Wall of Sound"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14673",
+    "names": [
+      "Eyes of the World featuring Sky Ferreira"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Charli xcx"
+        ]
+      },
+      {
+        "names": [
+          "Sky Ferreira"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Wuthering Heights"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14674",
+    "names": [
+      "Danceteria Afterhours"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Madonna"
+        ]
+      },
+      {
+        "names": [
+          "Charli xcx"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Danceteria Afterhours"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14675",
+    "names": [
+      "Boom Clap"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Charli xcx"
+        ]
+      },
+      {
+        "names": [
+          "Chappell Roan"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "www.youtube.com/watch?v=DHrTvvxbJyA"
+        ]
+      }
+    ]
   }
 ]
