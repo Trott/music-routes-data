@@ -294027,5 +294027,90 @@
         ]
       }
     ]
+  },
+  {
+    "_id": "14753",
+    "names": [
+      "Duet with Josh Kutchai"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mike Rosenstark"
+        ]
+      },
+      {
+        "names": [
+          "Josh Kutchai"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "www.youtube.com/watch?v=vUg9Ta60Th0"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14754",
+    "names": [
+      "Vampire"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Roadside Alibi"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Hurray For Humans"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14755",
+    "names": [
+      "The Echinacea Blues"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Roadside Alibi"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Hurray For Humans"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "14756",
+    "names": [
+      "Turnabout"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Roadside Alibi"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Hurray For Humans"
+        ]
+      }
+    ]
   }
 ]
