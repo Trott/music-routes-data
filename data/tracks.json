@@ -313382,5 +313382,30 @@
         ]
       }
     ]
+  },
+  {
+    "_id": "15697",
+    "names": [
+      "Silent Night, Pt. 2"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Chet Baker"
+        ]
+      },
+      {
+        "names": [
+          "Christopher Mason"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Silent Nights"
+        ]
+      }
+    ]
   }
 ]
