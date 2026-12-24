@@ -360148,5 +360148,40 @@
     "credits": [
       "guitar"
     ]
+  },
+  {
+    "individual_id": "Charlie Parker",
+    "track_id": "15696",
+    "credits": [
+      "alto saxophone"
+    ]
+  },
+  {
+    "individual_id": "Kenny Dorham",
+    "track_id": "15696",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Al Haig",
+    "track_id": "15696",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Tommy Potter",
+    "track_id": "15696",
+    "credits": [
+      "double bass"
+    ]
+  },
+  {
+    "individual_id": "Max Roach",
+    "track_id": "15696",
+    "credits": [
+      "drums"
+    ]
   }
 ]
