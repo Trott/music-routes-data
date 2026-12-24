@@ -313362,5 +313362,25 @@
         ]
       }
     ]
+  },
+  {
+    "_id": "15696",
+    "names": [
+      "White Christmas"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Charlie Parker"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Comprehensive Charlie Parker - Live Performances Volume I"
+        ]
+      }
+    ]
   }
 ]
