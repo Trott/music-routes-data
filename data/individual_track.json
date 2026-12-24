@@ -360183,5 +360183,40 @@
     "credits": [
       "drums"
     ]
+  },
+  {
+    "individual_id": "Chet Baker",
+    "track_id": "15697",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Christopher Mason",
+    "track_id": "15697",
+    "credits": [
+      "alto saxophone"
+    ]
+  },
+  {
+    "individual_id": "Mike Pellera",
+    "track_id": "15697",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "James Singleton",
+    "track_id": "15697",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Johnny Vidacovich",
+    "track_id": "15697",
+    "credits": [
+      "drums"
+    ]
   }
 ]
