@@ -4,6 +4,20 @@
 
 * add Cassandra Wilson ([9d0c0e8](https://github.com/Trott/music-routes-data/commit/9d0c0e8d16e15e48e0b6d16e6ee5b635e2dd0347))
 
+## [6.12.0](https://github.com/Trott/music-routes-data/compare/v6.11.1...v6.12.0) (2026-12-24)
+
+
+### Features
+
+* expand Ron Carter ([61ce1f8](https://github.com/Trott/music-routes-data/commit/61ce1f87607d7c224c67c16f9fa741fe315da88e))
+
+
+### Bug Fixes
+
+* add Charlie Parkers "White Christmas" ([36a5158](https://github.com/Trott/music-routes-data/commit/36a51583252642df3654cd26872f13492b735bbb))
+* add Chet Bakers "Silent Night" ([7bd3105](https://github.com/Trott/music-routes-data/commit/7bd3105f03dbd0fe17908fa8cfebd90e0b8732ea))
+* expand Vince Guaraldi ([d06a189](https://github.com/Trott/music-routes-data/commit/d06a1896265c5e9397ee91cabade03292dbb6d85))
+
 ## [6.11.1](https://github.com/Trott/music-routes-data/compare/v6.11.0...v6.11.1) (2026-12-24)
 
 
