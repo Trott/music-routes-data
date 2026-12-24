@@ -308107,5 +308107,840 @@
         ]
       }
     ]
+  },
+  {
+    "_id": "15441",
+    "names": [
+      "Sunshine"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Paul Whiteman and His Orchestra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bix ’n’ Bing"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15442",
+    "names": [
+      "Lovable"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Paul Whiteman and His Orchestra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bix ’n’ Bing"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15443",
+    "names": [
+      "The Spell of the Blues"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      },
+      {
+        "names": [
+          "Dorsey Brothers Orchestra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Lost Columbia Sides 1928–1933"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15444",
+    "names": [
+      "St. Louis Blues"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Duke Ellington and His Orchestra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Creole Love Call / St. Louis Blues"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15445",
+    "names": [
+      "Blue (and Broken Hearted)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      },
+      {
+        "names": [
+          "Eddie Condon and His Orchestra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bing and the Dixieland Bands"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15446",
+    "names": [
+      "When My Dream Boat Comes Home"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      },
+      {
+        "names": [
+          "Bob Crosby’s Bob Cats"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bing and the Dixieland Bands"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15447",
+    "names": [
+      "It's Been a Long, Long Time"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      },
+      {
+        "names": [
+          "Les Paul Trio"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "It's Been a Long, Long Time / Whose Dream Are You"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15448",
+    "names": [
+      "Now You Has Jazz"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      },
+      {
+        "names": [
+          "Louis Armstrong"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "High Society"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15449",
+    "names": [
+      "The Song Is You"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bing Sings Whilst Bregman Swings"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15450",
+    "names": [
+      "Muskrat Ramble"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      },
+      {
+        "names": [
+          "Louis Armstrong"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bing & Satchmo"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15451",
+    "names": [
+      "Let a Smile Be Your Umbrella"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bing with a Beat"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15452",
+    "names": [
+      "In the Still of the Night / I Could Have Danced All Night"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "El Señor Bing"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15453",
+    "names": [
+      "Still"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bing Crosby Sings the Great Country Hits"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15454",
+    "names": [
+      "Four Walls"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bing Crosby Sings the Great Country Hits"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15455",
+    "names": [
+      "Oh, Lonesome Me"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bing Crosby Sings the Great Country Hits"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15456",
+    "names": [
+      "Mister Booze"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      },
+      {
+        "names": [
+          "Sammy Davis, Jr."
+        ]
+      },
+      {
+        "names": [
+          "Dean Martin"
+        ]
+      },
+      {
+        "names": [
+          "Frank Sinatra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Robin and the 7 Hoods"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15457",
+    "names": [
+      "Cabaret"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "At My Time of Life"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15458",
+    "names": [
+      "Great Day"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "At My Time of Life"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15459",
+    "names": [
+      "Don't Get Around Much Anymore"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "A Tribute to Duke"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15460",
+    "names": [
+      "Memphis Blues"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      },
+      {
+        "names": [
+          "Ella Fitzgerald"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bing in Dixieland"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15461",
+    "names": [
+      "You're the Top"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      },
+      {
+        "names": [
+          "Ethel Merman"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Going Hollywood, Vol. 2: 1936-1939"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15462",
+    "names": [
+      "Alabamy Bound"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "A Southern Memoir"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15463",
+    "names": [
+      "On the Alamo"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "A Southern Memoir"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15464",
+    "names": [
+      "The Waiter and the Porter and the Upstairs Maid"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Chronological Classics: Jack Teagarden and His Orchestra 1941-1943"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15465",
+    "names": [
+      "Deep in the Heart of Texas"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      },
+      {
+        "names": [
+          "Woody Herman and His Woodchoppers"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Deep in the Heart of Texas / Do You Care?"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15466",
+    "names": [
+      "Till the End of the World"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      },
+      {
+        "names": [
+          "Grady Martin and His Slew Foot Five"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Decca 28265"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15467",
+    "names": [
+      "A Dream Is a Wish Your Heart Makes"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      },
+      {
+        "names": [
+          "Perry Como"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Chesterfield Radio Time Starring Bing Crosby"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15468",
+    "names": [
+      "A Bushel and a Peck"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      },
+      {
+        "names": [
+          "Dinah Shore"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Chesterfield Radio Time Starring Bing Crosby"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15469",
+    "names": [
+      "Sweet Georgia Brown"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      },
+      {
+        "names": [
+          "Isham Jones and His Orchestra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bing Crosby - Out of Nowhere"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15470",
+    "names": [
+      "I'm an Old Cowhand"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Going Hollywood, Vol. 2: 1936-1939"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15471",
+    "names": [
+      "Dear Old Girl"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      },
+      {
+        "names": [
+          "Jack Carson"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Kraft Music Hall #126"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15472",
+    "names": [
+      "In My Merry Oldsmobile"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bing Crosby Sings for the Armed Forces Radio Service"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15473",
+    "names": [
+      "On the Sunny Side of the Street"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      },
+      {
+        "names": [
+          "Lionel Hampton and His Orchestra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Pinetop's Boogie Woogie / On the Sunny Side of the Street"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15474",
+    "names": [
+      "Hooray for Love"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Bing Crosby Show for Oldsmobile (March 2, 1959)"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15475",
+    "names": [
+      "I Love a Piano"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Bing Crosby Show for Oldsmobile (September 29, 1959)"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15476",
+    "names": [
+      "Gentle on My Mind"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      },
+      {
+        "names": [
+          "Count Basie and His Orchestra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bing 'n' Basie"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "15477",
+    "names": [
+      "Stranger in Paradise"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bing Crosby"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Bing Sings the Hits"
+        ]
+      }
+    ]
   }
 ]
