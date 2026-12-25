@@ -4,6 +4,18 @@
 
 * add Cassandra Wilson ([9d0c0e8](https://github.com/Trott/music-routes-data/commit/9d0c0e8d16e15e48e0b6d16e6ee5b635e2dd0347))
 
+## [6.13.0](https://github.com/Trott/music-routes-data/compare/v6.12.0...v6.13.0) (2026-12-25)
+
+
+### Features
+
+* add Nick LaRocca ([fad7e2b](https://github.com/Trott/music-routes-data/commit/fad7e2b07bb7679fa881c45dd28f4c322487d9d1))
+
+
+### Bug Fixes
+
+* add Hollywood Bowl show ([d078524](https://github.com/Trott/music-routes-data/commit/d07852481279b02c5fb0770bf7a499f9aa373281))
+
 ## [6.12.0](https://github.com/Trott/music-routes-data/compare/v6.11.1...v6.12.0) (2026-12-24)
 
 
