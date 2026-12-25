@@ -360611,5 +360611,40 @@
     "credits": [
       "drums"
     ]
+  },
+  {
+    "individual_id": "Herbie Hancock",
+    "track_id": "15706",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Ron Carter",
+    "track_id": "15706",
+    "credits": [
+      "double bass"
+    ]
+  },
+  {
+    "individual_id": "Vinnie Colaiuta",
+    "track_id": "15706",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Kenny Garrett",
+    "track_id": "15706",
+    "credits": [
+      "alto saxophone"
+    ]
+  },
+  {
+    "individual_id": "Terence Blanchard",
+    "track_id": "15706",
+    "credits": [
+      "trumpet"
+    ]
   }
 ]
