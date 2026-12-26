@@ -302,8 +302,9 @@
   {
     "_id": "Jackie Jackson (Jackson 5 singer)",
     "names": [
-      "Jackie Jackson (Jackson 5 singer)"
-    ]
+      "Jackie Jackson"
+    ],
+    "disambiguation": "Singer with the Jackson 5"
   },
   {
     "_id": "Marlon Jackson",
@@ -327,8 +328,9 @@
   {
     "_id": "Randy Jackson (session bassist)",
     "names": [
-      "Randy Jackson (session bassist)"
-    ]
+      "Randy Jackson"
+    ],
+    "disambiguation": "Session bassist with Bob Dylan and Bruce Springsteen"
   },
   {
     "_id": "Tito Jackson",
@@ -574,8 +576,9 @@
   {
     "_id": "John Taylor (Duran Duran)",
     "names": [
-      "John Taylor (Duran Duran)"
-    ]
+      "John Taylor"
+    ],
+    "disambiguation": "Duran Duran"
   },
   {
     "_id": "Paul Young",
@@ -682,8 +685,9 @@
   {
     "_id": "Roger Taylor (Duran Duran drummer)",
     "names": [
-      "Roger Taylor (Duran Duran drummer)"
-    ]
+      "Roger Taylor"
+    ],
+    "disambiguation": "Drummer with Duran Duran"
   },
   {
     "_id": "Sarah Dallin",
@@ -1258,8 +1262,9 @@
   {
     "_id": "Roger Taylor (Queen drummer)",
     "names": [
-      "Roger Taylor (Queen drummer)"
-    ]
+      "Roger Taylor"
+    ],
+    "disambiguation": "Drummer with Queen"
   },
   {
     "_id": "Jandek",
@@ -1841,7 +1846,8 @@
     "_id": "Paul Davis",
     "names": [
       "Paul Davis"
-    ]
+    ],
+    "disambiguation": "Performer on “’65 Love Affair”"
   },
   {
     "_id": "Barry Dunaway",
@@ -1888,8 +1894,9 @@
   {
     "_id": "Steve Miller (Steve Miller Band leader)",
     "names": [
-      "Steve Miller (Steve Miller Band leader)"
-    ]
+      "Steve Miller"
+    ],
+    "disambiguation": "Leader of the Steve Miller Band"
   },
   {
     "_id": "Byron Allred",
@@ -1991,7 +1998,8 @@
     "_id": "Bill Berry",
     "names": [
       "Bill Berry"
-    ]
+    ],
+    "disambiguation": "Recorded with R.E.M. and Hindu Love Gods"
   },
   {
     "_id": "Jaco Pastorius",
@@ -2434,8 +2442,9 @@
   {
     "_id": "Jimmy Johnson (bassist)",
     "names": [
-      "Jimmy Johnson (bassist)"
-    ]
+      "Jimmy Johnson"
+    ],
+    "disambiguation": "Bassist with Randy Newman and Chad Wackerman"
   },
   {
     "_id": "Luana Jackman",
@@ -3047,8 +3056,9 @@
   {
     "_id": "David Cross (King Crimson violinist)",
     "names": [
-      "David Cross (King Crimson violinist)"
-    ]
+      "David Cross"
+    ],
+    "disambiguation": "Violinist with King Crimson"
   },
   {
     "_id": "Jamie Muir",
@@ -4313,8 +4323,9 @@
   {
     "_id": "Peter Wolf (Frank Zappa)",
     "names": [
-      "Peter Wolf (Frank Zappa)"
-    ]
+      "Peter Wolf"
+    ],
+    "disambiguation": "Recorded with Frank Zappa and Starship"
   },
   {
     "_id": "Kelly Garni",
@@ -5363,8 +5374,9 @@
   {
     "_id": "Mick Jones (Foreigner guitarist)",
     "names": [
-      "Mick Jones (Foreigner guitarist)"
-    ]
+      "Mick Jones"
+    ],
+    "disambiguation": "Guitarist with Foreigner"
   },
   {
     "_id": "Lou Gramm",
@@ -6078,8 +6090,9 @@
   {
     "_id": "Jeff Martin (Idaho)",
     "names": [
-      "Jeff Martin (Idaho)"
-    ]
+      "Jeff Martin"
+    ],
+    "disambiguation": "Idaho"
   },
   {
     "_id": "Dan Seta",
@@ -6126,8 +6139,9 @@
   {
     "_id": "David Brown (saxophonist and guitarist, Brazzaville, Beck)",
     "names": [
-      "David Brown (saxophonist and guitarist, Brazzaville, Beck)"
-    ]
+      "David Brown"
+    ],
+    "disambiguation": "Saxophonist and guitarist with Brazzaville and Beck"
   },
   {
     "_id": "Mike Boito",
@@ -6342,8 +6356,9 @@
   {
     "_id": "Jimmy Johnson (session guitarist)",
     "names": [
-      "Jimmy Johnson (session guitarist)"
-    ]
+      "Jimmy Johnson"
+    ],
+    "disambiguation": "Session guitarist with Aretha Franklin"
   },
   {
     "_id": "David Hood",
@@ -6373,7 +6388,8 @@
     "_id": "Tim Henson",
     "names": [
       "Tim Henson"
-    ]
+    ],
+    "disambiguation": "Appears on Cat Stevens’s “Killin’ Time”"
   },
   {
     "_id": "Claude Dupras",
@@ -6384,8 +6400,9 @@
   {
     "_id": "Reggie Young (session guitarist)",
     "names": [
-      "Reggie Young (session guitarist)"
-    ]
+      "Reggie Young"
+    ],
+    "disambiguation": "Session guitarist with Willie Nelson"
   },
   {
     "_id": "Weldon Myrick",
@@ -8010,8 +8027,9 @@
   {
     "_id": "Greg Smith (American woodwinds player)",
     "names": [
-      "Greg Smith (American woodwinds player)"
-    ]
+      "Greg Smith"
+    ],
+    "disambiguation": "American woodwind player"
   },
   {
     "_id": "Beverly Dahike-Smith",
@@ -8472,8 +8490,9 @@
   {
     "_id": "Jackie Jackson (bassist)",
     "names": [
-      "Jackie Jackson (bassist)"
-    ]
+      "Jackie Jackson"
+    ],
+    "disambiguation": "Bassist with Toots and the Maytals"
   },
   {
     "_id": "Art Garfunkel",
@@ -8664,8 +8683,9 @@
   {
     "_id": "Al Casey (Wrecking Crew guitarist, 1936-2006)",
     "names": [
-      "Al Casey (Wrecking Crew guitarist, 1936-2006)"
-    ]
+      "Al Casey"
+    ],
+    "disambiguation": "Wrecking Crew guitarist (1936–2006)"
   },
   {
     "_id": "Joseph DiFiore",
@@ -9372,8 +9392,9 @@
   {
     "_id": "Martin Jackson (Swing Out Sister drummer)",
     "names": [
-      "Martin Jackson (Swing Out Sister drummer)"
-    ]
+      "Martin Jackson"
+    ],
+    "disambiguation": "Drummer with Swing Out Sister"
   },
   {
     "_id": "Barry Adamson",
@@ -9408,8 +9429,9 @@
   {
     "_id": "Dave Holland (British jazz bassist)",
     "names": [
-      "Dave Holland (British jazz bassist)"
-    ]
+      "Dave Holland"
+    ],
+    "disambiguation": "British jazz bassist with Miles Davis"
   },
   {
     "_id": "Harvey Brooks",
@@ -9540,8 +9562,9 @@
   {
     "_id": "Steve Earle (Afghan Whigs drummer)",
     "names": [
-      "Steve Earle (Afghan Whigs drummer)"
-    ]
+      "Steve Earle"
+    ],
+    "disambiguation": "Drummer with the Afghan Whigs"
   },
   {
     "_id": "Rick McCollum",
@@ -11053,8 +11076,9 @@
   {
     "_id": "Dave Coleman (drummer)",
     "names": [
-      "Dave Coleman (drummer)"
-    ]
+      "Dave Coleman"
+    ],
+    "disambiguation": "Drummer with Freddie Slack"
   },
   {
     "_id": "Margaret Whiting",
@@ -11143,8 +11167,9 @@
   {
     "_id": "Ray Brown (jazz bassist)",
     "names": [
-      "Ray Brown (jazz bassist)"
-    ]
+      "Ray Brown"
+    ],
+    "disambiguation": "Jazz bassist with Duke Ellington and Dizzy Gillespie"
   },
   {
     "_id": "Joe Pass",
@@ -11300,7 +11325,8 @@
     "_id": "John Marshall",
     "names": [
       "John Marshall"
-    ]
+    ],
+    "disambiguation": "Recorded with Soft Machine"
   },
   {
     "_id": "Kevin Ayers",
@@ -11954,8 +11980,9 @@
   {
     "_id": "Mike Edwards (Jesus Jones singer)",
     "names": [
-      "Mike Edwards (Jesus Jones singer)"
-    ]
+      "Mike Edwards"
+    ],
+    "disambiguation": "Singer with Jesus Jones"
   },
   {
     "_id": "Jerry De Borg",
@@ -12032,8 +12059,9 @@
   {
     "_id": "Greg Brown (Cake)",
     "names": [
-      "Greg Brown (Cake)"
-    ]
+      "Greg Brown"
+    ],
+    "disambiguation": "Cake"
   },
   {
     "_id": "Vincent Di Fiore",
@@ -12512,8 +12540,9 @@
   {
     "_id": "James Murphy (guitarist)",
     "names": [
-      "James Murphy (guitarist)"
-    ]
+      "James Murphy"
+    ],
+    "disambiguation": "Guitarist with Testament and Death"
   },
   {
     "_id": "Chuck Billy",
@@ -12939,8 +12968,9 @@
   {
     "_id": "Charles Davis (American jazz trumpeter)",
     "names": [
-      "Charles Davis (American jazz trumpeter)"
-    ]
+      "Charles Davis"
+    ],
+    "disambiguation": "American jazz trumpeter"
   },
   {
     "_id": "George Doering",
@@ -13155,8 +13185,9 @@
   {
     "_id": "Michael Thompson (American guitarist)",
     "names": [
-      "Michael Thompson (American guitarist)"
-    ]
+      "Michael Thompson"
+    ],
+    "disambiguation": "American guitarist with Cher and Quincy Jones"
   },
   {
     "_id": "Alan Pasqua",
@@ -13317,8 +13348,9 @@
   {
     "_id": "John Mitchell (woodwind player)",
     "names": [
-      "John Mitchell (woodwind player)"
-    ]
+      "John Mitchell"
+    ],
+    "disambiguation": "Woodwind player with Ray Charles"
   },
   {
     "_id": "Armen Ksajikian",
@@ -14187,8 +14219,9 @@
   {
     "_id": "Chris Hughes (drummer)",
     "names": [
-      "Chris Hughes (drummer)"
-    ]
+      "Chris Hughes"
+    ],
+    "disambiguation": "Drummer with Tori Amos and Robert Plant"
   },
   {
     "_id": "Will Gregory",
@@ -14307,8 +14340,9 @@
   {
     "_id": "Paul Dean (Loverboy guitarist)",
     "names": [
-      "Paul Dean (Loverboy guitarist)"
-    ]
+      "Paul Dean"
+    ],
+    "disambiguation": "Guitarist with Loverboy"
   },
   {
     "_id": "David Foster",
@@ -14710,8 +14744,9 @@
   {
     "_id": "Paul Williams (British singer)",
     "names": [
-      "Paul Williams (British singer)"
-    ]
+      "Paul Williams"
+    ],
+    "disambiguation": "British singer with Juicy Lucy"
   },
   {
     "_id": "John Denver",
@@ -15220,8 +15255,9 @@
   {
     "_id": "James Murphy (LCD Soundsystem leader)",
     "names": [
-      "James Murphy (LCD Soundsystem leader)"
-    ]
+      "James Murphy"
+    ],
+    "disambiguation": "Leader of LCD Soundsystem"
   },
   {
     "_id": "Patrick Mahoney",
@@ -15773,8 +15809,9 @@
   {
     "_id": "John Williams (classical guitarist)",
     "names": [
-      "John Williams (classical guitarist)"
-    ]
+      "John Williams"
+    ],
+    "disambiguation": "Classical guitarist"
   },
   {
     "_id": "Etta James",
@@ -15828,7 +15865,8 @@
     "_id": "Bob Burns",
     "names": [
       "Bob Burns"
-    ]
+    ],
+    "disambiguation": "Recorded with Lynyrd Skynyrd"
   },
   {
     "_id": "Ed King",
@@ -16217,8 +16255,9 @@
   {
     "_id": "Andy Bell (Oasis)",
     "names": [
-      "Andy Bell (Oasis)"
-    ]
+      "Andy Bell"
+    ],
+    "disambiguation": "Oasis and Ride"
   },
   {
     "_id": "Zak Starkey",
@@ -17292,7 +17331,8 @@
     "_id": "Matt Johnson",
     "names": [
       "Matt Johnson"
-    ]
+    ],
+    "disambiguation": "The The"
   },
   {
     "_id": "Dave Clayton",
@@ -17303,8 +17343,9 @@
   {
     "_id": "Dave Palmer (drummer)",
     "names": [
-      "Dave Palmer (drummer)"
-    ]
+      "Dave Palmer"
+    ],
+    "disambiguation": "Drummer with The The"
   },
   {
     "_id": "Warne Livesey",
@@ -17471,8 +17512,9 @@
   {
     "_id": "Gerard Smith (TV on the Radio member)",
     "names": [
-      "Gerard Smith (TV on the Radio member)"
-    ]
+      "Gerard Smith"
+    ],
+    "disambiguation": "Member of TV on the Radio"
   },
   {
     "_id": "Katrina Ford",
@@ -17531,8 +17573,9 @@
   {
     "_id": "Chris Taylor (Grizzly Bear)",
     "names": [
-      "Chris Taylor (Grizzly Bear)"
-    ]
+      "Chris Taylor"
+    ],
+    "disambiguation": "Grizzly Bear"
   },
   {
     "_id": "Stuart Bogie",
@@ -17579,8 +17622,9 @@
   {
     "_id": "Sam Brown (British singer songwriter)",
     "names": [
-      "Sam Brown (British singer songwriter)"
-    ]
+      "Sam Brown"
+    ],
+    "disambiguation": "British singer-songwriter"
   },
   {
     "_id": "Billy Jenkins",
@@ -17628,7 +17672,8 @@
     "_id": "David Cross",
     "names": [
       "David Cross"
-    ]
+    ],
+    "disambiguation": "Appears on “Do They Know It’s Hallowe’en?”"
   },
   {
     "_id": "Liane Balaban",
@@ -17868,7 +17913,8 @@
     "_id": "David Jackson",
     "names": [
       "David Jackson"
-    ]
+    ],
+    "disambiguation": "Recorded with Jimmy Buffett and John Denver"
   },
   {
     "_id": "Matt Betton",
@@ -18785,8 +18831,9 @@
   {
     "_id": "Chris Brown (American pianist)",
     "names": [
-      "Chris Brown (American pianist)"
-    ]
+      "Chris Brown"
+    ],
+    "disambiguation": "American pianist who recorded with Bob Ostertag"
   },
   {
     "_id": "Trevor Dunn",
@@ -18953,8 +19000,9 @@
   {
     "_id": "Gerard Smith (Phantom Tollboth bassist)",
     "names": [
-      "Gerard Smith (Phantom Tollboth bassist)"
-    ]
+      "Gerard Smith"
+    ],
+    "disambiguation": "Bassist with Phantom Tollbooth"
   },
   {
     "_id": "Jon Coats",
@@ -19001,8 +19049,9 @@
   {
     "_id": "Mike Edwards (Electric Light Orchestra cellist)",
     "names": [
-      "Mike Edwards (Electric Light Orchestra cellist)"
-    ]
+      "Mike Edwards"
+    ],
+    "disambiguation": "Cellist with Electric Light Orchestra"
   },
   {
     "_id": "Richard Tandy",
@@ -19523,8 +19572,9 @@
   {
     "_id": "Jack Lawrence (American bluegrass guitarist)",
     "names": [
-      "Jack Lawrence (American bluegrass guitarist)"
-    ]
+      "Jack Lawrence"
+    ],
+    "disambiguation": "American bluegrass guitarist with Doc Watson"
   },
   {
     "_id": "Curley Sechler",
@@ -19932,7 +19982,8 @@
     "_id": "George Johnson",
     "names": [
       "George Johnson"
-    ]
+    ],
+    "disambiguation": "Recorded with the Brothers Johnson"
   },
   {
     "_id": "Gavin Christopher",
@@ -20867,8 +20918,9 @@
   {
     "_id": "Eric Johnson (American guitarist and solo artist)",
     "names": [
-      "Eric Johnson (American guitarist and solo artist)"
-    ]
+      "Eric Johnson"
+    ],
+    "disambiguation": "American guitarist and solo artist"
   },
   {
     "_id": "Tomás Ramirez",
@@ -21612,8 +21664,9 @@
   {
     "_id": "Chris Carter (Dramarama)",
     "names": [
-      "Chris Carter (Dramarama)"
-    ]
+      "Chris Carter"
+    ],
+    "disambiguation": "Dramarama"
   },
   {
     "_id": "Dan Miller",
@@ -21715,7 +21768,8 @@
     "_id": "Andy Scott",
     "names": [
       "Andy Scott"
-    ]
+    ],
+    "disambiguation": "Recorded with the Sweet"
   },
   {
     "_id": "Mal McNulty",
@@ -21810,8 +21864,9 @@
   {
     "_id": "Justin Adams (British guitarist)",
     "names": [
-      "Justin Adams (British guitarist)"
-    ]
+      "Justin Adams"
+    ],
+    "disambiguation": "British guitarist who recorded with Robert Plant"
   },
   {
     "_id": "John Baggott",
@@ -21912,8 +21967,9 @@
   {
     "_id": "Chris Brown (British keyboardist)",
     "names": [
-      "Chris Brown (British keyboardist)"
-    ]
+      "Chris Brown"
+    ],
+    "disambiguation": "British keyboardist who recorded with Robert Plant"
   },
   {
     "_id": "Paul Lockie",
@@ -21924,8 +21980,9 @@
   {
     "_id": "Steve Miller (British pianist)",
     "names": [
-      "Steve Miller (British pianist)"
-    ]
+      "Steve Miller"
+    ],
+    "disambiguation": "British pianist who recorded with Robert Plant"
   },
   {
     "_id": "Alexis Corner",
@@ -22176,8 +22233,9 @@
   {
     "_id": "Greg Smith (American session keyboardist)",
     "names": [
-      "Greg Smith (American session keyboardist)"
-    ]
+      "Greg Smith"
+    ],
+    "disambiguation": "American session keyboardist"
   },
   {
     "_id": "Leon Ngudu Chancler",
@@ -22404,8 +22462,9 @@
   {
     "_id": "Jack Lawrence (American bassist)",
     "names": [
-      "Jack Lawrence (American bassist)"
-    ]
+      "Jack Lawrence"
+    ],
+    "disambiguation": "American bassist with the Raconteurs"
   },
   {
     "_id": "Jack Hale",
@@ -23905,8 +23964,9 @@
   {
     "_id": "Mick Jones (The Clash guitarist)",
     "names": [
-      "Mick Jones (The Clash guitarist)"
-    ]
+      "Mick Jones"
+    ],
+    "disambiguation": "Guitarist with the Clash"
   },
   {
     "_id": "Paul Simonon",
@@ -24472,8 +24532,9 @@
   {
     "_id": "Reggie Young (trombonist)",
     "names": [
-      "Reggie Young (trombonist)"
-    ]
+      "Reggie Young"
+    ],
+    "disambiguation": "Trombonist with Quincy Jones"
   },
   {
     "_id": "Pete Christlieb",
@@ -24532,8 +24593,9 @@
   {
     "_id": "Nancy Wilson (singer)",
     "names": [
-      "Nancy Wilson (singer)"
-    ]
+      "Nancy Wilson"
+    ],
+    "disambiguation": "Singer who recorded with Quincy Jones"
   },
   {
     "_id": "Bridgette Bryant",
@@ -24598,8 +24660,9 @@
   {
     "_id": "David Thomas (Take 6)",
     "names": [
-      "David Thomas (Take 6)"
-    ]
+      "David Thomas"
+    ],
+    "disambiguation": "Take 6"
   },
   {
     "_id": "Joey Kibble",
@@ -25350,7 +25413,8 @@
     "_id": "Sam Rivers",
     "names": [
       "Sam Rivers"
-    ]
+    ],
+    "disambiguation": "Recorded with Limp Bizkit"
   },
   {
     "_id": "Fred Durst",
@@ -25607,8 +25671,9 @@
   {
     "_id": "Alan White (Yes drummer)",
     "names": [
-      "Alan White (Yes drummer)"
-    ]
+      "Alan White"
+    ],
+    "disambiguation": "Drummer with Yes"
   },
   {
     "_id": "Trevor Horn",
@@ -26405,8 +26470,9 @@
   {
     "_id": "Charles Clark (The Floaters)",
     "names": [
-      "Charles Clark (The Floaters)"
-    ]
+      "Charles Clark"
+    ],
+    "disambiguation": "The Floaters"
   },
   {
     "_id": "Larry Cunningham",
@@ -26603,8 +26669,9 @@
   {
     "_id": "Charles Davis (American jazz saxophonist)",
     "names": [
-      "Charles Davis (American jazz saxophonist)"
-    ]
+      "Charles Davis"
+    ],
+    "disambiguation": "American jazz saxophonist"
   },
   {
     "_id": "Lloyd Michels",
@@ -26699,8 +26766,9 @@
   {
     "_id": "John Williams (bassist)",
     "names": [
-      "John Williams (bassist)"
-    ]
+      "John Williams"
+    ],
+    "disambiguation": "Bassist with Billy Cobham"
   },
   {
     "_id": "Lauren Wood",
@@ -26903,8 +26971,9 @@
   {
     "_id": "Justin Adams (American session guitarist)",
     "names": [
-      "Justin Adams (American session guitarist)"
-    ]
+      "Justin Adams"
+    ],
+    "disambiguation": "American session guitarist with Little Richard"
   },
   {
     "_id": "Huey \"Piano\" Smith",
@@ -27005,8 +27074,9 @@
   {
     "_id": "David Williams (American session guitarist)",
     "names": [
-      "David Williams (American session guitarist)"
-    ]
+      "David Williams"
+    ],
+    "disambiguation": "American session guitarist with Michael Jackson"
   },
   {
     "_id": "Brian Banks",
@@ -27618,8 +27688,9 @@
   {
     "_id": "Chris Carter (Throbbing Gristle)",
     "names": [
-      "Chris Carter (Throbbing Gristle)"
-    ]
+      "Chris Carter"
+    ],
+    "disambiguation": "Throbbing Gristle"
   },
   {
     "_id": "Don Joyce",
@@ -28189,7 +28260,8 @@
     "_id": "Dan Brown",
     "names": [
       "Dan Brown"
-    ]
+    ],
+    "disambiguation": "Recorded with ’68 Comeback"
   },
   {
     "_id": "Greg Cartwright",
@@ -28404,8 +28476,9 @@
   {
     "_id": "Paul Gray (UFO bassist)",
     "names": [
-      "Paul Gray (UFO bassist)"
-    ]
+      "Paul Gray"
+    ],
+    "disambiguation": "Bassist with UFO"
   },
   {
     "_id": "Paul Raymond",
@@ -28645,7 +28718,8 @@
     "_id": "Richard Young",
     "names": [
       "Richard Young"
-    ]
+    ],
+    "disambiguation": "Appears on ASAP’s “The Lion”"
   },
   {
     "_id": "Robin Clayton",
@@ -28854,8 +28928,9 @@
   {
     "_id": "Michael Thompson (British classical horn player)",
     "names": [
-      "Michael Thompson (British classical horn player)"
-    ]
+      "Michael Thompson"
+    ],
+    "disambiguation": "British classical horn player"
   },
   {
     "_id": "Richard Bissill",
@@ -28878,8 +28953,9 @@
   {
     "_id": "Kevin Robinson (trumpeter)",
     "names": [
-      "Kevin Robinson (trumpeter)"
-    ]
+      "Kevin Robinson"
+    ],
+    "disambiguation": "Trumpeter with Paul McCartney"
   },
   {
     "_id": "Chris \"Snake\" Davis",
@@ -29232,8 +29308,9 @@
   {
     "_id": "Charles Clark (Astrid)",
     "names": [
-      "Charles Clark (Astrid)"
-    ]
+      "Charles Clark"
+    ],
+    "disambiguation": "Astrid"
   },
   {
     "_id": "Alex Kapranos",
@@ -29406,8 +29483,9 @@
   {
     "_id": "David Thomas (Pere Ubu)",
     "names": [
-      "David Thomas (Pere Ubu)"
-    ]
+      "David Thomas"
+    ],
+    "disambiguation": "Pere Ubu"
   },
   {
     "_id": "Kym Bradshaw",
@@ -30506,8 +30584,9 @@
   {
     "_id": "John Williams (British baritone saxophonist)",
     "names": [
-      "John Williams (British baritone saxophonist)"
-    ]
+      "John Williams"
+    ],
+    "disambiguation": "British baritone saxophonist"
   },
   {
     "_id": "Dave Amis",
@@ -30836,8 +30915,9 @@
   {
     "_id": "Steve Earle (American singer-songwriter)",
     "names": [
-      "Steve Earle (American singer-songwriter)"
-    ]
+      "Steve Earle"
+    ],
+    "disambiguation": "American singer-songwriter"
   },
   {
     "_id": "Joachim Cooder",
@@ -31160,8 +31240,9 @@
   {
     "_id": "David Brown (Billy Joel guitarist)",
     "names": [
-      "David Brown (Billy Joel guitarist)"
-    ]
+      "David Brown"
+    ],
+    "disambiguation": "Guitarist with Billy Joel"
   },
   {
     "_id": "Geoff Britton",
@@ -31797,8 +31878,9 @@
   {
     "_id": "Jim McCarty (guitarist)",
     "names": [
-      "Jim McCarty (guitarist)"
-    ]
+      "Jim McCarty"
+    ],
+    "disambiguation": "Guitarist with Cactus"
   },
   {
     "_id": "Rusty Day",
@@ -31857,8 +31939,9 @@
   {
     "_id": "Jack Johnson (singer-songwriter)",
     "names": [
-      "Jack Johnson (singer-songwriter)"
-    ]
+      "Jack Johnson"
+    ],
+    "disambiguation": "Singer-songwriter"
   },
   {
     "_id": "Michael Beinhorn",
@@ -32049,8 +32132,9 @@
   {
     "_id": "Jeff Martin (Racer X)",
     "names": [
-      "Jeff Martin (Racer X)"
-    ]
+      "Jeff Martin"
+    ],
+    "disambiguation": "Racer X"
   },
   {
     "_id": "Mike Mani",
@@ -32589,8 +32673,9 @@
   {
     "_id": "Paul Collins (Beirut bassist)",
     "names": [
-      "Paul Collins (Beirut bassist)"
-    ]
+      "Paul Collins"
+    ],
+    "disambiguation": "Bassist with Beirut"
   },
   {
     "_id": "Jon Natchez",
@@ -32865,8 +32950,9 @@
   {
     "_id": "Chris Brown (American R&B singer)",
     "names": [
-      "Chris Brown (American R&B singer)"
-    ]
+      "Chris Brown"
+    ],
+    "disambiguation": "American R&B singer"
   },
   {
     "_id": "Thomas Hatcher",
@@ -32925,8 +33011,9 @@
   {
     "_id": "Randy Jackson (Jackson 5 singer)",
     "names": [
-      "Randy Jackson (Jackson 5 singer)"
-    ]
+      "Randy Jackson"
+    ],
+    "disambiguation": "Singer with the Jackson 5"
   },
   {
     "_id": "Doris Day",
@@ -34042,8 +34129,9 @@
   {
     "_id": "Dave Holland (Judas Priest drummer)",
     "names": [
-      "Dave Holland (Judas Priest drummer)"
-    ]
+      "Dave Holland"
+    ],
+    "disambiguation": "Drummer with Judas Priest"
   },
   {
     "_id": "Chad Sexton",
@@ -34102,8 +34190,9 @@
   {
     "_id": "Al Casey (American jazz guitarist, 1915-2005)",
     "names": [
-      "Al Casey (American jazz guitarist, 1915-2005)"
-    ]
+      "Al Casey"
+    ],
+    "disambiguation": "American jazz guitarist (1915–2005)"
   },
   {
     "_id": "Lionel Hampton",
@@ -36288,8 +36377,9 @@
   {
     "_id": "Sam Brown (American jazz guitarist)",
     "names": [
-      "Sam Brown (American jazz guitarist)"
-    ]
+      "Sam Brown"
+    ],
+    "disambiguation": "American jazz guitarist"
   },
   {
     "_id": "Joe LaBarbera",
@@ -36366,8 +36456,9 @@
   {
     "_id": "David Williams (jazz bassist)",
     "names": [
-      "David Williams (jazz bassist)"
-    ]
+      "David Williams"
+    ],
+    "disambiguation": "Jazz bassist with Kenny Barron"
   },
   {
     "_id": "Ray Armando",
@@ -36654,8 +36745,9 @@
   {
     "_id": "John Ashton (Psychedelic Furs guitarist)",
     "names": [
-      "John Ashton (Psychedelic Furs guitarist)"
-    ]
+      "John Ashton"
+    ],
+    "disambiguation": "Guitarist with the Psychedelic Furs"
   },
   {
     "_id": "Richard Butler",
@@ -37369,7 +37461,8 @@
     "_id": "Sarah Wilson",
     "names": [
       "Sarah Wilson"
-    ]
+    ],
+    "disambiguation": "Recorded with Angus and Julia Stone"
   },
   {
     "_id": "John Metcalfe",
@@ -37386,8 +37479,9 @@
   {
     "_id": "Don Preston (Frank Zappa keyboardist)",
     "names": [
-      "Don Preston (Frank Zappa keyboardist)"
-    ]
+      "Don Preston"
+    ],
+    "disambiguation": "Keyboardist with Frank Zappa"
   },
   {
     "_id": "Bunk Gardner",
@@ -38514,8 +38608,9 @@
   {
     "_id": "Eric Johnson (Archers of Loaf guitarist)",
     "names": [
-      "Eric Johnson (Archers of Loaf guitarist)"
-    ]
+      "Eric Johnson"
+    ],
+    "disambiguation": "Guitarist with Archers of Loaf"
   },
   {
     "_id": "Matt Gentling",
@@ -38526,8 +38621,9 @@
   {
     "_id": "Mark Price (Archers of Loaf)",
     "names": [
-      "Mark Price (Archers of Loaf)"
-    ]
+      "Mark Price"
+    ],
+    "disambiguation": "Archers of Loaf"
   },
   {
     "_id": "Martin Hathaway",
@@ -38539,7 +38635,8 @@
     "_id": "Steve Hamilton",
     "names": [
       "Steve Hamilton"
-    ]
+    ],
+    "disambiguation": "Appears on Radiohead’s “The National Anthem”"
   },
   {
     "_id": "Mark Lockheart",
@@ -38767,8 +38864,9 @@
     "_id": "Paul Douglas",
     "names": [
       "Paul Douglas",
-      "Paul Williams (Toots and the Maytals drummer"
-    ]
+      "Paul Williams"
+    ],
+    "disambiguation": "Drummer with Toots and the Maytals"
   },
   {
     "_id": "Charles \"The Bulge\" Farquharson",
@@ -38954,7 +39052,8 @@
     "_id": "Peter Phillips",
     "names": [
       "Peter Phillips"
-    ]
+    ],
+    "disambiguation": "Recorded with Sleepyhead"
   },
   {
     "_id": "Steve Albini",
@@ -41287,8 +41386,9 @@
   {
     "_id": "Peter Wolf (J. Geils Band)",
     "names": [
-      "Peter Wolf (J. Geils Band)"
-    ]
+      "Peter Wolf"
+    ],
+    "disambiguation": "The J. Geils Band"
   },
   {
     "_id": "Seth Justman",
@@ -41947,8 +42047,9 @@
   {
     "_id": "Don Preston (Joe Cocker guitarist)",
     "names": [
-      "Don Preston (Joe Cocker guitarist)"
-    ]
+      "Don Preston"
+    ],
+    "disambiguation": "Guitarist with Joe Cocker"
   },
   {
     "_id": "Rita Coolidge",
@@ -42247,8 +42348,9 @@
   {
     "_id": "Greg Brown (producer and composer)",
     "names": [
-      "Greg Brown (producer and composer)"
-    ]
+      "Greg Brown"
+    ],
+    "disambiguation": "Producer and composer who recorded with Stevie Wonder"
   },
   {
     "_id": "Bobbi Humphrey",
@@ -42782,8 +42884,9 @@
   {
     "_id": "John Ashton (Arctic Monkeys touring musician)",
     "names": [
-      "John Ashton (Arctic Monkeys touring musician)"
-    ]
+      "John Ashton"
+    ],
+    "disambiguation": "Touring musician with Arctic Monkeys"
   },
   {
     "_id": "Alison Mosshart",
@@ -43365,8 +43468,9 @@
   {
     "_id": "Charles Clark (American jazz bassist)",
     "names": [
-      "Charles Clark (American jazz bassist)"
-    ]
+      "Charles Clark"
+    ],
+    "disambiguation": "American jazz bassist"
   },
   {
     "_id": "Leonard Jones",
@@ -43672,8 +43776,9 @@
   {
     "_id": "Roger Lewis (Inner Circle)",
     "names": [
-      "Roger Lewis (Inner Circle)"
-    ]
+      "Roger Lewis"
+    ],
+    "disambiguation": "Inner Circle"
   },
   {
     "_id": "Lancelot Hall",
@@ -43909,8 +44014,9 @@
   {
     "_id": "John Taylor (British pianist)",
     "names": [
-      "John Taylor (British pianist)"
-    ]
+      "John Taylor"
+    ],
+    "disambiguation": "British pianist who recorded with David Sylvian"
   },
   {
     "_id": "Steve Nye",
@@ -44089,8 +44195,9 @@
   {
     "_id": "Mark Price (All About Eve drummer)",
     "names": [
-      "Mark Price (All About Eve drummer)"
-    ]
+      "Mark Price"
+    ],
+    "disambiguation": "Drummer with All About Eve"
   },
   {
     "_id": "Andy Cousin",
@@ -48793,8 +48900,9 @@
   {
     "_id": "Chris Hughes (woodwinds player)",
     "names": [
-      "Chris Hughes (woodwinds player)"
-    ]
+      "Chris Hughes"
+    ],
+    "disambiguation": "Woodwind player with Ace"
   },
   {
     "_id": "Mick Eve",
@@ -48877,8 +48985,9 @@
   {
     "_id": "John Hall (American session musician)",
     "names": [
-      "John Hall (American session musician)"
-    ]
+      "John Hall"
+    ],
+    "disambiguation": "American session musician who recorded with Jackson Browne"
   },
   {
     "_id": "Quitman Dennis",
@@ -49033,8 +49142,9 @@
   {
     "_id": "Jack Johnson (guitarist)",
     "names": [
-      "Jack Johnson (guitarist)"
-    ]
+      "Jack Johnson"
+    ],
+    "disambiguation": "Guitarist with Alice Cooper"
   },
   {
     "_id": "Mark Frazier",
@@ -49399,8 +49509,9 @@
   {
     "_id": "Greg Smith (French horn player)",
     "names": [
-      "Greg Smith (French horn player)"
-    ]
+      "Greg Smith"
+    ],
+    "disambiguation": "French horn player with David Byrne"
   },
   {
     "_id": "Tom Gandey",
@@ -49879,8 +49990,9 @@
   {
     "_id": "Andy Bell (Erasure vocalist)",
     "names": [
-      "Andy Bell (Erasure vocalist)"
-    ]
+      "Andy Bell"
+    ],
+    "disambiguation": "Singer with Erasure"
   },
   {
     "_id": "Selena Gomez",
@@ -50414,8 +50526,9 @@
   {
     "_id": "John Williams (American film composer and pianist)",
     "names": [
-      "John Williams (American film composer and pianist)"
-    ]
+      "John Williams"
+    ],
+    "disambiguation": "American film composer and pianist"
   },
   {
     "_id": "John Cave",
@@ -51454,7 +51567,8 @@
     "_id": "Justin Sullivan",
     "names": [
       "Justin Sullivan"
-    ]
+    ],
+    "disambiguation": "Recorded with New Model Army"
   },
   {
     "_id": "Joolz Denby",
@@ -52843,7 +52957,8 @@
     "_id": "Mike Barnett",
     "names": [
       "Mike Barnett"
-    ]
+    ],
+    "disambiguation": "Recorded with Adrian Belew"
   },
   {
     "_id": "Grant Lee Phillips",
@@ -52938,8 +53053,9 @@
   {
     "_id": "Dave Palmer (keyboardist)",
     "names": [
-      "Dave Palmer (keyboardist)"
-    ]
+      "Dave Palmer"
+    ],
+    "disambiguation": "Keyboardist with Aimee Mann"
   },
   {
     "_id": "Milt Sutton",
@@ -52980,9 +53096,10 @@
   {
     "_id": "Dave Coleman (cellist)",
     "names": [
-      "Dave Coleman (cellist)",
+      "Dave Coleman",
       "David Coleman"
-    ]
+    ],
+    "disambiguation": "Cellist with Aimee Mann and Prince"
   },
   {
     "_id": "Nicolas Godin",
@@ -53065,8 +53182,9 @@
   {
     "_id": "Alan White (Oasis drummer)",
     "names": [
-      "Alan White (Oasis drummer)"
-    ]
+      "Alan White"
+    ],
+    "disambiguation": "Drummer with Oasis"
   },
   {
     "_id": "Paul Stacey",
@@ -53258,7 +53376,8 @@
     "_id": "Leroy Williams",
     "names": [
       "Leroy Williams"
-    ]
+    ],
+    "disambiguation": "Appears on Jaco Pastorius’s “Opus Pocus”"
   },
   {
     "_id": "Alex Darqui",
@@ -53323,8 +53442,9 @@
   {
     "_id": "Nancy Wilson (Heart)",
     "names": [
-      "Nancy Wilson (Heart)"
-    ]
+      "Nancy Wilson"
+    ],
+    "disambiguation": "Heart"
   },
   {
     "_id": "Michael Derosier",
@@ -53401,8 +53521,9 @@
   {
     "_id": "Chris Hughes (Beep Beep)",
     "names": [
-      "Chris Hughes (Beep Beep)"
-    ]
+      "Chris Hughes"
+    ],
+    "disambiguation": "Beep Beep"
   },
   {
     "_id": "Joel Petersen",
@@ -53756,8 +53877,9 @@
   {
     "_id": "Chris Taylor (drummer)",
     "names": [
-      "Chris Taylor (drummer)"
-    ]
+      "Chris Taylor"
+    ],
+    "disambiguation": "Drummer with the Cult"
   },
   {
     "_id": "Les Warner",
@@ -53936,8 +54058,9 @@
   {
     "_id": "Paul Collins (The Nerves)",
     "names": [
-      "Paul Collins (The Nerves)"
-    ]
+      "Paul Collins"
+    ],
+    "disambiguation": "The Nerves"
   },
   {
     "_id": "Robert Schneider",
@@ -53948,8 +54071,9 @@
   {
     "_id": "John Hill (Apples in Stereo guitarist)",
     "names": [
-      "John Hill (Apples in Stereo guitarist)"
-    ]
+      "John Hill"
+    ],
+    "disambiguation": "Guitarist with the Apples in Stereo"
   },
   {
     "_id": "Eric Allen",
@@ -53984,8 +54108,9 @@
   {
     "_id": "Paul Dean (X-Ray Spex bassist)",
     "names": [
-      "Paul Dean (X-Ray Spex bassist)"
-    ]
+      "Paul Dean"
+    ],
+    "disambiguation": "Bassist with X-Ray Spex"
   },
   {
     "_id": "Poly Styrene",
@@ -54820,8 +54945,9 @@
   {
     "_id": "John Hall (cellist)",
     "names": [
-      "John Hall (cellist)"
-    ]
+      "John Hall"
+    ],
+    "disambiguation": "Cellist who recorded with the Beatles"
   },
   {
     "_id": "Terry Doran",
@@ -54856,8 +54982,9 @@
   {
     "_id": "Dick Morgan (woodwinds player)",
     "names": [
-      "Dick Morgan (woodwinds player)"
-    ]
+      "Dick Morgan"
+    ],
+    "disambiguation": "Woodwind player who recorded with the Beatles"
   },
   {
     "_id": "Mike Winfield",
@@ -56322,8 +56449,9 @@
   {
     "_id": "Roger Lewis (Dirty Dozen Brass Band)",
     "names": [
-      "Roger Lewis (Dirty Dozen Brass Band)"
-    ]
+      "Roger Lewis"
+    ],
+    "disambiguation": "Dirty Dozen Brass Band"
   },
   {
     "_id": "Gregory Davis",
@@ -56916,8 +57044,9 @@
   {
     "_id": "Tony Hall (bassist)",
     "names": [
-      "Tony Hall (bassist)"
-    ]
+      "Tony Hall"
+    ],
+    "disambiguation": "Bassist with Dr. John"
   },
   {
     "_id": "Brian Stoltz",
@@ -57205,7 +57334,8 @@
     "_id": "Tony Martin",
     "names": [
       "Tony Martin"
-    ]
+    ],
+    "disambiguation": "Appears on the Beach Boys’ “Sail On, Sailor”"
   },
   {
     "_id": "Howard Roberts",
@@ -58066,8 +58196,9 @@
   {
     "_id": "Jim McCarty (Yardbirds drummer)",
     "names": [
-      "Jim McCarty (Yardbirds drummer)"
-    ]
+      "Jim McCarty"
+    ],
+    "disambiguation": "Drummer with the Yardbirds"
   },
   {
     "_id": "Brian Auger",
@@ -58330,8 +58461,9 @@
   {
     "_id": "Tony Hall (British saxophonist)",
     "names": [
-      "Tony Hall (British saxophonist)"
-    ]
+      "Tony Hall"
+    ],
+    "disambiguation": "British saxophonist"
   },
   {
     "_id": "Ken Ascher",
@@ -58661,8 +58793,9 @@
   {
     "_id": "John Mitchell (British singer and guitarist)",
     "names": [
-      "John Mitchell (British singer and guitarist)"
-    ]
+      "John Mitchell"
+    ],
+    "disambiguation": "British singer and guitarist"
   },
   {
     "_id": "Reid Anderson",
@@ -59477,8 +59610,9 @@
   {
     "_id": "Kevin Robinson (guitarist and drummer)",
     "names": [
-      "Kevin Robinson (guitarist and drummer)"
-    ]
+      "Kevin Robinson"
+    ],
+    "disambiguation": "Guitarist and drummer"
   },
   {
     "_id": "Lady Miss Kier",
@@ -59879,8 +60013,9 @@
   {
     "_id": "David Williams (classical violinist)",
     "names": [
-      "David Williams (classical violinist)"
-    ]
+      "David Williams"
+    ],
+    "disambiguation": "Classical violinist"
   },
   {
     "_id": "Nicholas Maxted-Jones",
@@ -60041,8 +60176,9 @@
   {
     "_id": "Martin Jackson (classical cellist)",
     "names": [
-      "Martin Jackson (classical cellist)"
-    ]
+      "Martin Jackson"
+    ],
+    "disambiguation": "Classical cellist"
   },
   {
     "_id": "Keith Glossop",
@@ -60089,8 +60225,9 @@
   {
     "_id": "John Hill (classical double bassist)",
     "names": [
-      "John Hill (classical double bassist)"
-    ]
+      "John Hill"
+    ],
+    "disambiguation": "Classical double bassist"
   },
   {
     "_id": "Simon Hetherington",
@@ -60300,8 +60437,9 @@
   {
     "_id": "Ray Brown (British classical trombonist)",
     "names": [
-      "Ray Brown (British classical trombonist)"
-    ]
+      "Ray Brown"
+    ],
+    "disambiguation": "British classical trombonist"
   },
   {
     "_id": "Stephen Wick",
@@ -60655,7 +60793,8 @@
     "_id": "Michael Wood",
     "names": [
       "Michael Wood"
-    ]
+    ],
+    "disambiguation": "Appears on Kate Bush’s “Lake Tahoe”"
   },
   {
     "_id": "Stephen Fry",
@@ -60894,8 +61033,9 @@
   {
     "_id": "Paul Gray (Slipknot bassist)",
     "names": [
-      "Paul Gray (Slipknot bassist)"
-    ]
+      "Paul Gray"
+    ],
+    "disambiguation": "Bassist with Slipknot"
   },
   {
     "_id": "Joey Jordison",
@@ -62018,7 +62158,8 @@
     "_id": "Richard Williams",
     "names": [
       "Richard Williams"
-    ]
+    ],
+    "disambiguation": "Trumpeter with Charles Mingus"
   },
   {
     "_id": "Alfred Lustgarten",
@@ -62685,7 +62826,8 @@
     "_id": "Sean Carey",
     "names": [
       "Sean Carey"
-    ]
+    ],
+    "disambiguation": "Backing vocalist with Collisionville"
   },
   {
     "_id": "David Phillips",
@@ -63892,8 +64034,9 @@
   {
     "_id": "John Marshall (trumpeter)",
     "names": [
-      "John Marshall (trumpeter)"
-    ]
+      "John Marshall"
+    ],
+    "disambiguation": "Trumpeter with Maceo Parker"
   },
   {
     "_id": "Klaus Osterloh",
@@ -64019,8 +64162,9 @@
   {
     "_id": "Dan Brown (Umami saxophonist)",
     "names": [
-      "Dan Brown (Umami saxophonist)"
-    ]
+      "Dan Brown"
+    ],
+    "disambiguation": "Saxophonist with Umami"
   },
   {
     "_id": "Hiro Tokushige",
@@ -64986,8 +65130,9 @@
   {
     "_id": "Justin Sullivan (The Babies)",
     "names": [
-      "Justin Sullivan (The Babies)"
-    ]
+      "Justin Sullivan"
+    ],
+    "disambiguation": "The Babies"
   },
   {
     "_id": "Tracey Thorn",
@@ -66921,8 +67066,9 @@
   {
     "_id": "Mike Barnett (fiddler)",
     "names": [
-      "Mike Barnett (fiddler)"
-    ]
+      "Mike Barnett"
+    ],
+    "disambiguation": "Fiddler"
   },
   {
     "_id": "Sam Owens",
@@ -68607,7 +68753,8 @@
     "_id": "Matt Nelson",
     "names": [
       "Matt Nelson"
-    ]
+    ],
+    "disambiguation": "Tenor saxophonist with Jazz Mafia Symphony"
   },
   {
     "_id": "Doug Rowan",
@@ -71542,7 +71689,8 @@
     "_id": "Eric Reed",
     "names": [
       "Eric Reed"
-    ]
+    ],
+    "disambiguation": "Horn player with Brad Mehldau"
   },
   {
     "_id": "Ellen Depasquale",
@@ -71861,7 +72009,8 @@
     "_id": "Steve Morris",
     "names": [
       "Steve Morris"
-    ]
+    ],
+    "disambiguation": "Violinist with Michael Bublé and Ozzy Osbourne"
   },
   {
     "_id": "Chris Worsey",
@@ -73221,7 +73370,8 @@
     "_id": "John Hill",
     "names": [
       "John Hill"
-    ]
+    ],
+    "disambiguation": "Backing vocalist with Ari Samuel"
   },
   {
     "_id": "Lauren Grau",
@@ -73359,7 +73509,8 @@
     "_id": "Makeda (Christopher Owens backing vocalist)",
     "names": [
       "Makeda"
-    ]
+    ],
+    "disambiguation": "Backing vocalist with Christopher Owens"
   },
   {
     "_id": "Jeremy Lyon",
@@ -73859,7 +74010,8 @@
     "_id": "Margot (St. Vincent strings)",
     "names": [
       "Margot"
-    ]
+    ],
+    "disambiguation": "String player with St. Vincent"
   },
   {
     "_id": "Cian Riordan",
@@ -75371,8 +75523,9 @@
   {
     "_id": "Andy Scott (trumpet)",
     "names": [
-      "Andy Scott (trumpet)"
-    ]
+      "Andy Scott"
+    ],
+    "disambiguation": "Trumpeter with the Full Spectrum Jazz Big Band"
   },
   {
     "_id": "Ruben Salcido",
@@ -75767,8 +75920,9 @@
   {
     "_id": "Sean Carey (Eric Lindell backing vocalist)",
     "names": [
-      "Sean Carey (Eric Lindell backing vocalist)"
-    ]
+      "Sean Carey"
+    ],
+    "disambiguation": "Backing vocalist with Eric Lindell"
   },
   {
     "_id": "Julian Smedley",
@@ -76115,8 +76269,9 @@
   {
     "_id": "Michael Blake (Jazz Mafia vocalist)",
     "names": [
-      "Michael Blake (Jazz Mafia vocalist)"
-    ]
+      "Michael Blake"
+    ],
+    "disambiguation": "Vocalist with Jazz Mafia"
   },
   {
     "_id": "Dan Wolf",
@@ -76523,8 +76678,9 @@
   {
     "_id": "Steve Adams (bassist)",
     "names": [
-      "Steve Adams (bassist)"
-    ]
+      "Steve Adams"
+    ],
+    "disambiguation": "Bassist with Forest Sun"
   },
   {
     "_id": "Michael Messer",
@@ -76595,8 +76751,9 @@
   {
     "_id": "Michael Blake (saxophonist)",
     "names": [
-      "Michael Blake (saxophonist)"
-    ]
+      "Michael Blake"
+    ],
+    "disambiguation": "Saxophonist"
   },
   {
     "_id": "Peck Allmond",
@@ -76673,8 +76830,9 @@
   {
     "_id": "Sarah Wilson (trumpeter)",
     "names": [
-      "Sarah Wilson (trumpeter)"
-    ]
+      "Sarah Wilson"
+    ],
+    "disambiguation": "Trumpeter with SLAM"
   },
   {
     "_id": "Jessica Lurie",
@@ -77585,8 +77743,9 @@
   {
     "_id": "Steve Hamilton (keyboardist)",
     "names": [
-      "Steve Hamilton (keyboardist)"
-    ]
+      "Steve Hamilton"
+    ],
+    "disambiguation": "Keyboardist with Funkestra"
   },
   {
     "_id": "Karl Vanden Bossche",
@@ -77627,8 +77786,9 @@
   {
     "_id": "David Jackson (The Memorials)",
     "names": [
-      "David Jackson (The Memorials)"
-    ]
+      "David Jackson"
+    ],
+    "disambiguation": "The Memorials"
   },
   {
     "_id": "Nick Brewer",
@@ -80255,8 +80415,9 @@
   {
     "_id": "Bill Berry (jazz trumpeter)",
     "names": [
-      "Bill Berry (jazz trumpeter)"
-    ]
+      "Bill Berry"
+    ],
+    "disambiguation": "Jazz trumpeter with Bing Crosby"
   },
   {
     "_id": "Nat Pierce",
@@ -80322,7 +80483,8 @@
     "_id": "Paul Collins",
     "names": [
       "Paul Collins"
-    ]
+    ],
+    "disambiguation": "Drummer with Bing Crosby"
   },
   {
     "_id": "Perry Botkin",
@@ -80429,8 +80591,9 @@
   {
     "_id": "Bob Burns (Arkansas comedian)",
     "names": [
-      "Bob Burns (Arkansas comedian)"
-    ]
+      "Bob Burns"
+    ],
+    "disambiguation": "Comedian from Arkansas"
   },
   {
     "_id": "Leonid Kinskey",
@@ -80484,7 +80647,8 @@
     "_id": "Charles Harris",
     "names": [
       "Charles Harris"
-    ]
+    ],
+    "disambiguation": "Double bassist with Bing Crosby"
   },
   {
     "_id": "Ted Sinclair",
@@ -80537,8 +80701,9 @@
   {
     "_id": "Michael Wood (jazz trombonist)",
     "names": [
-      "Michael Wood (jazz trombonist)"
-    ]
+      "Michael Wood"
+    ],
+    "disambiguation": "Jazz trombonist with Bing Crosby"
   },
   {
     "_id": "Jimmy Wormick",
@@ -80981,8 +81146,9 @@
   {
     "_id": "Richard Young (string player)",
     "names": [
-      "Richard Young (string player)"
-    ]
+      "Richard Young"
+    ],
+    "disambiguation": "String player who recorded with Ron Carter"
   },
   {
     "_id": "Harry Zaratzian",
@@ -81467,8 +81633,9 @@
   {
     "_id": "Jimmy Johnson (percussionist)",
     "names": [
-      "Jimmy Johnson (percussionist)"
-    ]
+      "Jimmy Johnson"
+    ],
+    "disambiguation": "Percussionist with Ray Bryant"
   },
   {
     "_id": "Renelle Broxton",
@@ -81659,8 +81826,9 @@
   {
     "_id": "Sam Rivers (jazz saxophonist)",
     "names": [
-      "Sam Rivers (jazz saxophonist)"
-    ]
+      "Sam Rivers"
+    ],
+    "disambiguation": "Jazz saxophonist"
   },
   {
     "_id": "Alan Shorter",
@@ -81725,8 +81893,9 @@
   {
     "_id": "Peter Phillips (bass trombonist)",
     "names": [
-      "Peter Phillips (bass trombonist)"
-    ]
+      "Peter Phillips"
+    ],
+    "disambiguation": "Bass trombonist with Herbie Hancock"
   },
   {
     "_id": "Woody Shaw",
@@ -82295,8 +82464,9 @@
   {
     "_id": "David Friedman (vibraphonist)",
     "names": [
-      "David Friedman (vibraphonist)"
-    ]
+      "David Friedman"
+    ],
+    "disambiguation": "Vibraphonist with Stanley Turrentine"
   },
   {
     "_id": "Jane Taylor",
@@ -82625,8 +82795,9 @@
   {
     "_id": "Eddie Martínez (pianist)",
     "names": [
-      "Eddie Martínez (pianist)"
-    ]
+      "Eddie Martínez"
+    ],
+    "disambiguation": "Pianist with Gato Barbieri"
   },
   {
     "_id": "Paul Metzke",
@@ -82697,8 +82868,9 @@
   {
     "_id": "Eric Reed (jazz pianist)",
     "names": [
-      "Eric Reed (jazz pianist)"
-    ]
+      "Eric Reed"
+    ],
+    "disambiguation": "Jazz pianist"
   },
   {
     "_id": "Karriem Riggins",
@@ -82871,8 +83043,9 @@
   {
     "_id": "Leroy Williams (jazz drummer)",
     "names": [
-      "Leroy Williams (jazz drummer)"
-    ]
+      "Leroy Williams"
+    ],
+    "disambiguation": "Jazz drummer with the Barry Harris Trio"
   },
   {
     "_id": "Gene Ammons",
@@ -83021,8 +83194,9 @@
   {
     "_id": "George Johnson (jazz drummer)",
     "names": [
-      "George Johnson (jazz drummer)"
-    ]
+      "George Johnson"
+    ],
+    "disambiguation": "Jazz drummer with Charles Earland"
   },
   {
     "_id": "Herman Wright",
@@ -83561,8 +83735,9 @@
   {
     "_id": "Richard Williams (orchestral conductor)",
     "names": [
-      "Richard Williams (orchestral conductor)"
-    ]
+      "Richard Williams"
+    ],
+    "disambiguation": "Orchestral conductor"
   },
   {
     "_id": "John Waller",
@@ -83878,8 +84053,9 @@
   {
     "_id": "Charles Harris (trombonist)",
     "names": [
-      "Charles Harris (trombonist)"
-    ]
+      "Charles Harris"
+    ],
+    "disambiguation": "Trombonist with Nick LaRocca"
   },
   {
     "_id": "Alex Palocsay",
@@ -84702,8 +84878,9 @@
   {
     "_id": "Mike Cox (Coal Chamber drummer)",
     "names": [
-      "Mike Cox (Coal Chamber drummer)"
-    ]
+      "Mike Cox"
+    ],
+    "disambiguation": "Drummer with Coal Chamber"
   },
   {
     "_id": "Bob Marlette",
@@ -84992,7 +85169,8 @@
     "_id": "Roger Lewis",
     "names": [
       "Roger Lewis"
-    ]
+    ],
+    "disambiguation": "Saxophonist with Dr. John"
   },
   {
     "_id": "Alvin Ford Jr.",
@@ -86101,8 +86279,9 @@
   {
     "_id": "Tony Martin (Black Sabbath)",
     "names": [
-      "Tony Martin (Black Sabbath)"
-    ]
+      "Tony Martin"
+    ],
+    "disambiguation": "Black Sabbath"
   },
   {
     "_id": "Ray Gillen",
@@ -86349,8 +86528,9 @@
   {
     "_id": "Steve Morris (guitarist)",
     "names": [
-      "Steve Morris (guitarist)"
-    ]
+      "Steve Morris"
+    ],
+    "disambiguation": "Guitarist with Ian Gillan"
   },
   {
     "_id": "Rick McGirr",
@@ -86952,8 +87132,9 @@
   {
     "_id": "Paul Davis (Jesus Christ Superstar)",
     "names": [
-      "Paul Davis (Jesus Christ Superstar)"
-    ]
+      "Paul Davis"
+    ],
+    "disambiguation": "Performer on Jesus Christ Superstar"
   },
   {
     "_id": "Brian Keith",
@@ -87074,8 +87255,9 @@
   {
     "_id": "Matt Nelson (cellist)",
     "names": [
-      "Matt Nelson (cellist)"
-    ]
+      "Matt Nelson"
+    ],
+    "disambiguation": "Cellist with Cory Wong"
   },
   {
     "_id": "Ben Rector",
@@ -87654,8 +87836,9 @@
   {
     "_id": "Tim Henson (Polyphia)",
     "names": [
-      "Tim Henson (Polyphia)"
-    ]
+      "Tim Henson"
+    ],
+    "disambiguation": "Polyphia"
   },
   {
     "_id": "Plini",
@@ -87931,8 +88114,9 @@
   {
     "_id": "Matt Johnson (Jamiroquai)",
     "names": [
-      "Matt Johnson (Jamiroquai)"
-    ]
+      "Matt Johnson"
+    ],
+    "disambiguation": "Jamiroquai"
   },
   {
     "_id": "Tanya Johnson",
@@ -89271,7 +89455,8 @@
     "_id": "One (Play with Bootsy)",
     "names": [
       "One"
-    ]
+    ],
+    "disambiguation": "Appears on Bootsy Collins’ “Groove Eternal” and “Dance to the Music”"
   },
   {
     "_id": "Giz Driver",
