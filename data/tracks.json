@@ -331867,5 +331867,785 @@
         ]
       }
     ]
+  },
+  {
+    "_id": "16617",
+    "names": [
+      "Un Faux Pas!"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Marcus Shelby Trio"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Un Faux Pas!"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16618",
+    "names": [
+      "Remember Rockefeller at Attica"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Marcus Shelby Orchestra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Transitions"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16619",
+    "names": [
+      "Transition 1 (Pittsburg)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Marcus Shelby Orchestra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Transitions"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16620",
+    "names": [
+      "Barnstormin' (Chicago)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Marcus Shelby Orchestra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Transitions"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16621",
+    "names": [
+      "Lullaby of Birdland"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Marcus Shelby Orchestra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Transitions"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16622",
+    "names": [
+      "Black Ball Swing (Kansas City)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Marcus Shelby Orchestra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Transitions"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16623",
+    "names": [
+      "On a Turquoise Cloud"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Marcus Shelby Orchestra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Transitions"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16624",
+    "names": [
+      "We're a Winner"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Marcus Shelby Orchestra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Soul of the Movement: Meditations on Dr. Martin Luther King Jr."
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16625",
+    "names": [
+      "Stormy Weather"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Dmitri Matheny"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Jazz Noir"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16626",
+    "names": [
+      "Caravan"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Dmitri Matheny"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Jazz Noir"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16627",
+    "names": [
+      "Estate"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Dmitri Matheny"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Jazz Noir"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16628",
+    "names": [
+      "Golden Lady"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Dmitri Matheny"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Jazz Noir"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16629",
+    "names": [
+      "Hen House"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Michael Zilber"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Originals for the Originals"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16630",
+    "names": [
+      "Barshay Fly"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mike Clark and Michael Zilber"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Mike Drop"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16631",
+    "names": [
+      "Streamlined"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Erik Jekabson"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "A Brand New Take"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16632",
+    "names": [
+      "Thriller"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Erik Jekabson"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "A Brand New Take"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16633",
+    "names": [
+      "Fungii Mama"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Steve Heckman Quintet"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Search for Peace"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16634",
+    "names": [
+      "Hi-Fly"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Steve Heckman Quintet"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Search for Peace"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16635",
+    "names": [
+      "Autumn in New York"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Steve Heckman Quintet"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Search for Peace"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16636",
+    "names": [
+      "How High the Moon"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Manny Kellough and Friends"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Speaking of Jazz (East to West Coast)"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16637",
+    "names": [
+      "East of the Sun"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Manny Kellough and Friends"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Speaking of Jazz (East to West Coast)"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16638",
+    "names": [
+      "Foggy Day"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Manny Kellough and Friends"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Speaking of Jazz (East to West Coast)"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16639",
+    "names": [
+      "Turn Out the Stars"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Andrea Claburn"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Nightshade"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16640",
+    "names": [
+      "I Can't Help It"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Andrea Claburn"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Nightshade"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16641",
+    "names": [
+      "Nightshade Album Release Concert (Live)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Andrea Claburn"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Live at the California Jazz Conservatory, January 21, 2017"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16642",
+    "names": [
+      "Alex the Great"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bill Ortiz"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Points of View"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16643",
+    "names": [
+      "Desierto de Tabernas"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Daggerboard"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Skipper and Mike Clark"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16644",
+    "names": [
+      "Runnin' Into One"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Daggerboard"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Skipper and Mike Clark"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16645",
+    "names": [
+      "Free Lancer"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Daggerboard"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Skipper and Mike Clark"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16646",
+    "names": [
+      "Tranquil Blue"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Daggerboard"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Skipper and Mike Clark"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16647",
+    "names": [
+      "Moonbirds"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Laurie Antonioli"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Constant Passage of Time"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16648",
+    "names": [
+      "People's Parties"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Laurie Antonioli"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Songs of Shadow, Songs of Light"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16649",
+    "names": [
+      "I Don't Know Where I Stand"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Laurie Antonioli"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Songs of Shadow, Songs of Light"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16650",
+    "names": [
+      "Fred Randolph Quartet - Live @ B&B"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Fred Randolph Quartet"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Live at Bird & Beckett, April 10, 2026"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16651",
+    "names": [
+      "The San Francisco Sextet - live music at Bird & Beckett"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The San Francisco Sextet"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Live at Bird & Beckett, March 22, 2025"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16652",
+    "names": [
+      "Sylvia Cuenca Quartet - Live Music @ B&B"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Sylvia Cuenca Quartet"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Live at Bird & Beckett, December 27, 2024"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16653",
+    "names": [
+      "Rico Jones Quartet - Live jazz @ Bird & Beckett"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Rico Jones Quartet"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Live at Bird & Beckett, March 11, 2026"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16654",
+    "names": [
+      "San Francisco Quintet - Live Jazz @ B&B"
+    ],
+    "artists": [
+      {
+        "names": [
+          "San Francisco Quintet"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Live at Bird & Beckett, September 12, 2025"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16655",
+    "names": [
+      "Aaron Germain Quartet - Live Music @ B&B"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Aaron Germain Quartet"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Live at Bird & Beckett, March 28, 2025"
+        ]
+      }
+    ]
   }
 ]
