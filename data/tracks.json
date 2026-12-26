@@ -324707,5 +324707,925 @@
         ]
       }
     ]
+  },
+  {
+    "_id": "16259",
+    "names": [
+      "Ain't It Fun (Live at the Salt Shed)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Cory Wong"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Live at the Salt Shed"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16260",
+    "names": [
+      "Synchronicity (Live in Dallas)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Cory Wong"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Power Station Tour (West Coast)"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16261",
+    "names": [
+      "Starting Line (Live at the Wiltern)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Cory Wong"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Live at the Wiltern"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16262",
+    "names": [
+      "Synchronicity (Live at the Palace Theater)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Cory Wong"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Power Station Tour (East Coast)"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16263",
+    "names": [
+      "Golden (Live at the Palace Theater)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Cory Wong"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Power Station Tour (East Coast)"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16264",
+    "names": [
+      "Bluebird"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Cory Wong"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Cory and the Wongnotes"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16265",
+    "names": [
+      "Lee"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Cory Wong"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Cory and the Wongnotes"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16266",
+    "names": [
+      "SOULFUL"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Jon Batiste & Friends"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Jazz Night in America"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16267",
+    "names": [
+      "Take My Picture"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Silver City Bound"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Take My Picture"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16268",
+    "names": [
+      "Dark Love"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Sam Evian"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Premium"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16269",
+    "names": [
+      "I Need A Man"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Sam Evian"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Premium"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16270",
+    "names": [
+      "Elegy"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mr. Chair"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Better Days"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16271",
+    "names": [
+      "Fuchsia (feat. Eddie Barbash)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Mr. Chair"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Better Days"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16272",
+    "names": [
+      "Frosty Nips"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Chief Keegan"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Piles High Club"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16273",
+    "names": [
+      "Meet You By The River"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Cam"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Meet You By The River"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16274",
+    "names": [
+      "I Don’t Mind"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Ric Robertson"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Carolina Child"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16275",
+    "names": [
+      "Everything You Do"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Lori Henriques Quintet feat. Joey Alexander"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Legion of Peace: Songs Inspired by Nobel Laureates"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16276",
+    "names": [
+      "Brave as a Girl"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Lori Henriques Quintet feat. Joey Alexander"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Legion of Peace: Songs Inspired by Nobel Laureates"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16277",
+    "names": [
+      "I, Wangari"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Lori Henriques Quintet feat. Joey Alexander"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Legion of Peace: Songs Inspired by Nobel Laureates"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16278",
+    "names": [
+      "Imagine the World"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Lori Henriques Quintet feat. Joey Alexander"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Legion of Peace: Songs Inspired by Nobel Laureates"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16279",
+    "names": [
+      "High Time"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Lori Henriques Quintet feat. Joey Alexander"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Legion of Peace: Songs Inspired by Nobel Laureates"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16280",
+    "names": [
+      "We Wore White"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Lori Henriques Quintet feat. Joey Alexander"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Legion of Peace: Songs Inspired by Nobel Laureates"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16281",
+    "names": [
+      "A Human Is A Human"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Lori Henriques Quintet feat. Joey Alexander"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Legion of Peace: Songs Inspired by Nobel Laureates"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16282",
+    "names": [
+      "A Kinder Way"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Lori Henriques Quintet feat. Joey Alexander"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Legion of Peace: Songs Inspired by Nobel Laureates"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16283",
+    "names": [
+      "Del Boca Vista"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Sam Reider & Jorge Glem"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Brooklyn-Cumaná"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16284",
+    "names": [
+      "Crucigrama"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Sam Reider & Jorge Glem"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Brooklyn-Cumaná"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16285",
+    "names": [
+      "Prairie Serenade"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Sam Reider"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Human Hands EP"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16286",
+    "names": [
+      "Tes Yeux Bleus"
+    ],
+    "artists": [
+      {
+        "names": [
+          "KASA Quartet"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Forever Wild, Vol. 1"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16287",
+    "names": [
+      "Estrellita"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Eddie Barbash & Kyle Athayde"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "For Murray and Lillian"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16288",
+    "names": [
+      "Flambée Montalbanaise"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Eddie Barbash & Kyle Athayde"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "For Murray and Lillian"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16289",
+    "names": [
+      "Love (Maid Marian)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Eddie Barbash & Kyle Athayde"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "For Murray and Lillian"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16290",
+    "names": [
+      "Amorcito Corazón"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Eddie Barbash & Kyle Athayde"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "For Murray and Lillian"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16291",
+    "names": [
+      "Dança Da Fauna"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Eddie Barbash & Kyle Athayde"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "For Murray and Lillian"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16292",
+    "names": [
+      "Baby Mine"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Eddie Barbash & Kyle Athayde"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "For Murray and Lillian"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16293",
+    "names": [
+      "Night And Day"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Eddie Barbash & Kyle Athayde"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "For Murray and Lillian"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16294",
+    "names": [
+      "Vissi d'arte"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Eddie Barbash & Kyle Athayde"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "For Murray and Lillian"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16295",
+    "names": [
+      "Secret Workshop (Theme)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Dennis Lichtman"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Secret Workshop"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16296",
+    "names": [
+      "Cleopatra's Telescope"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Dennis Lichtman"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Secret Workshop"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16297",
+    "names": [
+      "Prototype LM4"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Dennis Lichtman"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Secret Workshop"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16298",
+    "names": [
+      "Butterfly in a Jar"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Dennis Lichtman"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Secret Workshop"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16299",
+    "names": [
+      "Self-Portrait 1960"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Dennis Lichtman"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Secret Workshop"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16300",
+    "names": [
+      "Competition Associates"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Dennis Lichtman"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Secret Workshop"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16301",
+    "names": [
+      "Blueprints in Blue"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Dennis Lichtman"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Secret Workshop"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16302",
+    "names": [
+      "Love Doodles"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Dennis Lichtman"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Secret Workshop"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16303",
+    "names": [
+      "Gullwing"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Dennis Lichtman"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Secret Workshop"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16304",
+    "names": [
+      "Nonchalant"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Chico Hamilton"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Twelve Tones of Love"
+        ]
+      }
+    ]
   }
 ]
