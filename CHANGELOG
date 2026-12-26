@@ -1,5 +1,20 @@
 # Changelog
 
+## [6.16.0](https://github.com/Trott/music-routes-data/compare/v6.15.0...v6.16.0) (2026-12-26)
+
+
+### Features
+
+* add Carl Schultz ([491e1f3](https://github.com/Trott/music-routes-data/commit/491e1f31a9487ce600c22355aa5e9ce14c42b872))
+* add Erik Ellestad ([9108703](https://github.com/Trott/music-routes-data/commit/9108703d79148f507eee639facb0ab151295763e))
+
+
+### Bug Fixes
+
+* expand Jason Lewis ([4b82a66](https://github.com/Trott/music-routes-data/commit/4b82a66c4f719aa4722021953f1ff5a30da4cdde))
+* expand Jeff Saxton ([62f1701](https://github.com/Trott/music-routes-data/commit/62f1701785116ebc06e7fe71706ca5cf176da2b6))
+* expand Matt Clark ([ec09d1e](https://github.com/Trott/music-routes-data/commit/ec09d1e6666c99ede86366e48b21b917cc4d245a))
+
 ## [6.15.0](https://github.com/Trott/music-routes-data/compare/v6.14.8...v6.15.0) (2026-12-26)
 
 
