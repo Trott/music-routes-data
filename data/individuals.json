@@ -10608,7 +10608,8 @@
     "_id": "Mike Clark",
     "names": [
       "Mike Clark"
-    ]
+    ],
+    "disambiguation": "Recorded with Stephen Malkmus on “Dragonfly Pie”"
   },
   {
     "_id": "Scott Kannberg",
@@ -12817,7 +12818,8 @@
     "_id": "Laurie Anderson",
     "names": [
       "Laurie Anderson"
-    ]
+    ],
+    "disambiguation": "Recorded with Peter Gabriel and Lou Reed"
   },
   {
     "_id": "Djalma Correa",
@@ -14617,7 +14619,8 @@
     "_id": "Michael Stuart",
     "names": [
       "Michael Stuart"
-    ]
+    ],
+    "disambiguation": "Recorded with Love on “A House Is Not a Motel”"
   },
   {
     "_id": "John Echols",
@@ -23727,7 +23730,8 @@
     "_id": "David Sanchez",
     "names": [
       "David Sanchez"
-    ]
+    ],
+    "disambiguation": "Recorded with Slide Hampton on “Overture”"
   },
   {
     "_id": "Jimmy Heath",
@@ -27199,7 +27203,8 @@
     "_id": "James Mitchell",
     "names": [
       "James Mitchell"
-    ]
+    ],
+    "disambiguation": "Horn player on Lightnin’ Rod’s “Hamhock’s Hall Was Big”"
   },
   {
     "_id": "King Curtis",
@@ -31515,7 +31520,8 @@
     "_id": "Steve York",
     "names": [
       "Steve York"
-    ]
+    ],
+    "disambiguation": "Bassist with Manfred Mann Chapter Three"
   },
   {
     "_id": "Craig Collinge",
@@ -34150,7 +34156,8 @@
     "_id": "J.J. Johnson",
     "names": [
       "J.J. Johnson"
-    ]
+    ],
+    "disambiguation": "Trombonist with Dizzy Gillespie and Miles Davis"
   },
   {
     "_id": "Kai Winding",
@@ -34906,7 +34913,8 @@
     "_id": "John Collins",
     "names": [
       "John Collins"
-    ]
+    ],
+    "disambiguation": "Recorded with the New Pornographers"
   },
   {
     "_id": "Kurt Dahle",
@@ -42431,7 +42439,8 @@
     "_id": "Scott Brown",
     "names": [
       "Scott Brown"
-    ]
+    ],
+    "disambiguation": "Appears on Ringo Starr’s “La De Da”"
   },
   {
     "_id": "Vincent Brown",
@@ -43295,7 +43304,8 @@
     "_id": "Andy Parker",
     "names": [
       "Andy Parker"
-    ]
+    ],
+    "disambiguation": "Recorded with UFO on “Oh My”"
   },
   {
     "_id": "Pete Way",
@@ -43703,7 +43713,8 @@
     "_id": "Andy Warren",
     "names": [
       "Andy Warren"
-    ]
+    ],
+    "disambiguation": "Recorded with Adam Ant on “Cleopatra”"
   },
   {
     "_id": "Bow Wow",
@@ -50389,7 +50400,8 @@
     "_id": "Ted Nash",
     "names": [
       "Ted Nash"
-    ]
+    ],
+    "disambiguation": "Saxophonist with Henry Mancini and Bing Crosby"
   },
   {
     "_id": "Al Hendrickson",
@@ -51079,7 +51091,8 @@
     "_id": "Peter Moses",
     "names": [
       "Peter Moses"
-    ]
+    ],
+    "disambiguation": "Recorded with Into Another on “Running Into Walls”"
   },
   {
     "_id": "Richie Birkenhead",
@@ -52641,7 +52654,8 @@
       "Modesto Briseno",
       "Modesto Briseño",
       "Modesto Briseño Jr."
-    ]
+    ],
+    "disambiguation": "Saxophonist with Joe Castro and the Chamber Jazz Sextet"
   },
   {
     "_id": "Frank Leal",
@@ -54521,7 +54535,8 @@
     "_id": "Peter Hughes",
     "names": [
       "Peter Hughes"
-    ]
+    ],
+    "disambiguation": "Appears on Maxine Nightingale’s “Right Back Where We Started From”"
   },
   {
     "_id": "Pete Kirshaw",
@@ -54653,7 +54668,8 @@
     "_id": "Ron Blake",
     "names": [
       "Ron Blake"
-    ]
+    ],
+    "disambiguation": "Trumpeter with Spoon and the Rolling Stones"
   },
   {
     "_id": "Eggo Johanson",
@@ -55793,7 +55809,8 @@
     "_id": "David Smith",
     "names": [
       "David Smith"
-    ]
+    ],
+    "disambiguation": "Appears on the Beatles’ “Honey Pie”"
   },
   {
     "_id": "Dennis Walton",
@@ -56045,7 +56062,8 @@
     "_id": "Michael Thomas",
     "names": [
       "Michael Thomas"
-    ]
+    ],
+    "disambiguation": "Recorded with Elvis Costello"
   },
   {
     "_id": "Ian Belton",
@@ -58623,7 +58641,8 @@
     "_id": "Brian Allen",
     "names": [
       "Brian Allen"
-    ]
+    ],
+    "disambiguation": "Recorded with Toronto on “What About Love?”"
   },
   {
     "_id": "Sheron Alton",
@@ -60243,7 +60262,8 @@
     "_id": "William Lang",
     "names": [
       "William Lang"
-    ]
+    ],
+    "disambiguation": "Recorded with Frank Zappa on “Bogus Pomp”"
   },
   {
     "_id": "Alan Downey",
@@ -62741,7 +62761,8 @@
     "_id": "Danny Ray",
     "names": [
       "Danny Ray"
-    ]
+    ],
+    "disambiguation": "Saxophonist with Jesse Malin and Emily Duff"
   },
   {
     "_id": "Randy Schrager",
@@ -62927,7 +62948,8 @@
     "_id": "Andy Warren (trumpeter)",
     "names": [
       "Andy Warren"
-    ]
+    ],
+    "disambiguation": "Trumpeter with Groove Spoon"
   },
   {
     "_id": "Antwaun Stanley",
@@ -63387,7 +63409,8 @@
     "_id": "Peter Moses (DJ Paradiddle vocalist)",
     "names": [
       "Peter Moses"
-    ]
+    ],
+    "disambiguation": "Vocalist with DJ Paradiddle"
   },
   {
     "_id": "Jerry Preston",
@@ -63630,7 +63653,8 @@
     "_id": "Fred Thomas",
     "names": [
       "Fred Thomas"
-    ]
+    ],
+    "disambiguation": "Bassist with James Brown and the JB’s"
   },
   {
     "_id": "Kenwood Dennard",
@@ -66563,7 +66587,8 @@
     "_id": "Garrett Smith",
     "names": [
       "Garrett Smith"
-    ]
+    ],
+    "disambiguation": "Drummer with Palace Family Steak House"
   },
   {
     "_id": "Daniel Riera",
@@ -67249,7 +67274,8 @@
     "_id": "Steve York (Billy Strings backing vocalist)",
     "names": [
       "Steve York"
-    ]
+    ],
+    "disambiguation": "Backing vocalist on Billy Strings’ “Leaders”"
   },
   {
     "_id": "Lindsay Lou",
@@ -67393,7 +67419,8 @@
     "_id": "James Mitchell (country guitarist)",
     "names": [
       "James Mitchell"
-    ]
+    ],
+    "disambiguation": "Guitarist with Dailey & Vincent"
   },
   {
     "_id": "Darrin Vincent",
@@ -67441,7 +67468,8 @@
     "_id": "Steve Adams",
     "names": [
       "Steve Adams"
-    ]
+    ],
+    "disambiguation": "Saxophonist with the Nubdug Ensemble"
   },
   {
     "_id": "Jason Bellenkes",
@@ -67705,7 +67733,8 @@
     "_id": "James King",
     "names": [
       "James King"
-    ]
+    ],
+    "disambiguation": "Saxophonist with the Rolling Stones and “Weird Al” Yankovic"
   },
   {
     "_id": "Jacob Braun",
@@ -68539,7 +68568,8 @@
     "_id": "Scott Brown (Lapel bassist)",
     "names": [
       "Scott Brown"
-    ]
+    ],
+    "disambiguation": "Bassist with Lapel"
   },
   {
     "_id": "Derek Barber",
@@ -69152,7 +69182,8 @@
     "_id": "Mike Clark (jazz drummer)",
     "names": [
       "Mike Clark"
-    ]
+    ],
+    "disambiguation": "Drummer with Vince Guaraldi"
   },
   {
     "_id": "Jason Ditzian",
@@ -69555,7 +69586,8 @@
     "_id": "Michael Stuart (saxophonist)",
     "names": [
       "Michael Stuart"
-    ]
+    ],
+    "disambiguation": "Saxophonist with the Elvin Jones Jazz Machine"
   },
   {
     "_id": "Andy McCloud",
@@ -70503,7 +70535,8 @@
     "_id": "John Anderson",
     "names": [
       "John Anderson"
-    ]
+    ],
+    "disambiguation": "Performer on “Okie From Muskogee (Live)”"
   },
   {
     "_id": "Jake Owen",
@@ -70557,7 +70590,8 @@
     "_id": "Brian Allen (bassist)",
     "names": [
       "Brian Allen"
-    ]
+    ],
+    "disambiguation": "Bassist with Shooter Jennings"
   },
   {
     "_id": "Chris Powell",
@@ -71061,7 +71095,8 @@
     "_id": "Laurie Anderson (violist)",
     "names": [
       "Laurie Anderson"
-    ]
+    ],
+    "disambiguation": "Violist on Charli xcx’s “Wall of Sound”"
   },
   {
     "_id": "Lucy Shaw",
@@ -71595,7 +71630,8 @@
     "_id": "Michael Thomas (saxophonist)",
     "names": [
       "Michael Thomas"
-    ]
+    ],
+    "disambiguation": "Saxophonist and flutist with Brad Mehldau"
   },
   {
     "_id": "Chris Cheek",
@@ -71865,7 +71901,8 @@
     "_id": "Andy Parker (violist)",
     "names": [
       "Andy Parker"
-    ]
+    ],
+    "disambiguation": "Violist with Michael Bublé and Ozzy Osbourne"
   },
   {
     "_id": "Jackie Shave",
@@ -71967,7 +72004,8 @@
     "_id": "Ron Blake (saxophonist)",
     "names": [
       "Ron Blake"
-    ]
+    ],
+    "disambiguation": "Saxophonist with Christian McBride and David Byrne"
   },
   {
     "_id": "Carl Maraghi",
@@ -72129,7 +72167,8 @@
     "_id": "Ted Nash (born 1960)",
     "names": [
       "Ted Nash"
-    ]
+    ],
+    "disambiguation": "Woodwind player with the Jazz at Lincoln Center Orchestra"
   },
   {
     "_id": "Sherman Irby",
@@ -72909,7 +72948,8 @@
     "_id": "Garrett Smith (trombonist)",
     "names": [
       "Garrett Smith"
-    ]
+    ],
+    "disambiguation": "Trombonist with “Weird Al” Yankovic"
   },
   {
     "_id": "Erica Canales",
@@ -73395,7 +73435,8 @@
     "_id": "Steve Adams (Go By Ocean bassist)",
     "names": [
       "Steve Adams"
-    ]
+    ],
+    "disambiguation": "Bassist with Go By Ocean"
   },
   {
     "_id": "Peter Maffei",
@@ -73960,7 +74001,8 @@
     "_id": "William Lang (trombonist)",
     "names": [
       "William Lang"
-    ]
+    ],
+    "disambiguation": "Trombonist with David Byrne"
   },
   {
     "_id": "Dominic Derasse",
@@ -74116,7 +74158,8 @@
     "_id": "Peter Hughes (The Mountain Goats)",
     "names": [
       "Peter Hughes"
-    ]
+    ],
+    "disambiguation": "Recorded with the Mountain Goats"
   },
   {
     "_id": "Franklin Bruno",
@@ -74146,7 +74189,8 @@
     "_id": "David Smith (trombonist)",
     "names": [
       "David Smith"
-    ]
+    ],
+    "disambiguation": "Trombonist with Phish"
   },
   {
     "_id": "Paul Pesco",
@@ -74194,7 +74238,8 @@
     "_id": "J.J. Johnson (drummer)",
     "names": [
       "J.J. Johnson"
-    ]
+    ],
+    "disambiguation": "Drummer with Tedeschi Trucks Band"
   },
   {
     "_id": "Jacob Rodriguez",
@@ -85387,7 +85432,8 @@
     "_id": "Gary Brown",
     "names": [
       "Gary Brown"
-    ]
+    ],
+    "disambiguation": "Saxophonist and clarinetist with Dr. John"
   },
   {
     "_id": "Jessie Mae Smith",
@@ -88491,7 +88537,8 @@
     "_id": "James King (Silk Sonic)",
     "names": [
       "James King"
-    ]
+    ],
+    "disambiguation": "Vocalist on “Silk Sonic Intro”"
   },
   {
     "_id": "Thundercat",
@@ -89390,7 +89437,8 @@
     "_id": "Danny Ray (emcee)",
     "names": [
       "Danny Ray"
-    ]
+    ],
+    "disambiguation": "Emcee on Bootsy Collins’ “N-Yo-City”"
   },
   {
     "_id": "Djizzle",
@@ -89607,7 +89655,8 @@
     "_id": "Fred Thomas (British multi-instrumentalist)",
     "names": [
       "Fred Thomas"
-    ]
+    ],
+    "disambiguation": "Double bassist with Martin Speake’s Intention"
   },
   {
     "_id": "James Maddren",
@@ -90070,7 +90119,8 @@
     "_id": "John Anderson (trumpeter)",
     "names": [
       "John Anderson"
-    ]
+    ],
+    "disambiguation": "Trumpeter with the Stan Kenton Orchestra"
   },
   {
     "_id": "Johnny Audino",
@@ -90318,7 +90368,8 @@
     "names": [
       "Dave Sanchez",
       "David Sanchez"
-    ]
+    ],
+    "disambiguation": "Trombonist with the Stan Kenton Orchestra"
   },
   {
     "_id": "Bob Knight",
@@ -90396,7 +90447,8 @@
     "_id": "John Collins (jazz guitarist)",
     "names": [
       "John Collins"
-    ]
+    ],
+    "disambiguation": "Guitarist with Nat King Cole"
   },
   {
     "_id": "Juvenal Amaral",
@@ -90469,7 +90521,8 @@
     "names": [
       "Modesto Briseno",
       "Modesto Briseño"
-    ]
+    ],
+    "disambiguation": "Trumpeter with Dawan Muhammad and Jeff Saxton"
   },
   {
     "_id": "Dawan Muhammad",
@@ -90980,7 +91033,8 @@
     "_id": "Gary Brown (bassist)",
     "names": [
       "Gary Brown"
-    ]
+    ],
+    "disambiguation": "Bassist with Manny Kellough and Friends"
   },
   {
     "_id": "Andrea Claburn",
