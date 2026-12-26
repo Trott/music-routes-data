@@ -375884,5 +375884,7287 @@
     "credits": [
       "drums"
     ]
+  },
+  {
+    "individual_id": "Allen Stone",
+    "track_id": "15999",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "15999",
+    "credits": [
+      "guitar",
+      "keyboards",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cody Fry",
+    "track_id": "15999",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Alex Bone",
+    "track_id": "15999",
+    "credits": [
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Seth Tackaberry",
+    "track_id": "15999",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Michael Bland",
+    "track_id": "15999",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Steve Strand",
+    "track_id": "15999",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "15999",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "15999",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Marc Roberge",
+    "track_id": "16000",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16000",
+    "credits": [
+      "guitar",
+      "bass",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cody Fry",
+    "track_id": "16000",
+    "credits": [
+      "keyboards",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Michael Bland",
+    "track_id": "16000",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "dodie",
+    "track_id": "16001",
+    "credits": [
+      "vocals",
+      "ukulele"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16001",
+    "credits": [
+      "guitar",
+      "bass",
+      "keyboards",
+      "vocals",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Aaron Sterling",
+    "track_id": "16001",
+    "credits": [
+      "drums",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Louis Cole",
+    "track_id": "16002",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16002",
+    "credits": [
+      "guitar",
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16002",
+    "credits": [
+      "piano",
+      "synthesizer",
+      "organ"
+    ]
+  },
+  {
+    "individual_id": "Jay Webb",
+    "track_id": "16002",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16002",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16002",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16003",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16003",
+    "credits": [
+      "piano",
+      "Wurlitzer electric piano",
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Yohannes Tona",
+    "track_id": "16003",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Armando Lopez",
+    "track_id": "16003",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jay Webb",
+    "track_id": "16003",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Alex Bone",
+    "track_id": "16003",
+    "credits": [
+      "saxophone",
+      "melodica"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16003",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16003",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16004",
+    "credits": [
+      "guitar",
+      "bass",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "James Francies",
+    "track_id": "16004",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Aaron Sterling",
+    "track_id": "16004",
+    "credits": [
+      "drums",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Jay Webb",
+    "track_id": "16004",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16004",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16004",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Avery Bright",
+    "track_id": "16004",
+    "credits": [
+      "violin",
+      "viola"
+    ]
+  },
+  {
+    "individual_id": "Matt Nelson (cellist)",
+    "track_id": "16004",
+    "credits": [
+      "cello"
+    ]
+  },
+  {
+    "individual_id": "Ben Rector",
+    "track_id": "16005",
+    "credits": [
+      "vocals",
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16005",
+    "credits": [
+      "guitar",
+      "bass",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Aaron Sterling",
+    "track_id": "16005",
+    "credits": [
+      "drums",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Ariel Posen",
+    "track_id": "16006",
+    "credits": [
+      "vocals",
+      "slide guitar"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16006",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16006",
+    "credits": [
+      "guitar",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Seth Tackaberry",
+    "track_id": "16006",
+    "credits": [
+      "guitar",
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Aaron Sterling",
+    "track_id": "16006",
+    "credits": [
+      "drums",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Ivan Jackson",
+    "track_id": "16007",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16007",
+    "credits": [
+      "guitar",
+      "bass",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Alex Bone",
+    "track_id": "16007",
+    "credits": [
+      "saxophone",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Michael Bland",
+    "track_id": "16007",
+    "credits": [
+      "drums",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16007",
+    "credits": [
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16008",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "James Francies",
+    "track_id": "16008",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Cody Fry",
+    "track_id": "16008",
+    "credits": [
+      "Rhodes"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16008",
+    "credits": [
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Seth Tackaberry",
+    "track_id": "16008",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Ryan James Carr",
+    "track_id": "16008",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Sam Greenfield",
+    "track_id": "16008",
+    "credits": [
+      "saxophone",
+      "flute"
+    ]
+  },
+  {
+    "individual_id": "Jay Webb",
+    "track_id": "16008",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16008",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16009",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "James Francies",
+    "track_id": "16009",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16009",
+    "credits": [
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Yohannes Tona",
+    "track_id": "16009",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Armando Lopez",
+    "track_id": "16009",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Steve Strand",
+    "track_id": "16009",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16009",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16009",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16010",
+    "credits": [
+      "guitar",
+      "keyboards",
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Dominic Lalli",
+    "track_id": "16010",
+    "credits": [
+      "saxophone",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Seth Tackaberry",
+    "track_id": "16010",
+    "credits": [
+      "bass",
+      "keyboards",
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16011",
+    "credits": [
+      "guitar",
+      "bass",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Rob Harris",
+    "track_id": "16011",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16011",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Eddie Barbash",
+    "track_id": "16011",
+    "credits": [
+      "alto saxophone",
+      "soprano saxophone"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16011",
+    "credits": [
+      "tenor saxophone",
+      "flute"
+    ]
+  },
+  {
+    "individual_id": "Sam Greenfield",
+    "track_id": "16011",
+    "credits": [
+      "baritone saxophone",
+      "bass clarinet"
+    ]
+  },
+  {
+    "individual_id": "Jay Webb",
+    "track_id": "16011",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Jon Lampley",
+    "track_id": "16011",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16011",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "David Macklovitch",
+    "track_id": "16011"
+  },
+  {
+    "individual_id": "Patrick Gemayel",
+    "track_id": "16011"
+  },
+  {
+    "individual_id": "Joey Dosik",
+    "track_id": "16012",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16012",
+    "credits": [
+      "guitar",
+      "bass",
+      "drums",
+      "keyboards",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Marti Fischer",
+    "track_id": "16012",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Béla Fleck",
+    "track_id": "16013",
+    "credits": [
+      "banjo"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16013",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Béla Fleck",
+    "track_id": "16014",
+    "credits": [
+      "banjo"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16014",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Cody Fry",
+    "track_id": "16015",
+    "credits": [
+      "lead vocals",
+      "Wurlitzer electric piano",
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16015",
+    "credits": [
+      "guitar",
+      "bass",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16015",
+    "credits": [
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Marti Fischer",
+    "track_id": "16015",
+    "credits": [
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Nate Smith",
+    "track_id": "16015",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16015",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16015",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Steve Strand",
+    "track_id": "16015",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Jake Baldwin",
+    "track_id": "16015",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16016",
+    "credits": [
+      "guitar",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Seth Tackaberry",
+    "track_id": "16016",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16016",
+    "credits": [
+      "Wurlitzer electric piano"
+    ]
+  },
+  {
+    "individual_id": "Jordan Rose",
+    "track_id": "16016",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16016",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16017",
+    "credits": [
+      "guitar",
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Dave Koz",
+    "track_id": "16017",
+    "credits": [
+      "alto saxophone"
+    ]
+  },
+  {
+    "individual_id": "Kevin MacIntire",
+    "track_id": "16017",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16017",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16017",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Ian Gray",
+    "track_id": "16017",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Sam Greenfield",
+    "track_id": "16017",
+    "credits": [
+      "tenor saxophone"
+    ]
+  },
+  {
+    "individual_id": "Matt Salazar",
+    "track_id": "16017",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16018",
+    "credits": [
+      "guitar",
+      "synthesizer",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16018",
+    "credits": [
+      "lead vocals"
+    ]
+  },
+  {
+    "individual_id": "Claire Wong",
+    "track_id": "16018",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Ellie Wong",
+    "track_id": "16018",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Jim Anton",
+    "track_id": "16018",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16018",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Marti Fischer",
+    "track_id": "16018",
+    "credits": [
+      "keyboards",
+      "whistle"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16018",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16019",
+    "credits": [
+      "guitar",
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16019",
+    "credits": [
+      "piano",
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16019",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16019",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16019",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Steve Strand",
+    "track_id": "16019",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Jake Baldwin",
+    "track_id": "16019",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16020",
+    "credits": [
+      "guitar",
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16020",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Kevin MacIntire",
+    "track_id": "16020",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16020",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16020",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16021",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Cody Fry",
+    "track_id": "16021",
+    "credits": [
+      "Wurlitzer electric piano"
+    ]
+  },
+  {
+    "individual_id": "Marti Fischer",
+    "track_id": "16021",
+    "credits": [
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Ricky Peterson",
+    "track_id": "16021",
+    "credits": [
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Sonny Thompson",
+    "track_id": "16021",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16021",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16021",
+    "credits": [
+      "saxophone",
+      "flute"
+    ]
+  },
+  {
+    "individual_id": "Steve Strand",
+    "track_id": "16021",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16022",
+    "credits": [
+      "guitar",
+      "bass",
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Dave Koz",
+    "track_id": "16022",
+    "credits": [
+      "alto saxophone"
+    ]
+  },
+  {
+    "individual_id": "Aaron Sterling",
+    "track_id": "16022",
+    "credits": [
+      "drum loops"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16022",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16022",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16022",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Steve Strand",
+    "track_id": "16022",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Jake Baldwin",
+    "track_id": "16022",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16023",
+    "credits": [
+      "guitar",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Rachel Mazer",
+    "track_id": "16023",
+    "credits": [
+      "lead vocals"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16023",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Ben Rector",
+    "track_id": "16023",
+    "credits": [
+      "Wurlitzer electric piano"
+    ]
+  },
+  {
+    "individual_id": "Cody Fry",
+    "track_id": "16023",
+    "credits": [
+      "piano",
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Kevin MacIntire",
+    "track_id": "16023",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16023",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16024",
+    "credits": [
+      "guitar",
+      "synthesizer",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16024",
+    "credits": [
+      "Wurlitzer electric piano",
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Marti Fischer",
+    "track_id": "16024",
+    "credits": [
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Kevin MacIntire",
+    "track_id": "16024",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16024",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16025",
+    "credits": [
+      "guitar",
+      "bass",
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16025",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Ali Comerford",
+    "track_id": "16025",
+    "credits": [
+      "violin",
+      "viola"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16025",
+    "credits": [
+      "Wurlitzer electric piano"
+    ]
+  },
+  {
+    "individual_id": "Cody Fry",
+    "track_id": "16025",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16025",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Stephen Day",
+    "track_id": "16026",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16026",
+    "credits": [
+      "guitar",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16026",
+    "credits": [
+      "organ"
+    ]
+  },
+  {
+    "individual_id": "Alex Bone",
+    "track_id": "16026",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Seth Tackaberry",
+    "track_id": "16026",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Aaron Sterling",
+    "track_id": "16026",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jay Webb",
+    "track_id": "16026",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16026",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16026",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Elysia Biro",
+    "track_id": "16027",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16027",
+    "credits": [
+      "guitar",
+      "vocals",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16027",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Alex Bone",
+    "track_id": "16027",
+    "credits": [
+      "keyboards",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Sonny Thompson",
+    "track_id": "16027",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Michael Bland",
+    "track_id": "16027",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "ellis",
+    "track_id": "16027",
+    "credits": [
+      "programming"
+    ]
+  },
+  {
+    "individual_id": "Cody Fry",
+    "track_id": "16028",
+    "credits": [
+      "vocals",
+      "keyboards",
+      "programming"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16028",
+    "credits": [
+      "guitar",
+      "bass",
+      "programming"
+    ]
+  },
+  {
+    "individual_id": "Jay Webb",
+    "track_id": "16028",
+    "credits": [
+      "trumpet",
+      "flugelhorn"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16028",
+    "credits": [
+      "saxophone",
+      "flute",
+      "clarinet"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16028",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Avery Bright",
+    "track_id": "16028",
+    "credits": [
+      "violin",
+      "viola"
+    ]
+  },
+  {
+    "individual_id": "Kevin Bate",
+    "track_id": "16028",
+    "credits": [
+      "cello"
+    ]
+  },
+  {
+    "individual_id": "Stephen Day",
+    "track_id": "16029",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16029",
+    "credits": [
+      "guitar",
+      "bass",
+      "vocals",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16029",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Alex Bone",
+    "track_id": "16029",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Sonny Thompson",
+    "track_id": "16029",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Michael Bland",
+    "track_id": "16029",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Robby Hunter",
+    "track_id": "16030",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16030",
+    "credits": [
+      "guitar",
+      "programming"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16030",
+    "credits": [
+      "organ",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "John Coughlin",
+    "track_id": "16030",
+    "credits": [
+      "guitar",
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Pat Howard",
+    "track_id": "16030",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jay Webb",
+    "track_id": "16030",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16030",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16030",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "ellis",
+    "track_id": "16031",
+    "credits": [
+      "programming",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16031",
+    "credits": [
+      "guitar",
+      "keyboards",
+      "programming"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16031",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Alex Bone",
+    "track_id": "16031",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Sonny Thompson",
+    "track_id": "16031",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Michael Bland",
+    "track_id": "16031",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jay Webb",
+    "track_id": "16031",
+    "credits": [
+      "trumpet",
+      "flugelhorn"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16031",
+    "credits": [
+      "saxophone",
+      "flute",
+      "clarinet"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16031",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Lars Pruitt",
+    "track_id": "16032",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16032",
+    "credits": [
+      "guitar",
+      "synth bass",
+      "keyboards",
+      "programming"
+    ]
+  },
+  {
+    "individual_id": "Seth Tackaberry",
+    "track_id": "16032",
+    "credits": [
+      "programming"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16032",
+    "credits": [
+      "piano",
+      "organ"
+    ]
+  },
+  {
+    "individual_id": "Zach Beinlich",
+    "track_id": "16032",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Jake Felstow",
+    "track_id": "16032",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Taylor Hanson",
+    "track_id": "16033",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16033",
+    "credits": [
+      "guitar",
+      "bass",
+      "vocals",
+      "keyboards",
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "John Fields",
+    "track_id": "16033",
+    "credits": [
+      "keyboards",
+      "vocals",
+      "drums",
+      "programming"
+    ]
+  },
+  {
+    "individual_id": "Theo Katzman",
+    "track_id": "16034",
+    "credits": [
+      "vocals",
+      "acoustic guitar",
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16034",
+    "credits": [
+      "electric guitar",
+      "backing vocals",
+      "programming"
+    ]
+  },
+  {
+    "individual_id": "Joe Dart",
+    "track_id": "16034",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Dave Mackay",
+    "track_id": "16034",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Benjamin Jaffe",
+    "track_id": "16034",
+    "credits": [
+      "flute"
+    ]
+  },
+  {
+    "individual_id": "Ryan Lerman",
+    "track_id": "16034",
+    "credits": [
+      "clarinet"
+    ]
+  },
+  {
+    "individual_id": "Isaiah Gage",
+    "track_id": "16034",
+    "credits": [
+      "cello"
+    ]
+  },
+  {
+    "individual_id": "Benny Sings",
+    "track_id": "16035",
+    "credits": [
+      "vocals",
+      "programming"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16035",
+    "credits": [
+      "guitar",
+      "bass",
+      "keyboards",
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16035",
+    "credits": [
+      "organ",
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Devon Gilfillian",
+    "track_id": "16036",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16036",
+    "credits": [
+      "guitar",
+      "bass",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16036",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Jordan Rose",
+    "track_id": "16036",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jay Webb",
+    "track_id": "16036",
+    "credits": [
+      "trumpet",
+      "flugelhorn"
+    ]
+  },
+  {
+    "individual_id": "Louis Cato",
+    "track_id": "16037",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16037",
+    "credits": [
+      "piano",
+      "guitar",
+      "bass",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16037",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Antwaun Stanley",
+    "track_id": "16037",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cy Leo",
+    "track_id": "16037",
+    "credits": [
+      "harmonica"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16037",
+    "credits": [
+      "organ",
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Nate Smith",
+    "track_id": "16037",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Avery Bright",
+    "track_id": "16037",
+    "credits": [
+      "violin",
+      "viola"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16038",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16038",
+    "credits": [
+      "Wurlitzer electric piano",
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Elliott Blaufuss",
+    "track_id": "16038",
+    "credits": [
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Kevin MacIntire",
+    "track_id": "16038",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16038",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16038",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16038",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16038",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Steve Strand",
+    "track_id": "16038",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Adam Meckler",
+    "track_id": "16038",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Robbie Wulfsohn",
+    "track_id": "16039",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16039",
+    "credits": [
+      "guitar",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16039",
+    "credits": [
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "John Fields",
+    "track_id": "16039",
+    "credits": [
+      "mellotron",
+      "vocal effects"
+    ]
+  },
+  {
+    "individual_id": "Kevin MacIntire",
+    "track_id": "16039",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16039",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16039",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16040",
+    "credits": [
+      "guitar",
+      "programming"
+    ]
+  },
+  {
+    "individual_id": "Cody Fry",
+    "track_id": "16040",
+    "credits": [
+      "Wurlitzer electric piano",
+      "clavinet",
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Ricky Peterson",
+    "track_id": "16040",
+    "credits": [
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Joe Savage",
+    "track_id": "16040",
+    "credits": [
+      "jaw harp",
+      "pedal steel"
+    ]
+  },
+  {
+    "individual_id": "Sonny Thompson",
+    "track_id": "16040",
+    "credits": [
+      "bass",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16040",
+    "credits": [
+      "drums",
+      "jingle armor"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16040",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16040",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Steve Strand",
+    "track_id": "16040",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Antwaun Stanley",
+    "track_id": "16041",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16041",
+    "credits": [
+      "guitar",
+      "programming"
+    ]
+  },
+  {
+    "individual_id": "Cody Fry",
+    "track_id": "16041",
+    "credits": [
+      "Wurlitzer electric piano",
+      "clavinet"
+    ]
+  },
+  {
+    "individual_id": "Ricky Peterson",
+    "track_id": "16041",
+    "credits": [
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Sonny Thompson",
+    "track_id": "16041",
+    "credits": [
+      "bass",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16041",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16042",
+    "credits": [
+      "guitar",
+      "programming",
+      "laughter"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16042",
+    "credits": [
+      "Wurlitzer electric piano",
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Kevin MacIntire",
+    "track_id": "16042",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16042",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16042",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16042",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Steve Strand",
+    "track_id": "16042",
+    "credits": [
+      "trumpet",
+      "flugelhorn"
+    ]
+  },
+  {
+    "individual_id": "Marti Fischer",
+    "track_id": "16042",
+    "credits": [
+      "flute",
+      "DX7",
+      "laughter",
+      "keyboard slap bass"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16043",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16043",
+    "credits": [
+      "guitar",
+      "bass",
+      "piano",
+      "backing vocals"
+    ]
+  },
+  {
+    "individual_id": "Marti Fischer",
+    "track_id": "16043",
+    "credits": [
+      "synthesizer",
+      "clavinet",
+      "backing vocals"
+    ]
+  },
+  {
+    "individual_id": "Elliott Blaufuss",
+    "track_id": "16043",
+    "credits": [
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Joe Savage",
+    "track_id": "16043",
+    "credits": [
+      "pedal steel"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16043",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16044",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Ben Rector",
+    "track_id": "16044",
+    "credits": [
+      "piano",
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Cody Fry",
+    "track_id": "16044",
+    "credits": [
+      "Wurlitzer electric piano",
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Joe Savage",
+    "track_id": "16044",
+    "credits": [
+      "pedal steel"
+    ]
+  },
+  {
+    "individual_id": "Kevin MacIntire",
+    "track_id": "16044",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16044",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16045",
+    "credits": [
+      "guitar",
+      "programming"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16045",
+    "credits": [
+      "Rhodes",
+      "Moog synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Ryan Liestman",
+    "track_id": "16045",
+    "credits": [
+      "Rhodes",
+      "sound effects"
+    ]
+  },
+  {
+    "individual_id": "Sonny Thompson",
+    "track_id": "16045",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Michael Bland",
+    "track_id": "16045",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16045",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16045",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Steve Strand",
+    "track_id": "16045",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16046",
+    "credits": [
+      "guitar",
+      "percussion",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Caleb Hawley",
+    "track_id": "16046",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Ricky Peterson",
+    "track_id": "16046",
+    "credits": [
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Cody Fry",
+    "track_id": "16046",
+    "credits": [
+      "Wurlitzer electric piano"
+    ]
+  },
+  {
+    "individual_id": "Marti Fischer",
+    "track_id": "16046",
+    "credits": [
+      "synthesizer",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Sonny Thompson",
+    "track_id": "16046",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16046",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16046",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16046",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Steve Strand",
+    "track_id": "16046",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Adam Meckler",
+    "track_id": "16046",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16047",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Jon Batiste",
+    "track_id": "16047",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16047",
+    "credits": [
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Tivon Pennicott",
+    "track_id": "16047",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Louis Cato",
+    "track_id": "16047",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Nate Smith",
+    "track_id": "16047",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16048",
+    "credits": [
+      "guitar",
+      "percussion",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Ricky Peterson",
+    "track_id": "16048",
+    "credits": [
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Cody Fry",
+    "track_id": "16048",
+    "credits": [
+      "Wurlitzer electric piano"
+    ]
+  },
+  {
+    "individual_id": "Sonny Thompson",
+    "track_id": "16048",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16048",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16048",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16048",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Steve Strand",
+    "track_id": "16048",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16049",
+    "credits": [
+      "guitar",
+      "bass",
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Tom Misch",
+    "track_id": "16049",
+    "credits": [
+      "envelope filtered guitar"
+    ]
+  },
+  {
+    "individual_id": "Nate Smith",
+    "track_id": "16049",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16050",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Jon Batiste",
+    "track_id": "16050",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16050",
+    "credits": [
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Louis Cato",
+    "track_id": "16050",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Nate Smith",
+    "track_id": "16050",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16051",
+    "credits": [
+      "vocals",
+      "piano",
+      "guitar",
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16051",
+    "credits": [
+      "Hammond B3 organ",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16051",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16051",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16052",
+    "credits": [
+      "guitar",
+      "vocals",
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Emily C Browning",
+    "track_id": "16052",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Antwaun Stanley",
+    "track_id": "16052",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16052",
+    "credits": [
+      "vocals",
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16052",
+    "credits": [
+      "Hammond B3 organ",
+      "Wurlitzer electric piano",
+      "clavinet"
+    ]
+  },
+  {
+    "individual_id": "Kevin MacIntire",
+    "track_id": "16052",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16052",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16053",
+    "credits": [
+      "guitar",
+      "synthesizer",
+      "spoken word"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16053",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Louis Cato",
+    "track_id": "16053",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Nate Smith",
+    "track_id": "16053",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16054",
+    "credits": [
+      "guitar",
+      "keyboards",
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16054",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Kevin MacIntire",
+    "track_id": "16054",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16054",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16054",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16055",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Charlie Hunter",
+    "track_id": "16055",
+    "credits": [
+      "hybrid guitar"
+    ]
+  },
+  {
+    "individual_id": "Jordan Rose",
+    "track_id": "16055",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Antwaun Stanley",
+    "track_id": "16056",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16056",
+    "credits": [
+      "guitar",
+      "clavinet",
+      "synthesizer",
+      "programming"
+    ]
+  },
+  {
+    "individual_id": "Yohannes Tona",
+    "track_id": "16056",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16056",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16056",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Steve Strand",
+    "track_id": "16056",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16056",
+    "credits": [
+      "Wurlitzer electric piano",
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16056",
+    "credits": [
+      "drums",
+      "cymbals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16057",
+    "credits": [
+      "acoustic guitar",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16057",
+    "credits": [
+      "drums",
+      "cymbals"
+    ]
+  },
+  {
+    "individual_id": "Kevin MacIntire",
+    "track_id": "16057",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Ryan Liestman",
+    "track_id": "16057",
+    "credits": [
+      "sound effects"
+    ]
+  },
+  {
+    "individual_id": "Tommy Barbarella",
+    "track_id": "16057",
+    "credits": [
+      "organ"
+    ]
+  },
+  {
+    "individual_id": "Antwaun Stanley",
+    "track_id": "16058",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Rebekah Bartels",
+    "track_id": "16058",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16058",
+    "credits": [
+      "guitar",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Jim Anton",
+    "track_id": "16058",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16058",
+    "credits": [
+      "Wurlitzer electric piano",
+      "organ"
+    ]
+  },
+  {
+    "individual_id": "Noah Levy",
+    "track_id": "16058",
+    "credits": [
+      "drums",
+      "cymbals"
+    ]
+  },
+  {
+    "individual_id": "Cody Fry",
+    "track_id": "16059",
+    "credits": [
+      "vocals",
+      "Juno synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16059",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Kevin MacIntire",
+    "track_id": "16059",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Jeremy Quarles",
+    "track_id": "16059",
+    "credits": [
+      "Wurlitzer electric piano"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16059",
+    "credits": [
+      "drums",
+      "cymbals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16060",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16060",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16060",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Steve Strand",
+    "track_id": "16060",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "John Fields",
+    "track_id": "16060",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Darnell Davis",
+    "track_id": "16060",
+    "credits": [
+      "organ"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16060",
+    "credits": [
+      "Moog synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16060",
+    "credits": [
+      "drums",
+      "cymbals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16061",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16061",
+    "credits": [
+      "Wurlitzer electric piano",
+      "Moog synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Kevin MacIntire",
+    "track_id": "16061",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16061",
+    "credits": [
+      "drums",
+      "cymbals"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16062",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16062",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Steve Strand",
+    "track_id": "16062",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16062",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Yohannes Tona",
+    "track_id": "16062",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16062",
+    "credits": [
+      "organ"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16062",
+    "credits": [
+      "drums",
+      "cymbals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16063",
+    "credits": [
+      "guitar",
+      "drums",
+      "cymbals",
+      "programming"
+    ]
+  },
+  {
+    "individual_id": "Ian Allison",
+    "track_id": "16063",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16063",
+    "credits": [
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Michael Bland",
+    "track_id": "16064",
+    "credits": [
+      "vocals",
+      "drums",
+      "cymbals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16064",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Sonny Thompson",
+    "track_id": "16064",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Ricky Peterson",
+    "track_id": "16064",
+    "credits": [
+      "Wurlitzer electric piano",
+      "organ"
+    ]
+  },
+  {
+    "individual_id": "Ryan Liestman",
+    "track_id": "16064",
+    "credits": [
+      "Rhodes"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16065",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Laurie Petruconis",
+    "track_id": "16065",
+    "credits": [
+      "violin"
+    ]
+  },
+  {
+    "individual_id": "Allison Ostrander",
+    "track_id": "16065",
+    "credits": [
+      "violin"
+    ]
+  },
+  {
+    "individual_id": "Susan Janda",
+    "track_id": "16065",
+    "credits": [
+      "viola"
+    ]
+  },
+  {
+    "individual_id": "Rebecca Arons",
+    "track_id": "16065",
+    "credits": [
+      "cello"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16066",
+    "credits": [
+      "vocals",
+      "guitar",
+      "synthesizer",
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16066",
+    "credits": [
+      "backing vocals"
+    ]
+  },
+  {
+    "individual_id": "Avery Bright",
+    "track_id": "16066",
+    "credits": [
+      "violin",
+      "viola"
+    ]
+  },
+  {
+    "individual_id": "Sam Greenfield",
+    "track_id": "16066",
+    "credits": [
+      "clarinet"
+    ]
+  },
+  {
+    "individual_id": "Seth Tackaberry",
+    "track_id": "16066",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16066",
+    "credits": [
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16067",
+    "credits": [
+      "guitar",
+      "requinto",
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16067",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16067",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16067",
+    "credits": [
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16068",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16068",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Laurie Petruconis",
+    "track_id": "16068",
+    "credits": [
+      "violin"
+    ]
+  },
+  {
+    "individual_id": "Allison Ostrander",
+    "track_id": "16068",
+    "credits": [
+      "violin"
+    ]
+  },
+  {
+    "individual_id": "Susan Janda",
+    "track_id": "16068",
+    "credits": [
+      "viola"
+    ]
+  },
+  {
+    "individual_id": "Rebecca Arons",
+    "track_id": "16068",
+    "credits": [
+      "cello"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16069",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Dan Musselman",
+    "track_id": "16069",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Laurie Petruconis",
+    "track_id": "16069",
+    "credits": [
+      "violin"
+    ]
+  },
+  {
+    "individual_id": "Allison Ostrander",
+    "track_id": "16069",
+    "credits": [
+      "violin"
+    ]
+  },
+  {
+    "individual_id": "Susan Janda",
+    "track_id": "16069",
+    "credits": [
+      "viola"
+    ]
+  },
+  {
+    "individual_id": "Rebecca Arons",
+    "track_id": "16069",
+    "credits": [
+      "cello"
+    ]
+  },
+  {
+    "individual_id": "Andrew Bergmann",
+    "track_id": "16069",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16070",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16070",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Laurie Petruconis",
+    "track_id": "16070",
+    "credits": [
+      "violin"
+    ]
+  },
+  {
+    "individual_id": "Allison Ostrander",
+    "track_id": "16070",
+    "credits": [
+      "violin"
+    ]
+  },
+  {
+    "individual_id": "Susan Janda",
+    "track_id": "16070",
+    "credits": [
+      "viola"
+    ]
+  },
+  {
+    "individual_id": "Rebecca Arons",
+    "track_id": "16070",
+    "credits": [
+      "cello"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16071",
+    "credits": [
+      "guitar",
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Avery Bright",
+    "track_id": "16071",
+    "credits": [
+      "violin",
+      "viola"
+    ]
+  },
+  {
+    "individual_id": "Cara Fox",
+    "track_id": "16071",
+    "credits": [
+      "cello"
+    ]
+  },
+  {
+    "individual_id": "Sam Greenfield",
+    "track_id": "16071",
+    "credits": [
+      "clarinet"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16072",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16072",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Andrew Bergmann",
+    "track_id": "16072",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16072",
+    "credits": [
+      "drums",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16073",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Chris Thile",
+    "track_id": "16073",
+    "credits": [
+      "mandolin"
+    ]
+  },
+  {
+    "individual_id": "Seth Tackaberry",
+    "track_id": "16073",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Avery Bright",
+    "track_id": "16073",
+    "credits": [
+      "violin",
+      "viola"
+    ]
+  },
+  {
+    "individual_id": "Cara Fox",
+    "track_id": "16073",
+    "credits": [
+      "cello"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16073",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16073",
+    "credits": [
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16074",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Sierra Hull",
+    "track_id": "16074",
+    "credits": [
+      "mandolin"
+    ]
+  },
+  {
+    "individual_id": "Seth Tackaberry",
+    "track_id": "16074",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16074",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16075",
+    "credits": [
+      "guitar",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Laurie Petruconis",
+    "track_id": "16075",
+    "credits": [
+      "violin"
+    ]
+  },
+  {
+    "individual_id": "Allison Ostrander",
+    "track_id": "16075",
+    "credits": [
+      "violin"
+    ]
+  },
+  {
+    "individual_id": "Susan Janda",
+    "track_id": "16075",
+    "credits": [
+      "viola"
+    ]
+  },
+  {
+    "individual_id": "Rebecca Arons",
+    "track_id": "16075",
+    "credits": [
+      "cello"
+    ]
+  },
+  {
+    "individual_id": "Andrew Bergmann",
+    "track_id": "16075",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16075",
+    "credits": [
+      "drums",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16076",
+    "credits": [
+      "guitar",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Laurie Petruconis",
+    "track_id": "16076",
+    "credits": [
+      "violin"
+    ]
+  },
+  {
+    "individual_id": "Allison Ostrander",
+    "track_id": "16076",
+    "credits": [
+      "violin"
+    ]
+  },
+  {
+    "individual_id": "Susan Janda",
+    "track_id": "16076",
+    "credits": [
+      "viola"
+    ]
+  },
+  {
+    "individual_id": "Rebecca Arons",
+    "track_id": "16076",
+    "credits": [
+      "cello"
+    ]
+  },
+  {
+    "individual_id": "Seth Tackaberry",
+    "track_id": "16076",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16076",
+    "credits": [
+      "drums",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16077",
+    "credits": [
+      "guitar",
+      "bass",
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Cy Leo",
+    "track_id": "16077",
+    "credits": [
+      "harmonica"
+    ]
+  },
+  {
+    "individual_id": "Avery Bright",
+    "track_id": "16077",
+    "credits": [
+      "violin",
+      "viola"
+    ]
+  },
+  {
+    "individual_id": "Nate Smith",
+    "track_id": "16077",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16078",
+    "credits": [
+      "guitar",
+      "bass",
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Avery Bright",
+    "track_id": "16078",
+    "credits": [
+      "violin",
+      "viola"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16078",
+    "credits": [
+      "drums",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16079",
+    "credits": [
+      "guitar",
+      "Oberheim synth"
+    ]
+  },
+  {
+    "individual_id": "Sonny Thompson",
+    "track_id": "16079",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Michael Bland",
+    "track_id": "16079",
+    "credits": [
+      "drums",
+      "cymbals"
+    ]
+  },
+  {
+    "individual_id": "Ryan Liestman",
+    "track_id": "16079",
+    "credits": [
+      "Moog synth"
+    ]
+  },
+  {
+    "individual_id": "Tommy Barbarella",
+    "track_id": "16079",
+    "credits": [
+      "Hammond organ",
+      "Oberheim synth"
+    ]
+  },
+  {
+    "individual_id": "Sonny Thompson",
+    "track_id": "16080",
+    "credits": [
+      "bass",
+      "guitar",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16080",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Michael Bland",
+    "track_id": "16080",
+    "credits": [
+      "drums",
+      "cymbals"
+    ]
+  },
+  {
+    "individual_id": "Ryan Liestman",
+    "track_id": "16080",
+    "credits": [
+      "Moog synth"
+    ]
+  },
+  {
+    "individual_id": "Tommy Barbarella",
+    "track_id": "16080",
+    "credits": [
+      "Hammond organ"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16081",
+    "credits": [
+      "guitar",
+      "bass",
+      "piano",
+      "synthesizer",
+      "mandola"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16081",
+    "credits": [
+      "drums",
+      "cymbals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16082",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Jasper Nephew",
+    "track_id": "16082",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Jim Anton",
+    "track_id": "16082",
+    "credits": [
+      "fretless bass"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16082",
+    "credits": [
+      "cymbals",
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Michael Bland",
+    "track_id": "16083",
+    "credits": [
+      "vocals",
+      "drums",
+      "cymbals"
+    ]
+  },
+  {
+    "individual_id": "Ezra Potash",
+    "track_id": "16083",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Adeev Potash",
+    "track_id": "16083",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16083",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Sonny Thompson",
+    "track_id": "16083",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Ryan Liestman",
+    "track_id": "16083",
+    "credits": [
+      "Moog synth",
+      "piano",
+      "vibraphone"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16084",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Darnell Davis",
+    "track_id": "16084",
+    "credits": [
+      "Hammond organ"
+    ]
+  },
+  {
+    "individual_id": "Yohannes Tona",
+    "track_id": "16084",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16084",
+    "credits": [
+      "cymbals",
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Kimbra",
+    "track_id": "16085",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16085",
+    "credits": [
+      "guitar",
+      "bass",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16085",
+    "credits": [
+      "Wurlitzer electric piano"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16085",
+    "credits": [
+      "drums",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Steve Strand",
+    "track_id": "16085",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16085",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16085",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16086",
+    "credits": [
+      "guitar",
+      "bass",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16086",
+    "credits": [
+      "Hammond B3 organ",
+      "Wurlitzer electric piano"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16086",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Steve Strand",
+    "track_id": "16086",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16086",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16086",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16087",
+    "credits": [
+      "guitar",
+      "percussion",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Seth Tackaberry",
+    "track_id": "16087",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16087",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Marti Fischer",
+    "track_id": "16087",
+    "credits": [
+      "percussion",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16087",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Steve Strand",
+    "track_id": "16087",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16087",
+    "credits": [
+      "flute",
+      "clarinet"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16087",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16088",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16088",
+    "credits": [
+      "guitar",
+      "bass",
+      "keyboards",
+      "backing vocals",
+      "drums",
+      "programming"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16088",
+    "credits": [
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Steve Strand",
+    "track_id": "16088",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16088",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16088",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Tom Misch",
+    "track_id": "16089",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16089",
+    "credits": [
+      "guitar",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Seth Tackaberry",
+    "track_id": "16089",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16089",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Marti Fischer",
+    "track_id": "16089",
+    "credits": [
+      "keyboards",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Alex Bone",
+    "track_id": "16089",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16089",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16090",
+    "credits": [
+      "guitar",
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Seth Tackaberry",
+    "track_id": "16090",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16090",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16090",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Steve Strand",
+    "track_id": "16090",
+    "credits": [
+      "trumpet",
+      "flugelhorn"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16090",
+    "credits": [
+      "saxophone",
+      "flute",
+      "clarinet"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16090",
+    "credits": [
+      "trombone",
+      "euphonium"
+    ]
+  },
+  {
+    "individual_id": "David T. Walker",
+    "track_id": "16091",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16091",
+    "credits": [
+      "guitar",
+      "bass",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Ricky Peterson",
+    "track_id": "16091",
+    "credits": [
+      "Hammond B3 organ",
+      "Wurlitzer electric piano"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16091",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Steve Strand",
+    "track_id": "16091",
+    "credits": [
+      "trumpet",
+      "flugelhorn"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16091",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16091",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Joe Satriani",
+    "track_id": "16092",
+    "credits": [
+      "lead guitar"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16092",
+    "credits": [
+      "guitar",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Sonny Thompson",
+    "track_id": "16092",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16092",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Ryan Liestman",
+    "track_id": "16092",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Michael Bland",
+    "track_id": "16092",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Mr. Talkbox",
+    "track_id": "16093",
+    "credits": [
+      "vocals",
+      "talkbox"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16093",
+    "credits": [
+      "guitar",
+      "bass",
+      "vocals",
+      "keyboards",
+      "programming"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16093",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Ryan Liestman",
+    "track_id": "16093",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Michael Bland",
+    "track_id": "16093",
+    "credits": [
+      "keyboards",
+      "programming"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16094",
+    "credits": [
+      "guitar",
+      "bass",
+      "Wurlitzer electric piano",
+      "piano",
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16094",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Steve Strand",
+    "track_id": "16094",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16094",
+    "credits": [
+      "saxophone",
+      "flute",
+      "clarinet"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16094",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Rodrigo Zambrano",
+    "track_id": "16095",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Armando Lopez",
+    "track_id": "16095",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Eric Escanes",
+    "track_id": "16095",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16095",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Jason Matthews",
+    "track_id": "16095",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Chris Potter",
+    "track_id": "16095",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "John Fields",
+    "track_id": "16096",
+    "credits": [
+      "bass",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Aaron Sterling",
+    "track_id": "16096",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16096",
+    "credits": [
+      "guitar",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Tommy Barbarella",
+    "track_id": "16096",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Vincen García",
+    "track_id": "16097",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Sam Greenfield",
+    "track_id": "16097",
+    "credits": [
+      "clarinet",
+      "flute",
+      "saxophone",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16097",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16097",
+    "credits": [
+      "guitar",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16098",
+    "credits": [
+      "bass",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Aaron Sterling",
+    "track_id": "16098",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cody Fry",
+    "track_id": "16098",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Yohannes Tona",
+    "track_id": "16099",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16099",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Marti Fischer",
+    "track_id": "16099",
+    "credits": [
+      "guitar",
+      "synthesizer",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16099",
+    "credits": [
+      "guitar",
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16099",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Ian Allison",
+    "track_id": "16100",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16100",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16100",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16100",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16100",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16100",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Jay Webb",
+    "track_id": "16100",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Yohannes Tona",
+    "track_id": "16101",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16101",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16101",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16101",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16102",
+    "credits": [
+      "bass",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16102",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Alex Bone",
+    "track_id": "16102",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16102",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Ian Allison",
+    "track_id": "16103",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16103",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16103",
+    "credits": [
+      "guitar",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Marti Fischer",
+    "track_id": "16103",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16103",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Yohannes Tona",
+    "track_id": "16104",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16104",
+    "credits": [
+      "drums",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16104",
+    "credits": [
+      "guitar",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16104",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Bruce Hornsby",
+    "track_id": "16104",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16105",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Dan White",
+    "track_id": "16105",
+    "credits": [
+      "tenor saxophone",
+      "baritone saxophone",
+      "bass clarinet"
+    ]
+  },
+  {
+    "individual_id": "Jon Lampley",
+    "track_id": "16105",
+    "credits": [
+      "trumpet",
+      "sousaphone"
+    ]
+  },
+  {
+    "individual_id": "Chris Ott",
+    "track_id": "16105",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Joshua Hill",
+    "track_id": "16105",
+    "credits": [
+      "electric guitar"
+    ]
+  },
+  {
+    "individual_id": "Adam DeAscentis",
+    "track_id": "16105",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "John Hubbell",
+    "track_id": "16105",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Nêgah Santos",
+    "track_id": "16105",
+    "credits": [
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Corey Bernhard",
+    "track_id": "16105",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16106",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Joshua Redman",
+    "track_id": "16106",
+    "credits": [
+      "tenor saxophone",
+      "soprano saxophone"
+    ]
+  },
+  {
+    "individual_id": "Taylor Eigsti",
+    "track_id": "16106",
+    "credits": [
+      "Rhodes",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16106",
+    "credits": [
+      "organ",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Yohannes Tona",
+    "track_id": "16106",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16106",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16107",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Joshua Redman",
+    "track_id": "16107",
+    "credits": [
+      "tenor saxophone",
+      "soprano saxophone"
+    ]
+  },
+  {
+    "individual_id": "Taylor Eigsti",
+    "track_id": "16107",
+    "credits": [
+      "Rhodes",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16107",
+    "credits": [
+      "organ",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Yohannes Tona",
+    "track_id": "16107",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16107",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16108",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Joshua Redman",
+    "track_id": "16108",
+    "credits": [
+      "tenor saxophone",
+      "soprano saxophone"
+    ]
+  },
+  {
+    "individual_id": "Taylor Eigsti",
+    "track_id": "16108",
+    "credits": [
+      "Rhodes",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16108",
+    "credits": [
+      "organ",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Yohannes Tona",
+    "track_id": "16108",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16108",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16109",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Joshua Redman",
+    "track_id": "16109",
+    "credits": [
+      "tenor saxophone",
+      "soprano saxophone"
+    ]
+  },
+  {
+    "individual_id": "Taylor Eigsti",
+    "track_id": "16109",
+    "credits": [
+      "Rhodes",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16109",
+    "credits": [
+      "organ",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Yohannes Tona",
+    "track_id": "16109",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16109",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16110",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Joshua Redman",
+    "track_id": "16110",
+    "credits": [
+      "tenor saxophone",
+      "soprano saxophone"
+    ]
+  },
+  {
+    "individual_id": "Taylor Eigsti",
+    "track_id": "16110",
+    "credits": [
+      "Rhodes",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16110",
+    "credits": [
+      "organ",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Yohannes Tona",
+    "track_id": "16110",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16110",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16111",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Joshua Redman",
+    "track_id": "16111",
+    "credits": [
+      "tenor saxophone",
+      "soprano saxophone"
+    ]
+  },
+  {
+    "individual_id": "Taylor Eigsti",
+    "track_id": "16111",
+    "credits": [
+      "Rhodes",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16111",
+    "credits": [
+      "organ",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Yohannes Tona",
+    "track_id": "16111",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16111",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16112",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Joshua Redman",
+    "track_id": "16112",
+    "credits": [
+      "tenor saxophone",
+      "soprano saxophone"
+    ]
+  },
+  {
+    "individual_id": "Taylor Eigsti",
+    "track_id": "16112",
+    "credits": [
+      "Rhodes",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16112",
+    "credits": [
+      "organ",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Yohannes Tona",
+    "track_id": "16112",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16112",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16113",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Joshua Redman",
+    "track_id": "16113",
+    "credits": [
+      "tenor saxophone",
+      "soprano saxophone"
+    ]
+  },
+  {
+    "individual_id": "Taylor Eigsti",
+    "track_id": "16113",
+    "credits": [
+      "Rhodes",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16113",
+    "credits": [
+      "organ",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Yohannes Tona",
+    "track_id": "16113",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16113",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Devon Yesberger",
+    "track_id": "16113",
+    "credits": [
+      "Wurlitzer electric piano"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16114",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16114",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Seth Tackaberry",
+    "track_id": "16114",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Jordan Rose",
+    "track_id": "16114",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "James Copus",
+    "track_id": "16114",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Alex Bone",
+    "track_id": "16114",
+    "credits": [
+      "saxophone",
+      "EWI"
+    ]
+  },
+  {
+    "individual_id": "Olli Martin",
+    "track_id": "16114",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16115",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16115",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16115",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Alex Bone",
+    "track_id": "16115",
+    "credits": [
+      "alto saxophone",
+      "soprano saxophone"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16115",
+    "credits": [
+      "tenor saxophone",
+      "soprano saxophone",
+      "flute"
+    ]
+  },
+  {
+    "individual_id": "Dan White",
+    "track_id": "16115",
+    "credits": [
+      "baritone saxophone"
+    ]
+  },
+  {
+    "individual_id": "Jay Webb",
+    "track_id": "16115",
+    "credits": [
+      "trumpet",
+      "flugelhorn"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16115",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Tema Siegel",
+    "track_id": "16115",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Yohannes Tona",
+    "track_id": "16115",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16116",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16116",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16116",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Alex Bone",
+    "track_id": "16116",
+    "credits": [
+      "alto saxophone",
+      "soprano saxophone"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16116",
+    "credits": [
+      "tenor saxophone",
+      "soprano saxophone",
+      "flute"
+    ]
+  },
+  {
+    "individual_id": "Dan White",
+    "track_id": "16116",
+    "credits": [
+      "baritone saxophone"
+    ]
+  },
+  {
+    "individual_id": "Jay Webb",
+    "track_id": "16116",
+    "credits": [
+      "trumpet",
+      "flugelhorn"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16116",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Antwaun Stanley",
+    "track_id": "16116",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Vincen García",
+    "track_id": "16116",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16117",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Mark Lettieri",
+    "track_id": "16117",
+    "credits": [
+      "baritone guitar"
+    ]
+  },
+  {
+    "individual_id": "Blake Mills",
+    "track_id": "16117",
+    "credits": [
+      "slide guitar"
+    ]
+  },
+  {
+    "individual_id": "Nate Smith",
+    "track_id": "16117",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Joe Dart",
+    "track_id": "16117",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Sandra Crouch",
+    "track_id": "16117",
+    "credits": [
+      "tambourine"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16118",
+    "credits": [
+      "lead guitar"
+    ]
+  },
+  {
+    "individual_id": "Paul Jackson, Jr.",
+    "track_id": "16118",
+    "credits": [
+      "rhythm guitar"
+    ]
+  },
+  {
+    "individual_id": "Robert Linna",
+    "track_id": "16119",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Caspar Salo",
+    "track_id": "16119",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Martin Laksberg",
+    "track_id": "16119",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16119",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Jürgen Kütner",
+    "track_id": "16119",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Kristen Kütner",
+    "track_id": "16119",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Joonas Mattias Sarapuu",
+    "track_id": "16119",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Alex Bone",
+    "track_id": "16120",
+    "credits": [
+      "saxophone",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16120",
+    "credits": [
+      "electric guitar"
+    ]
+  },
+  {
+    "individual_id": "Oliver Mason",
+    "track_id": "16120",
+    "credits": [
+      "electric guitar"
+    ]
+  },
+  {
+    "individual_id": "Joe Lee",
+    "track_id": "16120",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Luke Tomlinson",
+    "track_id": "16120",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Brian \"Snowman\" Powers",
+    "track_id": "16121",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Paul \"St. Paul\" Peterson",
+    "track_id": "16121",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Patrick Nelson",
+    "track_id": "16121",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16121",
+    "credits": [
+      "electric guitar"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16121",
+    "credits": [
+      "organ"
+    ]
+  },
+  {
+    "individual_id": "Ramon Yslas",
+    "track_id": "16121",
+    "credits": [
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Jay Corkran",
+    "track_id": "16121",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16122",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Vaundy",
+    "track_id": "16122",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Merlyn Kelly",
+    "track_id": "16122",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Sonoko Muraoka",
+    "track_id": "16122",
+    "credits": [
+      "cello"
+    ]
+  },
+  {
+    "individual_id": "BOBO",
+    "track_id": "16122",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Satoru Takeshima",
+    "track_id": "16122",
+    "credits": [
+      "flute"
+    ]
+  },
+  {
+    "individual_id": "Yuri Kamei",
+    "track_id": "16122",
+    "credits": [
+      "viola",
+      "violin"
+    ]
+  },
+  {
+    "individual_id": "Shuntaro Tsuneta",
+    "track_id": "16122",
+    "credits": [
+      "violin"
+    ]
+  },
+  {
+    "individual_id": "Rei",
+    "track_id": "16123",
+    "credits": [
+      "vocals",
+      "programming"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16123"
+  },
+  {
+    "individual_id": "BOBO",
+    "track_id": "16123",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Shunsuke Watanabe",
+    "track_id": "16123",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Hidenori Ataka",
+    "track_id": "16123",
+    "credits": [
+      "programming"
+    ]
+  },
+  {
+    "individual_id": "Tim Henson (Polyphia)",
+    "track_id": "16124",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16124",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Plini",
+    "track_id": "16124",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Devon Gilfillian",
+    "track_id": "16125",
+    "credits": [
+      "vocals",
+      "slide guitar"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16125",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Antoine Katz",
+    "track_id": "16125",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Ariel Posen",
+    "track_id": "16126",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16126",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Julian Bradford",
+    "track_id": "16126",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Ash Soan",
+    "track_id": "16126",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jonah Nilsson",
+    "track_id": "16127",
+    "credits": [
+      "vocals",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16127",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Henrik Linder",
+    "track_id": "16127",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Aron Mellergård",
+    "track_id": "16127",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Steve Strand",
+    "track_id": "16127",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Jon Lampley",
+    "track_id": "16127",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16127",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Grace Kelly",
+    "track_id": "16127",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16127",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16128",
+    "credits": [
+      "electric guitar"
+    ]
+  },
+  {
+    "individual_id": "Joshua Hill",
+    "track_id": "16128",
+    "credits": [
+      "electric guitar"
+    ]
+  },
+  {
+    "individual_id": "Jon Lampley",
+    "track_id": "16128",
+    "credits": [
+      "trumpet",
+      "sousaphone"
+    ]
+  },
+  {
+    "individual_id": "Dan White",
+    "track_id": "16128",
+    "credits": [
+      "tenor saxophone"
+    ]
+  },
+  {
+    "individual_id": "Chris Ott",
+    "track_id": "16128",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Justin Stanton",
+    "track_id": "16128",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Adam DeAscentis",
+    "track_id": "16128",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "John Hubbell",
+    "track_id": "16128",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Louis Cato",
+    "track_id": "16128",
+    "credits": [
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Nêgah Santos",
+    "track_id": "16128",
+    "credits": [
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Jack Gardiner",
+    "track_id": "16129",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16129",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Jeremy Daly",
+    "track_id": "16130",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Renae \"Squeaky\" Robinson",
+    "track_id": "16130",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Woody Goss",
+    "track_id": "16130",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Mat Roberts",
+    "track_id": "16130",
+    "credits": [
+      "drums",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Andrew Vogt",
+    "track_id": "16130",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Noam Wallenberg",
+    "track_id": "16130",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16130",
+    "credits": [
+      "guitar",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "James Perkins",
+    "track_id": "16130",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Philip Perkins",
+    "track_id": "16130",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16131",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Evan Marien",
+    "track_id": "16131",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Nate Wood",
+    "track_id": "16131",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Sirintip",
+    "track_id": "16131",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16132",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Evan Marien",
+    "track_id": "16132",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16133",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Evan Marien",
+    "track_id": "16133",
+    "credits": [
+      "bass",
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Dana Hawkins",
+    "track_id": "16133",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Nicole McCabe",
+    "track_id": "16133",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16134",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Zac Zinger",
+    "track_id": "16134",
+    "credits": [
+      "shakuhachi",
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Evan Marien",
+    "track_id": "16134",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16135",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Zac Zinger",
+    "track_id": "16135",
+    "credits": [
+      "shakuhachi",
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Evan Marien",
+    "track_id": "16135",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Miguel Ferguson",
+    "track_id": "16135",
+    "credits": [
+      "violin"
+    ]
+  },
+  {
+    "individual_id": "Steve Cole",
+    "track_id": "16136",
+    "credits": [
+      "tenor saxophone"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16136",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Bernd Schoenhart",
+    "track_id": "16136",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "David Mann",
+    "track_id": "16136",
+    "credits": [
+      "keyboards",
+      "saxophone",
+      "flute",
+      "programming"
+    ]
+  },
+  {
+    "individual_id": "Ricky Peterson",
+    "track_id": "16136",
+    "credits": [
+      "Hammond organ"
+    ]
+  },
+  {
+    "individual_id": "Trevor Neumann",
+    "track_id": "16136",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Will Lee",
+    "track_id": "16136",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Brian Dunne",
+    "track_id": "16136",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cody Fry",
+    "track_id": "16137",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Vincen García",
+    "track_id": "16137",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16137",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16137",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Chad Copelin",
+    "track_id": "16137",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16138",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Adeev Potash",
+    "track_id": "16138",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Ezra Potash",
+    "track_id": "16138",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Marc Scibilia",
+    "track_id": "16139",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16139",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16140",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16140",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Jack Tustin",
+    "track_id": "16140",
+    "credits": [
+      "bass",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Richard Rayner",
+    "track_id": "16140",
+    "credits": [
+      "drums",
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16141",
+    "credits": [
+      "vocals",
+      "synth bass",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16141",
+    "credits": [
+      "drum programming"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16141",
+    "credits": [
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16142",
+    "credits": [
+      "vocals",
+      "piano",
+      "string programming"
+    ]
+  },
+  {
+    "individual_id": "Avery Bright",
+    "track_id": "16142",
+    "credits": [
+      "strings"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16142",
+    "credits": [
+      "bass",
+      "guitar",
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16143",
+    "credits": [
+      "vocals",
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16143",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16143",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16144",
+    "credits": [
+      "vocals",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16144",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16144",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16145",
+    "credits": [
+      "guitar",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16145",
+    "credits": [
+      "guitar",
+      "vocals",
+      "programming"
+    ]
+  },
+  {
+    "individual_id": "Jim Anton",
+    "track_id": "16145",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Noah Levy",
+    "track_id": "16145",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Avery Bright",
+    "track_id": "16145",
+    "credits": [
+      "strings"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16146",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16146",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Moe Hill",
+    "track_id": "16146",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Jay Webb",
+    "track_id": "16146",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Jacob Scesney",
+    "track_id": "16146",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Alex Bone",
+    "track_id": "16146",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16146",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16146",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Cory Henry",
+    "track_id": "16146",
+    "credits": [
+      "vocals",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Elmo Lovano",
+    "track_id": "16146",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16147",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16147",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Moe Hill",
+    "track_id": "16147",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Jay Webb",
+    "track_id": "16147",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Jacob Scesney",
+    "track_id": "16147",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Alex Bone",
+    "track_id": "16147",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16147",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16147",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Allen Stone",
+    "track_id": "16147",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Eric Moore",
+    "track_id": "16147",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Andrew Gouche",
+    "track_id": "16147",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16147",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16148",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Petar Janjic",
+    "track_id": "16148",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Moe Hill",
+    "track_id": "16148",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Jay Webb",
+    "track_id": "16148",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Jacob Scesney",
+    "track_id": "16148",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Alex Bone",
+    "track_id": "16148",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Kenni Holmen",
+    "track_id": "16148",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Michael Nelson",
+    "track_id": "16148",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Allen Stone",
+    "track_id": "16148",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Eric Moore",
+    "track_id": "16148",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Andrew Gouche",
+    "track_id": "16148",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16148",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16149",
+    "credits": [
+      "vocals",
+      "backing vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16149",
+    "credits": [
+      "guitar",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16149",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Ian Allison",
+    "track_id": "16149",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16149",
+    "credits": [
+      "piano",
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16150",
+    "credits": [
+      "vocals",
+      "backing vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16150",
+    "credits": [
+      "guitar",
+      "keyboards",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16150",
+    "credits": [
+      "drums",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Jim Anton",
+    "track_id": "16150",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16150",
+    "credits": [
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16151",
+    "credits": [
+      "vocals",
+      "backing vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16151",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16151",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jim Anton",
+    "track_id": "16151",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16151",
+    "credits": [
+      "Rhodes",
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16152",
+    "credits": [
+      "vocals",
+      "backing vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16152",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16152",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Ian Allison",
+    "track_id": "16152",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16152",
+    "credits": [
+      "piano",
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16153",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16153",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Ian Allison",
+    "track_id": "16153",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16153",
+    "credits": [
+      "Wurlitzer electric piano",
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16153",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16154",
+    "credits": [
+      "vocals",
+      "backing vocals"
+    ]
+  },
+  {
+    "individual_id": "Jim Anton",
+    "track_id": "16154",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16154",
+    "credits": [
+      "keyboards",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16155",
+    "credits": [
+      "vocals",
+      "backing vocals",
+      "Rhodes"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16155",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16155",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Ian Allison",
+    "track_id": "16155",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16155",
+    "credits": [
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16156",
+    "credits": [
+      "vocals",
+      "backing vocals",
+      "Rhodes"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16156",
+    "credits": [
+      "guitar",
+      "keyboards",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16156",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Ian Allison",
+    "track_id": "16156",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16157",
+    "credits": [
+      "Wurlitzer electric piano",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16157",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Noah Levy",
+    "track_id": "16157",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jim Anton",
+    "track_id": "16157",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16157",
+    "credits": [
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16158",
+    "credits": [
+      "Wurlitzer electric piano",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16158",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16158",
+    "credits": [
+      "drums",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Jim Anton",
+    "track_id": "16158",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16158",
+    "credits": [
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16159",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Conall Mulvenna",
+    "track_id": "16159",
+    "credits": [
+      "percussion",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16159",
+    "credits": [
+      "percussion",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16159",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jim Anton",
+    "track_id": "16159",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16159",
+    "credits": [
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16160",
+    "credits": [
+      "piano",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16160",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16160",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jim Anton",
+    "track_id": "16160",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16160",
+    "credits": [
+      "Hammond B3 organ"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16161",
+    "credits": [
+      "guitar",
+      "piano",
+      "vocals",
+      "programming"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16161",
+    "credits": [
+      "guitar",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Jim Anton",
+    "track_id": "16161",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Noah Levy",
+    "track_id": "16161",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Avery Bright",
+    "track_id": "16161",
+    "credits": [
+      "strings"
+    ]
+  },
+  {
+    "individual_id": "Phoebe Katis",
+    "track_id": "16162",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16162",
+    "credits": [
+      "guitar",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Kevin Gastonguay",
+    "track_id": "16162",
+    "credits": [
+      "piano"
+    ]
+  },
+  {
+    "individual_id": "Steve Goold",
+    "track_id": "16162",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Jim Anton",
+    "track_id": "16162",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16163",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Bill Peterson",
+    "track_id": "16163",
+    "credits": [
+      "upright bass"
+    ]
+  },
+  {
+    "individual_id": "Zach Schmidt",
+    "track_id": "16163",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16164",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Bill Peterson",
+    "track_id": "16164",
+    "credits": [
+      "upright bass"
+    ]
+  },
+  {
+    "individual_id": "Zach Schmidt",
+    "track_id": "16164",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16165",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Tommy Blackout",
+    "track_id": "16165",
+    "credits": [
+      "rap"
+    ]
+  },
+  {
+    "individual_id": "Miirtek",
+    "track_id": "16165",
+    "credits": [
+      "rap"
+    ]
+  },
+  {
+    "individual_id": "Marti Fischer",
+    "track_id": "16165"
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16166",
+    "credits": [
+      "guitar",
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Uwe Ritzschke",
+    "track_id": "16166",
+    "credits": [
+      "alto saxophone"
+    ]
+  },
+  {
+    "individual_id": "Steffen Heidemann",
+    "track_id": "16166",
+    "credits": [
+      "tenor saxophone"
+    ]
+  },
+  {
+    "individual_id": "Matthieu Pérot",
+    "track_id": "16166",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Marti Fischer",
+    "track_id": "16166",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16167",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Davis Schulz",
+    "track_id": "16167",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Marti Fischer",
+    "track_id": "16167"
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16168",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Laura Mace",
+    "track_id": "16168",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Anne Berg",
+    "track_id": "16168",
+    "credits": [
+      "spoken intro"
+    ]
+  },
+  {
+    "individual_id": "Gabe Noel",
+    "track_id": "16168",
+    "credits": [
+      "strings"
+    ]
+  },
+  {
+    "individual_id": "Richie Rodriguez",
+    "track_id": "16168",
+    "credits": [
+      "congas"
+    ]
+  },
+  {
+    "individual_id": "Joe Dart",
+    "track_id": "16168",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Woody Goss",
+    "track_id": "16168",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Jack Stratton",
+    "track_id": "16168"
+  },
+  {
+    "individual_id": "Theo Katzman",
+    "track_id": "16168"
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16169",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Marti Fischer",
+    "track_id": "16169"
+  },
+  {
+    "individual_id": "Jojo Rosenberger",
+    "track_id": "16169",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16170",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Marti Fischer",
+    "track_id": "16170"
+  },
+  {
+    "individual_id": "Jojo Rosenberger",
+    "track_id": "16170",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16171",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Marti Fischer",
+    "track_id": "16171"
+  },
+  {
+    "individual_id": "Jojo Rosenberger",
+    "track_id": "16171",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16172",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Marti Fischer",
+    "track_id": "16172"
+  },
+  {
+    "individual_id": "Davis Schulz",
+    "track_id": "16172",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Matt Johnson (Jamiroquai)",
+    "track_id": "16173",
+    "credits": [
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16173",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Jeff Lorber",
+    "track_id": "16173"
+  },
+  {
+    "individual_id": "Tanya Johnson",
+    "track_id": "16173",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16174",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Sanghyuck Lee",
+    "track_id": "16174",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Grace Kelly",
+    "track_id": "16175",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Cory Wong",
+    "track_id": "16175",
+    "credits": [
+      "electric guitar"
+    ]
   }
 ]
