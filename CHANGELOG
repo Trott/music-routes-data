@@ -1,5 +1,12 @@
 # Changelog
 
+## [6.17.0](https://github.com/Trott/music-routes-data/compare/v6.16.0...v6.17.0) (2026-12-26)
+
+
+### Features
+
+* add disambiguation ([837860a](https://github.com/Trott/music-routes-data/commit/837860add3c4f69e2c76f3a3f630d2051c06c72f))
+
 ## [6.16.0](https://github.com/Trott/music-routes-data/compare/v6.15.0...v6.16.0) (2026-12-26)
 
 
