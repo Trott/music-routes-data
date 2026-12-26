@@ -16,6 +16,20 @@ The graph has three collections:
   `track_id` strings, plus an optional `credits` array (for example,
   `["vocals", "guitar"]`).
 
+Individuals can include an optional `disambiguation` string to help readers
+distinguish people who share a name. Use a short description based on verified
+credits. Keep the description separate from the searchable aliases in `names`.
+The library rejects empty or whitespace-only strings and non-string values on
+creation, reading, and writing.
+
+```json
+{
+  "_id": "Modesto Briseno (trumpeter)",
+  "names": ["Modesto Briseno", "Modesto Briseño"],
+  "disambiguation": "Trumpeter with Dawan Muhammad and Jeff Saxton"
+}
+```
+
 Every track has this structure:
 
 ```json

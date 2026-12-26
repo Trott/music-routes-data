@@ -6,8 +6,10 @@ Description:
 
 Commands:
 
-  add individuals <name>
-    add an individual with an ID derived from the name
+  add individuals <name> [metadata-json]
+    add an individual with an optional disambiguation label and explicit _id
+    the ID defaults to the name
+    example: add individuals "Alex Lee" '{"_id":"Alex Lee (drummer)","disambiguation":"Drummer"}'
 
   add tracks <name> <metadata-json>
     add a track with required, non-empty artists and releases arrays
