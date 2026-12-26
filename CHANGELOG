@@ -1,5 +1,13 @@
 # Changelog
 
+## [6.14.8](https://github.com/Trott/music-routes-data/compare/v6.14.7...v6.14.8) (2026-12-26)
+
+
+### Bug Fixes
+
+* add Bird soundtrack ([1e25783](https://github.com/Trott/music-routes-data/commit/1e257836b5224bbbd5df27f6c20189396697e66d))
+* add more data for Ethan Iverson and John Guerin ([797bdab](https://github.com/Trott/music-routes-data/commit/797bdab6231b9ba14c2d85fdd07975ab3239e180))
+
 ## [6.14.7](https://github.com/Trott/music-routes-data/compare/v6.14.6...v6.14.7) (2026-12-26)
 
 
