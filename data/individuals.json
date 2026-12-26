@@ -6053,8 +6053,9 @@
   {
     "_id": "Bill Evans (American jazz pianist)",
     "names": [
-      "Bill Evans (American jazz pianist)"
-    ]
+      "Bill Evans"
+    ],
+    "disambiguation": "Jazz pianist on Miles Davis’s Kind of Blue"
   },
   {
     "_id": "Wynton Kelly",
@@ -43526,8 +43527,9 @@
   {
     "_id": "Bill Evans (Beaulah keyboardist)",
     "names": [
-      "Bill Evans (Beaulah keyboardist)"
-    ]
+      "Bill Evans"
+    ],
+    "disambiguation": "Keyboardist with Beulah"
   },
   {
     "_id": "Miles Kurosky",

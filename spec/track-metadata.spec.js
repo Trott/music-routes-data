@@ -17,6 +17,51 @@ const track = () => ({
 });
 
 describe("track metadata", function () {
+  it("preserves a recording URL and rejects invalid edits on write and read", (t) => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), "music-routes-url-"));
+    t.after(() => fs.rmSync(dir, { recursive: true }));
+    const data = new Data();
+    const entry = {
+      ...track(),
+      url: "https://www.youtube.com/watch?v=IvMUDLyMCf4&t=1286s",
+    };
+    assert.equal(data.create("tracks", entry).status, data.StatusEnum.OK);
+    assert.equal(data.write(dir).status, data.StatusEnum.OK);
+    const loaded = new Data();
+    assert.equal(loaded.read(dir).status, loaded.StatusEnum.OK);
+    const [saved] = loaded.search({ collection: "tracks" }).results;
+    assert.deepEqual(saved, entry);
+    saved.url = "javascript:alert(1)";
+    assert.equal(loaded.write(dir).status, loaded.StatusEnum.ERROR);
+    fs.writeFileSync(path.join(dir, "tracks.json"), JSON.stringify([saved]));
+    assert.equal(data.read(dir).status, data.StatusEnum.ERROR);
+  });
+
+  it("accepts only absolute HTTP(S) links when a URL is provided", () => {
+    const data = new Data();
+    for (const url of [
+      null,
+      undefined,
+      [],
+      "",
+      "example.com",
+      "/song",
+      "ftp://example.com",
+      "https://",
+      "https://example.com/a b",
+      "https://example.com:bad",
+    ]) {
+      const result = data.create("tracks", { ...track(), url });
+      assert.equal(result.status, data.StatusEnum.ERROR);
+      assert.match(result.message, /url/);
+    }
+    assert.equal(
+      data.create("tracks", { ...track(), url: "http://example.org/song" })
+        .status,
+      data.StatusEnum.OK,
+    );
+  });
+
   for (const field of ["artists", "releases"]) {
     for (const names of [
       new Array(1),

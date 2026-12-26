@@ -52,6 +52,12 @@ has a required, non-empty `names` array containing non-empty strings. Additional
 names are aliases for that same artist or release; separate entries represent
 separate artists or releases. These metadata objects have no IDs.
 
+An optional `url` on a track links to the recording. Use an absolute HTTP or
+HTTPS URL, such as `https://www.youtube.com/watch?v=QTh-OOb19a4` for the
+Fred Randolph Quartet at Bird & Beckett. Several tracks can share a concert
+video. Include a start time when known. Keep the release title in
+`releases` and use `url` for clickable links.
+
 `bin/verify` validates this requirement when loading the data, in addition to
 checking IDs and performance relationships. The data library also rejects invalid
 track metadata on creation, reading, and writing. `npm test` runs the tests and
