@@ -13,7 +13,7 @@ Commands:
 
   add tracks <name> <metadata-json>
     add a track with required, non-empty artists and releases arrays
-    example: add tracks "Song" '{"artists":[{"names":["Artist"]}],"releases":[{"names":["Album"]}]}'
+    example: add tracks "Song" '{"artists":[{"names":["Artist"]}],"releases":[{"names":["Album"]}],"url":"https://example.org/song"}'
     metadata may include an explicit _id; otherwise the track name is used
 
   link <collection1> <id1> <collection2> <id2>
