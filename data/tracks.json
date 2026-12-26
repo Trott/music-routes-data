@@ -331367,5 +331367,305 @@
         ]
       }
     ]
+  },
+  {
+    "_id": "16592",
+    "names": [
+      "Dear Sammy"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The Doodle Cats"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Reinventing the Wheel"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16593",
+    "names": [
+      "Basie Boy"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The Doodle Cats"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Reinventing the Wheel"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16594",
+    "names": [
+      "Philly Goes West (First Half)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Carl Schultz"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Philly Goes West"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16595",
+    "names": [
+      "Journey"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Carl Schultz"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Road to Trantor"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16596",
+    "names": [
+      "Psychohistory"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Carl Schultz"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Road to Trantor"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16597",
+    "names": [
+      "Gladia"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Carl Schultz"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Road to Trantor"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16598",
+    "names": [
+      "The Spirit of Adventure"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Carl Schultz"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Road to Trantor"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16599",
+    "names": [
+      "Goose Chase"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Brad Goode"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Polytonal Big Band: The Snake Charmer"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16600",
+    "names": [
+      "Party City Sapporo"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Ian O'Beirne & Slowbern"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Dreams of Daedalus"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16601",
+    "names": [
+      "Trundlefarbh"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Ian O'Beirne & Slowbern"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Dreams of Daedalus"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16602",
+    "names": [
+      "Dreams of Daedalus I - Mischief Night"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Ian O'Beirne & Slowbern"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Dreams of Daedalus"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16603",
+    "names": [
+      "You"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Carl Schultz"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "You (Radiohead)"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16604",
+    "names": [
+      "Selections from First Blood"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Low and Outside"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Selections from First Blood"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16605",
+    "names": [
+      "26-2"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Carl Schultz"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "26-2 (Coltrane)"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16606",
+    "names": [
+      "ACT-reACT"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Art Lande, Carl Schultz & Tim Wendel"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Live at Bird & Beckett, April 10, 2022"
+        ]
+      }
+    ]
   }
 ]
