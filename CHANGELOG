@@ -4,6 +4,13 @@
 
 * add Cassandra Wilson ([9d0c0e8](https://github.com/Trott/music-routes-data/commit/9d0c0e8d16e15e48e0b6d16e6ee5b635e2dd0347))
 
+## [6.14.7](https://github.com/Trott/music-routes-data/compare/v6.14.6...v6.14.7) (2026-12-26)
+
+
+### Bug Fixes
+
+* expand Bootsy Collins data ([dd65715](https://github.com/Trott/music-routes-data/commit/dd6571537b5d864bf254820590a3975f38b20a84))
+
 ## [6.14.6](https://github.com/Trott/music-routes-data/compare/v6.14.5...v6.14.6) (2026-12-26)
 
 
