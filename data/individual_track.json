@@ -38402,7 +38402,10 @@
   },
   {
     "individual_id": "Chip Dalby",
-    "track_id": "276"
+    "track_id": "276",
+    "credits": [
+      "drums"
+    ]
   },
   {
     "individual_id": "Chip Dalby",
@@ -410759,6 +410762,837 @@
     "track_id": "16869",
     "credits": [
       "percussion"
+    ]
+  },
+  {
+    "individual_id": "Tanya Donelly",
+    "track_id": "16870",
+    "credits": [
+      "vocals",
+      "guitar",
+      "keyboards"
+    ]
+  },
+  {
+    "individual_id": "Dean Fisher",
+    "track_id": "16870",
+    "credits": [
+      "bass",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Wally Gagel",
+    "track_id": "16870",
+    "credits": [
+      "keyboards",
+      "percussion",
+      "drum programming"
+    ]
+  },
+  {
+    "individual_id": "Dave Lovering",
+    "track_id": "16870",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Tanya Donelly",
+    "track_id": "16871",
+    "credits": [
+      "vocals",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Dean Fisher",
+    "track_id": "16871",
+    "credits": [
+      "bass",
+      "accordion"
+    ]
+  },
+  {
+    "individual_id": "Rich Gilbert",
+    "track_id": "16871",
+    "credits": [
+      "tiple"
+    ]
+  },
+  {
+    "individual_id": "Dave Lovering",
+    "track_id": "16871",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Tanya Donelly",
+    "track_id": "16872",
+    "credits": [
+      "vocals",
+      "guitar",
+      "keyboards",
+      "slide guitar"
+    ]
+  },
+  {
+    "individual_id": "Wally Gagel",
+    "track_id": "16872",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Dave Lovering",
+    "track_id": "16872",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Linda Mallari",
+    "track_id": "16873",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Joey Santiago",
+    "track_id": "16873",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Dave Lovering",
+    "track_id": "16873",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Frank Black",
+    "track_id": "16874",
+    "credits": [
+      "vocals",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Joey Santiago",
+    "track_id": "16874",
+    "credits": [
+      "lead guitar"
+    ]
+  },
+  {
+    "individual_id": "Nick Vincent",
+    "track_id": "16874",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Eric Drew Feldman",
+    "track_id": "16874",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Lyle Workman",
+    "track_id": "16874",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Frank Black",
+    "track_id": "16875",
+    "credits": [
+      "vocals",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Joey Santiago",
+    "track_id": "16875",
+    "credits": [
+      "lead guitar"
+    ]
+  },
+  {
+    "individual_id": "Nick Vincent",
+    "track_id": "16875",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Eric Drew Feldman",
+    "track_id": "16875",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Lyle Workman",
+    "track_id": "16875",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Frank Black",
+    "track_id": "16876",
+    "credits": [
+      "vocals",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Joey Santiago",
+    "track_id": "16876",
+    "credits": [
+      "lead guitar"
+    ]
+  },
+  {
+    "individual_id": "Nick Vincent",
+    "track_id": "16876",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Eric Drew Feldman",
+    "track_id": "16876",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Lyle Workman",
+    "track_id": "16876",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Frank Black",
+    "track_id": "16877",
+    "credits": [
+      "vocals",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Joey Santiago",
+    "track_id": "16877",
+    "credits": [
+      "lead guitar"
+    ]
+  },
+  {
+    "individual_id": "Nick Vincent",
+    "track_id": "16877",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Eric Drew Feldman",
+    "track_id": "16877",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Lyle Workman",
+    "track_id": "16877",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Frank Black",
+    "track_id": "16878",
+    "credits": [
+      "vocals",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Joey Santiago",
+    "track_id": "16878",
+    "credits": [
+      "lead guitar"
+    ]
+  },
+  {
+    "individual_id": "Nick Vincent",
+    "track_id": "16878",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Eric Drew Feldman",
+    "track_id": "16878",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Lyle Workman",
+    "track_id": "16878",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Frank Black",
+    "track_id": "16879",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Joey Santiago",
+    "track_id": "16879",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Dave Lovering",
+    "track_id": "16879",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "\"Weird Al\" Yankovic",
+    "track_id": "16879",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Frank Black",
+    "track_id": "16880",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Joey Santiago",
+    "track_id": "16880",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Dave Lovering",
+    "track_id": "16880",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Kim Shattuck",
+    "track_id": "16880",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Frank Black",
+    "track_id": "16881",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Joey Santiago",
+    "track_id": "16881",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Dave Lovering",
+    "track_id": "16881",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Flea",
+    "track_id": "16881",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kim Deal",
+    "track_id": "16882",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Jack Lawrence (American bassist)",
+    "track_id": "16882",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Britt Walford",
+    "track_id": "16882",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Paul Von Mertens",
+    "track_id": "16882",
+    "credits": [
+      "saxophone"
+    ]
+  },
+  {
+    "individual_id": "Michael Mavridoglou",
+    "track_id": "16882",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Susan Voelz",
+    "track_id": "16882",
+    "credits": [
+      "violin"
+    ]
+  },
+  {
+    "individual_id": "Kim Deal",
+    "track_id": "16883",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Mando Lopez",
+    "track_id": "16883",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Lindsay Glover",
+    "track_id": "16883",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Kelley Deal",
+    "track_id": "16883",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Chris Dixon",
+    "track_id": "16883",
+    "credits": [
+      "trombone"
+    ]
+  },
+  {
+    "individual_id": "Jim McBride",
+    "track_id": "16883",
+    "credits": [
+      "trumpet"
+    ]
+  },
+  {
+    "individual_id": "Kim Deal",
+    "track_id": "16884",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Mando Lopez",
+    "track_id": "16884",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Paul Von Mertens",
+    "track_id": "16884",
+    "credits": [
+      "clarinet",
+      "flute"
+    ]
+  },
+  {
+    "individual_id": "Lindsay Glover",
+    "track_id": "16884",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Dave Easley",
+    "track_id": "16884",
+    "credits": [
+      "pedal steel guitar"
+    ]
+  },
+  {
+    "individual_id": "Susan Voelz",
+    "track_id": "16884",
+    "credits": [
+      "violin"
+    ]
+  },
+  {
+    "individual_id": "Kim Deal",
+    "track_id": "16885",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Josh Klinghoffer",
+    "track_id": "16885",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Mando Lopez",
+    "track_id": "16885",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Kelley Deal",
+    "track_id": "16885",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Mike Montgomery",
+    "track_id": "16885",
+    "credits": [
+      "backing vocals"
+    ]
+  },
+  {
+    "individual_id": "Kim Deal",
+    "track_id": "16886",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Ayşe Hassan",
+    "track_id": "16886",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Fay Milton",
+    "track_id": "16886",
+    "credits": [
+      "drum machine",
+      "strings",
+      "synthesizer"
+    ]
+  },
+  {
+    "individual_id": "Kim Deal",
+    "track_id": "16887",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Jack Lawrence (American bassist)",
+    "track_id": "16887",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Alison Chesley",
+    "track_id": "16887",
+    "credits": [
+      "cello"
+    ]
+  },
+  {
+    "individual_id": "Britt Walford",
+    "track_id": "16887",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Paul Von Mertens",
+    "track_id": "16887",
+    "credits": [
+      "French horn"
+    ]
+  },
+  {
+    "individual_id": "Susan Voelz",
+    "track_id": "16887",
+    "credits": [
+      "violin"
+    ]
+  },
+  {
+    "individual_id": "Kim Deal",
+    "track_id": "16888",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Jim MacPherson",
+    "track_id": "16888",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Patrick Himes",
+    "track_id": "16888",
+    "credits": [
+      "guitar",
+      "backing vocals"
+    ]
+  },
+  {
+    "individual_id": "Raymond McGinley",
+    "track_id": "16888",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Kelley Deal",
+    "track_id": "16888",
+    "credits": [
+      "backing vocals"
+    ]
+  },
+  {
+    "individual_id": "Courtney Barnett",
+    "track_id": "16889",
+    "credits": [
+      "guitar",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Bones Sloane",
+    "track_id": "16889",
+    "credits": [
+      "bass",
+      "backing vocals"
+    ]
+  },
+  {
+    "individual_id": "Dave Mudie",
+    "track_id": "16889",
+    "credits": [
+      "drums",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Dan Luscombe",
+    "track_id": "16889",
+    "credits": [
+      "keyboards",
+      "organ",
+      "guitar",
+      "backing vocals"
+    ]
+  },
+  {
+    "individual_id": "Kim Deal",
+    "track_id": "16889",
+    "credits": [
+      "backing vocals"
+    ]
+  },
+  {
+    "individual_id": "Courtney Barnett",
+    "track_id": "16890",
+    "credits": [
+      "guitar",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Bones Sloane",
+    "track_id": "16890",
+    "credits": [
+      "bass",
+      "backing vocals"
+    ]
+  },
+  {
+    "individual_id": "Dave Mudie",
+    "track_id": "16890",
+    "credits": [
+      "drums",
+      "percussion"
+    ]
+  },
+  {
+    "individual_id": "Dan Luscombe",
+    "track_id": "16890",
+    "credits": [
+      "keyboards",
+      "organ",
+      "guitar",
+      "backing vocals"
+    ]
+  },
+  {
+    "individual_id": "Kim Deal",
+    "track_id": "16890",
+    "credits": [
+      "backing vocals",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Kelley Deal",
+    "track_id": "16890",
+    "credits": [
+      "backing vocals"
+    ]
+  },
+  {
+    "individual_id": "Kim Gordon",
+    "track_id": "16891",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Kim Deal",
+    "track_id": "16891",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Lorette Velvette",
+    "track_id": "16891",
+    "credits": [
+      "backing vocals"
+    ]
+  },
+  {
+    "individual_id": "Melissa Dunn",
+    "track_id": "16891",
+    "credits": [
+      "backing vocals"
+    ]
+  },
+  {
+    "individual_id": "Kim Deal",
+    "track_id": "16892",
+    "credits": [
+      "vocals",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Tanya Donelly",
+    "track_id": "16892",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Josephine Wiggs",
+    "track_id": "16892",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Britt Walford",
+    "track_id": "16892",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Carrie Bradley",
+    "track_id": "16892",
+    "credits": [
+      "violin"
+    ]
+  },
+  {
+    "individual_id": "Michael Allen",
+    "track_id": "16892",
+    "credits": [
+      "backing vocals"
+    ]
+  },
+  {
+    "individual_id": "Kim Deal",
+    "track_id": "16893",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Kelley Deal",
+    "track_id": "16893",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Josephine Wiggs",
+    "track_id": "16893",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Jim MacPherson",
+    "track_id": "16893",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "J Mascis",
+    "track_id": "16893",
+    "credits": [
+      "vocals"
     ]
   }
 ]
