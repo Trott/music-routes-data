@@ -363783,5 +363783,131 @@
     ],
     "url": "https://thebreeders.bandcamp.com/track/divine-mascis",
     "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=1700522291/size=large/tracklist=false/artwork=small/"
+  },
+  {
+    "_id": "16894",
+    "names": [
+      "Mini Salute to Earth, Wind and Fire"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The Houserockers"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Music and Market Concert Series, Concord, June 13, 2024"
+        ]
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=CsDFwuArIqM",
+    "embedUrl": "https://www.youtube.com/embed/CsDFwuArIqM"
+  },
+  {
+    "_id": "16895",
+    "names": [
+      "Inca Roads"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Stinkfoot Orchestra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Live at the New Parish, Oakland, August 26, 2022"
+        ]
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=3sHw3B6IKkM",
+    "embedUrl": "https://www.youtube.com/embed/3sHw3B6IKkM"
+  },
+  {
+    "_id": "16896",
+    "names": [
+      "Live at the New Parish, Oakland, May 16, 2025 (Set 1)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Stinkfoot Orchestra"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Live at the New Parish, Oakland, May 16, 2025"
+        ]
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=jgbeokFByTs",
+    "embedUrl": "https://www.youtube.com/embed/jgbeokFByTs"
+  },
+  {
+    "_id": "16897",
+    "names": [
+      "Love Letters"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Full Spectrum Jazz Big Band"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Rayna's Dance"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16898",
+    "names": [
+      "Rayna's Dance"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Full Spectrum Jazz Big Band"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Rayna's Dance"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "16899",
+    "names": [
+      "Licked Clean"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Full Spectrum Jazz Big Band"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Rayna's Dance"
+        ]
+      }
+    ]
   }
 ]
