@@ -4474,7 +4474,8 @@
   {
     "_id": "Frank Black",
     "names": [
-      "Frank Black"
+      "Frank Black",
+      "Black Francis"
     ]
   },
   {
@@ -92019,6 +92020,86 @@
     "_id": "Pete Hopper",
     "names": [
       "Pete Hopper"
+    ]
+  },
+  {
+    "_id": "Nick Vincent",
+    "names": [
+      "Nick Vincent"
+    ]
+  },
+  {
+    "_id": "Gail Ann Dorsey",
+    "names": [
+      "Gail Ann Dorsey"
+    ]
+  },
+  {
+    "_id": "Zachary Alford",
+    "names": [
+      "Zachary Alford"
+    ]
+  },
+  {
+    "_id": "Mark Plati",
+    "names": [
+      "Mark Plati"
+    ]
+  },
+  {
+    "_id": "Jean Black",
+    "names": [
+      "Jean Black"
+    ]
+  },
+  {
+    "_id": "Billy Block",
+    "names": [
+      "Billy Block"
+    ]
+  },
+  {
+    "_id": "Marty Brown",
+    "names": [
+      "Marty Brown"
+    ]
+  },
+  {
+    "_id": "Duane Jarvis",
+    "names": [
+      "Duane Jarvis"
+    ]
+  },
+  {
+    "_id": "Dave Philips",
+    "names": [
+      "Dave Philips"
+    ],
+    "disambiguation": "Guitarist and pedal steel player with Frank Black and the Catholics"
+  },
+  {
+    "_id": "Jason Carter (drummer)",
+    "names": [
+      "Jason Carter"
+    ],
+    "disambiguation": "Drummer on Bluefinger by Black Francis"
+  },
+  {
+    "_id": "Dan Schmid",
+    "names": [
+      "Dan Schmid"
+    ]
+  },
+  {
+    "_id": "Violet Clark",
+    "names": [
+      "Violet Clark"
+    ]
+  },
+  {
+    "_id": "Emma Richardson",
+    "names": [
+      "Emma Richardson"
     ]
   }
 ]
