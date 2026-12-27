@@ -1,5 +1,12 @@
 # Changelog
 
+## [6.20.0](https://github.com/Trott/music-routes-data/compare/v6.19.0...v6.20.0) (2026-12-27)
+
+
+### Features
+
+* add spotify URLs ([5653f64](https://github.com/Trott/music-routes-data/commit/5653f649c5fe32d53aa4e3ab50214be9bb1f79e7))
+
 ## [6.19.0](https://github.com/Trott/music-routes-data/compare/v6.18.3...v6.19.0) (2026-12-27)
 
 
