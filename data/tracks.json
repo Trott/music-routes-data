@@ -361131,5 +361131,225 @@
     ],
     "url": "https://open.spotify.com/track/5jymYok03tiqz9rwEkqUl1",
     "embedUrl": "https://open.spotify.com/embed/track/5jymYok03tiqz9rwEkqUl1"
+  },
+  {
+    "_id": "16774",
+    "names": [
+      "About Me"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Control-R"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "3.0"
+        ]
+      }
+    ],
+    "url": "https://ctrl-r.bandcamp.com/track/about-me",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=817233866/size=large/tracklist=false/artwork=small/"
+  },
+  {
+    "_id": "16775",
+    "names": [
+      "Tomorrow Kids"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Control-R"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "3.0"
+        ]
+      }
+    ],
+    "url": "https://ctrl-r.bandcamp.com/track/tomorrow-kids",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=1807078832/size=large/tracklist=false/artwork=small/"
+  },
+  {
+    "_id": "16776",
+    "names": [
+      "CIA #2 (NSFW)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Control-R"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "3.0"
+        ]
+      }
+    ],
+    "url": "https://ctrl-r.bandcamp.com/track/cia-2-nsfw",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=1593249001/size=large/tracklist=false/artwork=small/"
+  },
+  {
+    "_id": "16777",
+    "names": [
+      "NowHere"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Control-R"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "3.0"
+        ]
+      }
+    ],
+    "url": "https://ctrl-r.bandcamp.com/track/nowhere-2",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=1512601705/size=large/tracklist=false/artwork=small/"
+  },
+  {
+    "_id": "16778",
+    "names": [
+      "Colin"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Control-R"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "3.0"
+        ]
+      }
+    ],
+    "url": "https://ctrl-r.bandcamp.com/track/colin-2",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=1077232179/size=large/tracklist=false/artwork=small/"
+  },
+  {
+    "_id": "16779",
+    "names": [
+      "Prairie Dog"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Control-R"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "3.0"
+        ]
+      }
+    ],
+    "url": "https://ctrl-r.bandcamp.com/track/prairie-dog",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=1526194156/size=large/tracklist=false/artwork=small/"
+  },
+  {
+    "_id": "16780",
+    "names": [
+      "Nomad"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Control-R"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "3.0"
+        ]
+      }
+    ],
+    "url": "https://ctrl-r.bandcamp.com/track/nomad",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=146135238/size=large/tracklist=false/artwork=small/"
+  },
+  {
+    "_id": "16781",
+    "names": [
+      "Blues Hammer"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Control-R"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "3.0"
+        ]
+      }
+    ],
+    "url": "https://ctrl-r.bandcamp.com/track/blues-hammer",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=1519085581/size=large/tracklist=false/artwork=small/"
+  },
+  {
+    "_id": "16782",
+    "names": [
+      "2 to Love"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Control-R"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "3.0"
+        ]
+      }
+    ],
+    "url": "https://ctrl-r.bandcamp.com/track/2-to-love",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=2792461840/size=large/tracklist=false/artwork=small/"
+  },
+  {
+    "_id": "16783",
+    "names": [
+      "Youth"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Nomad"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "NOMAD"
+        ]
+      }
+    ],
+    "url": "https://nomadrock.bandcamp.com/track/youth",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=3421215224/size=large/tracklist=false/artwork=small/"
   }
 ]
