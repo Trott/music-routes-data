@@ -1,5 +1,12 @@
 # Changelog
 
+## [6.20.1](https://github.com/Trott/music-routes-data/compare/v6.20.0...v6.20.1) (2026-12-27)
+
+
+### Bug Fixes
+
+* https only ([c414eaa](https://github.com/Trott/music-routes-data/commit/c414eaa6d06e7d8524586a0aa395f776a5cb55d9))
+
 ## [6.20.0](https://github.com/Trott/music-routes-data/compare/v6.19.0...v6.20.0) (2026-12-27)
 
 
