@@ -15,6 +15,7 @@ Commands:
     add a track with required, non-empty artists and releases arrays
     example: add tracks "Song" '{"artists":[{"names":["Artist"]}],"releases":[{"names":["Album"]}],"url":"https://example.org/song"}'
     metadata may include an explicit _id; otherwise the track name is used
+    Bandcamp tracks may include an HTTPS embedUrl alongside the track url
 
   link <collection1> <id1> <collection2> <id2>
     link an individual and a track (use singular individual and track)
