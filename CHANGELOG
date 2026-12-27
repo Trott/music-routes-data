@@ -1,5 +1,12 @@
 # Changelog
 
+## [6.21.0](https://github.com/Trott/music-routes-data/compare/v6.20.2...v6.21.0) (2026-12-27)
+
+
+### Features
+
+* add YouTube embeds ([7103082](https://github.com/Trott/music-routes-data/commit/7103082b5f1999a9a6d3cd055a1f2ab17cfdd8e9))
+
 ## [6.20.2](https://github.com/Trott/music-routes-data/compare/v6.20.1...v6.20.2) (2026-12-27)
 
 
