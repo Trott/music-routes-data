@@ -42,7 +42,33 @@ describe("track metadata", function () {
     assert.equal(data.read(dir).status, data.StatusEnum.ERROR);
   });
 
-  it("accepts only Bandcamp track players paired with Bandcamp track links", () => {
+  it("requires a Spotify player to match the linked track", () => {
+    const url = "https://open.spotify.com/track/4ROYC4vHfPZ28mqz0eLrzL";
+    const embedUrl =
+      "https://open.spotify.com/embed/track/4ROYC4vHfPZ28mqz0eLrzL";
+    const data = new Data();
+    const entry = { ...track(), url, embedUrl };
+    assert.equal(data.create("tracks", entry).status, data.StatusEnum.OK);
+    assert.deepEqual(data.search({ collection: "tracks" }).results, [entry]);
+    assert.doesNotThrow(() =>
+      validateTrack({ ...entry, url: url + "?si=share" }),
+    );
+    for (const invalid of [
+      { url: bandcamp.url },
+      { embedUrl: bandcamp.embedUrl },
+      { embedUrl: url },
+      {
+        embedUrl: "https://open.spotify.com/embed/track/6NvXZDCFGIML0bd5JbZ6Xu",
+      },
+      { embedUrl: embedUrl.replace("https:", "http:") },
+      { embedUrl: embedUrl.replace(".com", ".com.example.org") },
+      { url: url.slice(0, -1), embedUrl: embedUrl.slice(0, -1) },
+    ]) {
+      assert.throws(() => validateTrack({ ...entry, ...invalid }), /embedUrl/);
+    }
+  });
+
+  it("requires a Bandcamp player to be paired with a Bandcamp track link", () => {
     const data = new Data();
     const { url, embedUrl } = bandcamp;
     for (const invalid of [
