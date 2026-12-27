@@ -17,6 +17,71 @@ const track = () => ({
 });
 
 describe("track metadata", function () {
+  const bandcamp = {
+    url: "https://warrenteagarden.bandcamp.com/track/the-calaveras-line-2",
+    embedUrl:
+      "https://bandcamp.com/EmbeddedPlayer/v=2/track=3552657098/size=large/tracklist=false/artwork=small/",
+  };
+
+  it("preserves the Bandcamp player and rejects invalid edits on write and read", (t) => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), "music-routes-player-"));
+    t.after(() => fs.rmSync(dir, { recursive: true }));
+    const data = new Data();
+    const entry = { ...track(), ...bandcamp };
+    assert.equal(data.create("tracks", entry).status, data.StatusEnum.OK);
+    assert.equal(data.write(dir).status, data.StatusEnum.OK);
+    const loaded = new Data();
+    assert.equal(loaded.read(dir).status, loaded.StatusEnum.OK);
+    const [saved] = loaded.search({ collection: "tracks" }).results;
+    assert.deepEqual(saved, entry);
+    delete saved.url;
+    assert.equal(loaded.write(dir).status, loaded.StatusEnum.ERROR);
+    const file = path.join(dir, "tracks.json");
+    assert.deepEqual(JSON.parse(fs.readFileSync(file, "utf8")), [entry]);
+    fs.writeFileSync(file, JSON.stringify([{ ...entry, embedUrl: entry.url }]));
+    assert.equal(data.read(dir).status, data.StatusEnum.ERROR);
+  });
+
+  it("accepts only Bandcamp track players paired with Bandcamp track links", () => {
+    const data = new Data();
+    const { url, embedUrl } = bandcamp;
+    for (const invalid of [
+      { embedUrl },
+      { embedUrl, url: "https://example.org/track/song" },
+      { embedUrl, url: "https://artist.bandcamp.com/album/album" },
+      ...[
+        null,
+        123,
+        [embedUrl],
+        "",
+        url,
+        "<iframe></iframe>",
+        embedUrl.replace("https:", "http:"),
+        embedUrl.replace("bandcamp.com", "bandcamp.com.example.org"),
+        embedUrl.replace("bandcamp.com", "bandcamp.com@example.org"),
+        embedUrl.replace("EmbeddedPlayer", "other"),
+        embedUrl.replace("track=", "album="),
+        embedUrl.replace("3552657098", "invalid"),
+        embedUrl + "../../",
+        embedUrl + "?redirect=external",
+      ].map((value) => ({ url, embedUrl: value })),
+    ]) {
+      const result = data.create("tracks", { ...track(), ...invalid });
+      assert.equal(result.status, data.StatusEnum.ERROR);
+      assert.match(result.message, /embedUrl/);
+    }
+    assert.deepEqual(data.search({ collection: "tracks" }).results, []);
+    assert.doesNotThrow(() => validateTrack({ ...track(), url }));
+    assert.doesNotThrow(() =>
+      validateTrack({
+        ...track(),
+        url,
+        embedUrl:
+          "https://bandcamp.com/EmbeddedPlayer/track=3552657098/size=small/bgcol=ffffff/linkcol=0687f5/transparent=true/",
+      }),
+    );
+  });
+
   it("preserves a recording URL and rejects invalid edits on write and read", (t) => {
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), "music-routes-url-"));
     t.after(() => fs.rmSync(dir, { recursive: true }));
