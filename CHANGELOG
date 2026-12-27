@@ -1,5 +1,17 @@
 # Changelog
 
+## [6.19.0](https://github.com/Trott/music-routes-data/compare/v6.18.3...v6.19.0) (2026-12-27)
+
+
+### Features
+
+* add embedUrl property ([ffc0bb7](https://github.com/Trott/music-routes-data/commit/ffc0bb7a3ee67b821ac4de230aa14e1282f5e2a2))
+
+
+### Bug Fixes
+
+* expand Warren Teagarden data ([8c8a6a9](https://github.com/Trott/music-routes-data/commit/8c8a6a9ede88c38ff755b63805139d088e958c8a))
+
 ## [6.18.3](https://github.com/Trott/music-routes-data/compare/v6.18.2...v6.18.3) (2026-12-27)
 
 
