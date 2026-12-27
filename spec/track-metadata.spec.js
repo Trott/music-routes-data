@@ -68,6 +68,58 @@ describe("track metadata", function () {
     }
   });
 
+  it("preserves YouTube video IDs and timestamps through creation, write and read", (t) => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), "music-routes-youtube-"));
+    t.after(() => fs.rmSync(dir, { recursive: true }));
+    const data = new Data();
+    const entries = [
+      {
+        ...track(),
+        url: "https://www.youtube.com/watch?v=QTh-OOb19a4",
+        embedUrl: "https://www.youtube.com/embed/QTh-OOb19a4",
+      },
+      {
+        ...track(),
+        _id: "timestamp",
+        url: "https://www.youtube.com/watch?v=Vyhx3oaWa8w&t=5062s",
+        embedUrl: "https://www.youtube.com/embed/Vyhx3oaWa8w?start=5062",
+      },
+    ];
+    for (const entry of entries) {
+      assert.equal(data.create("tracks", entry).status, data.StatusEnum.OK);
+    }
+    assert.equal(data.write(dir).status, data.StatusEnum.OK);
+    const loaded = new Data();
+    assert.equal(loaded.read(dir).status, loaded.StatusEnum.OK);
+    const saved = loaded.search({ collection: "tracks" }).results;
+    assert.deepEqual(saved, entries);
+    saved[1].embedUrl = saved[0].embedUrl;
+    assert.equal(loaded.write(dir).status, loaded.StatusEnum.ERROR);
+    fs.writeFileSync(path.join(dir, "tracks.json"), JSON.stringify(saved));
+    assert.equal(data.read(dir).status, data.StatusEnum.ERROR);
+  });
+
+  it("rejects mismatched YouTube IDs, timestamps and origins", () => {
+    const url = "https://www.youtube.com/watch?v=Vyhx3oaWa8w";
+    const embedUrl = "https://www.youtube.com/embed/Vyhx3oaWa8w";
+    for (const invalid of [
+      { url: url + "&t=5062s" },
+      { embedUrl: embedUrl + "?start=1" },
+      { url: url + "&t=5062", embedUrl: embedUrl + "?start=2" },
+      { url: url.replace("youtube.com", "youtube.com.example.org") },
+      { embedUrl: embedUrl.replace("youtube.com", "youtube.com.example.org") },
+      { embedUrl: embedUrl.replace("https:", "http:") },
+      { embedUrl: embedUrl + "?autoplay=1" },
+      { url: url.slice(0, -1), embedUrl: embedUrl.slice(0, -1) },
+      { embedUrl: bandcamp.embedUrl },
+    ]) {
+      assert.throws(
+        () => validateTrack({ ...track(), url, embedUrl, ...invalid }),
+        /embedUrl/,
+      );
+    }
+  });
+
   it("requires a Bandcamp player to be paired with a Bandcamp track link", () => {
     const data = new Data();
     const { url, embedUrl } = bandcamp;
