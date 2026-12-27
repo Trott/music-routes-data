@@ -84,6 +84,18 @@ describe("track metadata", function () {
         url: "https://www.youtube.com/watch?v=Vyhx3oaWa8w&t=5062s",
         embedUrl: "https://www.youtube.com/embed/Vyhx3oaWa8w?start=5062",
       },
+      {
+        ...track(),
+        _id: "fallback",
+        url: bandcamp.url,
+        embedUrl: "https://www.youtube.com/embed/QTh-OOb19a4",
+      },
+      {
+        ...track(),
+        _id: "timestamped-fallback",
+        url: bandcamp.url,
+        embedUrl: "https://www.youtube.com/embed/Vyhx3oaWa8w?start=5062",
+      },
     ];
     for (const entry of entries) {
       assert.equal(data.create("tracks", entry).status, data.StatusEnum.OK);
@@ -131,6 +143,10 @@ describe("track metadata", function () {
         null,
         123,
         [embedUrl],
+        "https://www.youtube.com.example.org/embed/QTh-OOb19a4",
+        "https://www.youtube.com/embed/QTh-OOb19a4?autoplay=1",
+        "https://www.youtube.com/embed/QTh-OOb19a4?start=-1",
+        "https://www.youtube.com/embed/short",
         "",
         url,
         "<iframe></iframe>",

@@ -88,8 +88,9 @@ For example, “The Calaveras Line” on *Haiku Islands Volume One* uses these f
 ```
 
 Use the numeric track ID from Bandcamp's player metadata for the exact recording.
-For Bandcamp, the validator requires a track `url` and an HTTPS player URL on
-`bandcamp.com` with a numeric track ID. It checks the format offline and cannot
+If Bandcamp does not offer a player, keep the Bandcamp track `url` and use a
+YouTube `embedUrl` only when you can verify the same recording. Choose player
+dimensions based on `embedUrl`. The validator checks the format offline and cannot
 confirm that the ID matches the recording. Store only the URL, without iframe
 markup. Consumers should keep the ordinary link available even when the player
 is absent or cannot load.
