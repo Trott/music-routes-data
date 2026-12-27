@@ -363909,5 +363909,93 @@
         ]
       }
     ]
+  },
+  {
+    "_id": "16900",
+    "names": [
+      "Summertime"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Natasha Miller"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "SpinVintage"
+        ]
+      }
+    ],
+    "url": "https://natashamiller.bandcamp.com/track/summertime",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=528212648/size=large/tracklist=false/artwork=small/"
+  },
+  {
+    "_id": "16901",
+    "names": [
+      "At Last"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Natasha Miller"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "SpinVintage"
+        ]
+      }
+    ],
+    "url": "https://natashamiller.bandcamp.com/track/at-last",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=335654697/size=large/tracklist=false/artwork=small/"
+  },
+  {
+    "_id": "16902",
+    "names": [
+      "Blue Skies"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Natasha Miller"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "SpinVintage"
+        ]
+      }
+    ],
+    "url": "https://natashamiller.bandcamp.com/track/blue-skies-2",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=2165477888/size=large/tracklist=false/artwork=small/"
+  },
+  {
+    "_id": "16903",
+    "names": [
+      "What's New"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Natasha Miller"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "SpinVintage"
+        ]
+      }
+    ],
+    "url": "https://natashamiller.bandcamp.com/track/whats-new",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=1399538012/size=large/tracklist=false/artwork=small/"
   }
 ]
