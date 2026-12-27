@@ -58,10 +58,25 @@ Fred Randolph Quartet at Bird & Beckett. Several tracks can share a concert
 video. Include a start time when known. Keep the release title in
 `releases` and use `url` for clickable links.
 
-Spotify and Bandcamp tracks can include an optional `embedUrl` for the iframe
+Spotify, YouTube and Bandcamp tracks can include an optional `embedUrl` for the iframe
 source. For Spotify, use `https://open.spotify.com/embed/track/{id}` with the
 same 22-character ID as `https://open.spotify.com/track/{id}`. Omit sharing
 parameters from the player URL.
+
+For YouTube, use `https://www.youtube.com/watch?v={id}` for the ordinary link
+and `https://www.youtube.com/embed/{id}` for the player. If the recording begins
+partway through a video, convert the timestamp from seconds in the watch URL
+to the same number of seconds in the player URL.
+
+```json
+{
+  "url": "https://www.youtube.com/watch?v=Vyhx3oaWa8w&t=5062s",
+  "embedUrl": "https://www.youtube.com/embed/Vyhx3oaWa8w?start=5062"
+}
+```
+
+Use a visible player that meets [YouTube's size requirements](https://developers.google.com/youtube/player_parameters).
+Leave `embedUrl` out if embedding is unavailable.
 
 For example, “The Calaveras Line” on *Haiku Islands Volume One* uses these fields.
 
