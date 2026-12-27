@@ -16,6 +16,7 @@ Commands:
     example: add tracks "Song" '{"artists":[{"names":["Artist"]}],"releases":[{"names":["Album"]}],"url":"https://example.org/song"}'
     metadata may include an explicit _id; otherwise the track name is used
     Bandcamp, Spotify and YouTube tracks may include an HTTPS embedUrl alongside the track url
+    A Bandcamp track without a player may use a YouTube embedUrl for the same recording
 
   link <collection1> <id1> <collection2> <id2>
     link an individual and a track (use singular individual and track)
