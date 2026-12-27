@@ -58,7 +58,11 @@ Fred Randolph Quartet at Bird & Beckett. Several tracks can share a concert
 video. Include a start time when known. Keep the release title in
 `releases` and use `url` for clickable links.
 
-Bandcamp tracks can also include an optional `embedUrl` for the iframe source.
+Spotify and Bandcamp tracks can include an optional `embedUrl` for the iframe
+source. For Spotify, use `https://open.spotify.com/embed/track/{id}` with the
+same 22-character ID as `https://open.spotify.com/track/{id}`. Omit sharing
+parameters from the player URL.
+
 For example, “The Calaveras Line” on *Haiku Islands Volume One* uses these fields.
 
 ```json
@@ -69,7 +73,7 @@ For example, “The Calaveras Line” on *Haiku Islands Volume One* uses these f
 ```
 
 Use the numeric track ID from Bandcamp's player metadata for the exact recording.
-The validator requires a Bandcamp track `url` and an HTTPS player URL on
+For Bandcamp, the validator requires a track `url` and an HTTPS player URL on
 `bandcamp.com` with a numeric track ID. It checks the format offline and cannot
 confirm that the ID matches the recording. Store only the URL, without iframe
 markup. Consumers should keep the ordinary link available even when the player
