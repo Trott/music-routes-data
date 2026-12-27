@@ -269450,7 +269450,8 @@
           "Warren Teagarden And The Good Grief"
         ]
       }
-    ]
+    ],
+    "url": "https://warrenteagarden.bandcamp.com/track/flesh-blood-and-bone"
   },
   {
     "_id": "13171",
@@ -344516,5 +344517,26 @@
       }
     ],
     "url": "https://www.youtube.com/watch?v=2RglofUGGjA"
+  },
+  {
+    "_id": "16733",
+    "names": [
+      "The Calaveras Line"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Warren Teagarden"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Haiku Islands Volume One"
+        ]
+      }
+    ],
+    "url": "https://warrenteagarden.bandcamp.com/track/the-calaveras-line-2"
   }
 ]
