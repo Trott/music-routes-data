@@ -1,5 +1,12 @@
 # Changelog
 
+## [6.20.2](https://github.com/Trott/music-routes-data/compare/v6.20.1...v6.20.2) (2026-12-27)
+
+
+### Bug Fixes
+
+* add more Spotify links ([0f39914](https://github.com/Trott/music-routes-data/commit/0f399144c974df44b25156686e0e12f1a37ee8ef))
+
 ## [6.20.1](https://github.com/Trott/music-routes-data/compare/v6.20.0...v6.20.1) (2026-12-27)
 
 
