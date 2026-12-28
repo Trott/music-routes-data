@@ -1089,7 +1089,8 @@
     "_id": "Dave Matthews",
     "names": [
       "Dave Matthews"
-    ]
+    ],
+    "disambiguation": "Recorded with Mike Doughty"
   },
   {
     "_id": "Dan Wilson",
@@ -6085,7 +6086,8 @@
   {
     "_id": "Julian \"Cannonball\" Adderly",
     "names": [
-      "Julian \"Cannonball\" Adderly"
+      "Julian \"Cannonball\" Adderly",
+      "Cannonball Adderley"
     ]
   },
   {
@@ -7456,8 +7458,9 @@
     ]
   },
   {
-    "_id": "Kermit The Frog",
+    "_id": "Jim Henson",
     "names": [
+      "Jim Henson",
       "Kermit The Frog"
     ]
   },
@@ -8054,7 +8057,8 @@
     "_id": "John Thomas",
     "names": [
       "John Thomas"
-    ]
+    ],
+    "disambiguation": "Recorded with Bruce Willis"
   },
   {
     "_id": "Roscoe Beck",
@@ -11157,7 +11161,8 @@
     "_id": "Billy Taylor",
     "names": [
       "Billy Taylor"
-    ]
+    ],
+    "disambiguation": "Bassist with Duke Ellington"
   },
   {
     "_id": "Sonny Greer",
@@ -13657,7 +13662,8 @@
     "_id": "Larry Hall",
     "names": [
       "Larry Hall"
-    ]
+    ],
+    "disambiguation": "Recorded with Ray Charles and Buddy Rich"
   },
   {
     "_id": "Rick Baptist",
@@ -33824,7 +33830,8 @@
   {
     "_id": "Viveca Hawkings",
     "names": [
-      "Viveca Hawkings"
+      "Viveca Hawkings",
+      "Viveca Hawkins"
     ]
   },
   {
@@ -41143,7 +41150,8 @@
     "_id": "Paul Smith",
     "names": [
       "Paul Smith"
-    ]
+    ],
+    "disambiguation": "Pianist with Bing Crosby"
   },
   {
     "_id": "Alan Kaplan",
@@ -49776,7 +49784,8 @@
   {
     "_id": "Nick Phelps",
     "names": [
-      "Nick Phelps"
+      "Nick Phelps",
+      "Nik Phelps"
     ]
   },
   {
@@ -70099,7 +70108,8 @@
     "_id": "Joe Sullivan",
     "names": [
       "Joe Sullivan"
-    ]
+    ],
+    "disambiguation": "Recorded with the Kirk MacDonald Jazz Orchestra"
   },
   {
     "_id": "Alastair Kay",
@@ -73542,7 +73552,8 @@
   {
     "_id": "Ben Torres",
     "names": [
-      "Ben Torres"
+      "Ben Torres",
+      "Benny Torres"
     ]
   },
   {
@@ -76098,7 +76109,8 @@
   {
     "_id": "Lyz Larson",
     "names": [
-      "Lyz Larson"
+      "Lyz Larson",
+      "Liz Larson"
     ]
   },
   {
@@ -80455,7 +80467,8 @@
   {
     "_id": "Allen Reuss",
     "names": [
-      "Allen Reuss"
+      "Allen Reuss",
+      "Allan Reuss"
     ]
   },
   {
@@ -93852,6 +93865,4721 @@
     "_id": "Natasha Miller",
     "names": [
       "Natasha Miller"
+    ]
+  },
+  {
+    "_id": "Don Bennett",
+    "names": [
+      "Don Bennett"
+    ]
+  },
+  {
+    "_id": "Randy Johnson",
+    "names": [
+      "Randy Johnson"
+    ]
+  },
+  {
+    "_id": "Jeff Sanford",
+    "names": [
+      "Jeff Sanford"
+    ]
+  },
+  {
+    "_id": "Hal Richards",
+    "names": [
+      "Hal Richards"
+    ]
+  },
+  {
+    "_id": "Eric Wayne",
+    "names": [
+      "Eric Wayne"
+    ]
+  },
+  {
+    "_id": "Dick Mathias",
+    "names": [
+      "Dick Mathias"
+    ]
+  },
+  {
+    "_id": "Rick Walsh",
+    "names": [
+      "Rick Walsh"
+    ]
+  },
+  {
+    "_id": "Tony Davids",
+    "names": [
+      "Tony Davids"
+    ]
+  },
+  {
+    "_id": "John Hunt",
+    "names": [
+      "John Hunt"
+    ]
+  },
+  {
+    "_id": "Rolf Johnson",
+    "names": [
+      "Rolf Johnson"
+    ]
+  },
+  {
+    "_id": "Benny Watson",
+    "names": [
+      "Benny Watson"
+    ]
+  },
+  {
+    "_id": "Christian Behrens",
+    "names": [
+      "Christian Behrens",
+      "C.L. Behrens"
+    ]
+  },
+  {
+    "_id": "Lori Stotko",
+    "names": [
+      "Lori Stotko"
+    ]
+  },
+  {
+    "_id": "Andy Ostwald",
+    "names": [
+      "Andy Ostwald"
+    ]
+  },
+  {
+    "_id": "Simon Planting",
+    "names": [
+      "Simon Planting"
+    ]
+  },
+  {
+    "_id": "Matt Montgomery",
+    "names": [
+      "Matt Montgomery"
+    ]
+  },
+  {
+    "_id": "Ravi Abcarian",
+    "names": [
+      "Ravi Abcarian"
+    ]
+  },
+  {
+    "_id": "Karen Hutchinson",
+    "names": [
+      "Karen Hutchinson"
+    ]
+  },
+  {
+    "_id": "Robin Nolan",
+    "names": [
+      "Robin Nolan"
+    ]
+  },
+  {
+    "_id": "Kevin Nolan",
+    "names": [
+      "Kevin Nolan"
+    ]
+  },
+  {
+    "_id": "Caleb Ford",
+    "names": [
+      "Caleb Ford"
+    ]
+  },
+  {
+    "_id": "Roem Baur",
+    "names": [
+      "Roem Baur"
+    ]
+  },
+  {
+    "_id": "Jill Heinke Moen",
+    "names": [
+      "Jill Heinke Moen"
+    ]
+  },
+  {
+    "_id": "David Heinke",
+    "names": [
+      "David Heinke"
+    ]
+  },
+  {
+    "_id": "Rob Franco",
+    "names": [
+      "Rob Franco"
+    ]
+  },
+  {
+    "_id": "Arne Frager",
+    "names": [
+      "Arne Frager"
+    ]
+  },
+  {
+    "_id": "Eric Levy",
+    "names": [
+      "Eric Levy"
+    ]
+  },
+  {
+    "_id": "Pat Duffey",
+    "names": [
+      "Pat Duffey"
+    ]
+  },
+  {
+    "_id": "Cecil Kirkpatrick",
+    "names": [
+      "Cecil Kirkpatrick"
+    ]
+  },
+  {
+    "_id": "Mari Mack",
+    "names": [
+      "Mari Mack"
+    ]
+  },
+  {
+    "_id": "Freddy Clarke",
+    "names": [
+      "Freddy Clarke"
+    ]
+  },
+  {
+    "_id": "Alexa W. Morales",
+    "names": [
+      "Alexa W. Morales"
+    ]
+  },
+  {
+    "_id": "Christian Tumalan",
+    "names": [
+      "Christian Tumalan"
+    ]
+  },
+  {
+    "_id": "Julio De La Cruz",
+    "names": [
+      "Julio De La Cruz"
+    ]
+  },
+  {
+    "_id": "Javier Cabanillas",
+    "names": [
+      "Javier Cabanillas"
+    ]
+  },
+  {
+    "_id": "Omar Ledezma",
+    "names": [
+      "Omar Ledezma"
+    ]
+  },
+  {
+    "_id": "Steffen Kuehn",
+    "names": [
+      "Steffen Kuehn"
+    ]
+  },
+  {
+    "_id": "Jonathan Ruff",
+    "names": [
+      "Jonathan Ruff"
+    ]
+  },
+  {
+    "_id": "Pete Cornell",
+    "names": [
+      "Pete Cornell"
+    ]
+  },
+  {
+    "_id": "Jason Yu",
+    "names": [
+      "Jason Yu"
+    ]
+  },
+  {
+    "_id": "Megumi Yoshida",
+    "names": [
+      "Megumi Yoshida"
+    ]
+  },
+  {
+    "_id": "Andrew Duncanson",
+    "names": [
+      "Andrew Duncanson"
+    ]
+  },
+  {
+    "_id": "Kid Andersen",
+    "names": [
+      "Kid Andersen"
+    ]
+  },
+  {
+    "_id": "Michael Peloquin",
+    "names": [
+      "Michael Peloquin"
+    ]
+  },
+  {
+    "_id": "Derrick Martin",
+    "names": [
+      "Derrick Martin"
+    ]
+  },
+  {
+    "_id": "Baxter Robertson",
+    "names": [
+      "Baxter Robertson"
+    ]
+  },
+  {
+    "_id": "Tia Carroll",
+    "names": [
+      "Tia Carroll"
+    ]
+  },
+  {
+    "_id": "Lisa Leuschner-Andersen",
+    "names": [
+      "Lisa Leuschner-Andersen"
+    ]
+  },
+  {
+    "_id": "Lara Price",
+    "names": [
+      "Lara Price"
+    ]
+  },
+  {
+    "_id": "Mike Rose",
+    "names": [
+      "Mike Rose"
+    ]
+  },
+  {
+    "_id": "Ed Morrison",
+    "names": [
+      "Ed Morrison"
+    ]
+  },
+  {
+    "_id": "Jim Pugh",
+    "names": [
+      "Jim Pugh"
+    ]
+  },
+  {
+    "_id": "Memo",
+    "names": [
+      "Memo"
+    ]
+  },
+  {
+    "_id": "Irel",
+    "names": [
+      "Irel"
+    ]
+  },
+  {
+    "_id": "Jif Ran",
+    "names": [
+      "Jif Ran"
+    ]
+  },
+  {
+    "_id": "Wolf Bostedt",
+    "names": [
+      "Wolf Bostedt"
+    ]
+  },
+  {
+    "_id": "Colin Dahms",
+    "names": [
+      "Colin Dahms"
+    ]
+  },
+  {
+    "_id": "Ron Kukon",
+    "names": [
+      "Ron Kukon"
+    ]
+  },
+  {
+    "_id": "Jim Peterson",
+    "names": [
+      "Jim Peterson"
+    ]
+  },
+  {
+    "_id": "Dan Bullwinkel",
+    "names": [
+      "Dan Bullwinkel"
+    ]
+  },
+  {
+    "_id": "Rich Girard",
+    "names": [
+      "Rich Girard"
+    ]
+  },
+  {
+    "_id": "Bob Blankenship",
+    "names": [
+      "Bob Blankenship"
+    ]
+  },
+  {
+    "_id": "Danilo Paiz",
+    "names": [
+      "Danilo Paiz"
+    ]
+  },
+  {
+    "_id": "Eddie Ramirez",
+    "names": [
+      "Eddie Ramirez"
+    ]
+  },
+  {
+    "_id": "Eric Mendez",
+    "names": [
+      "Eric Mendez"
+    ]
+  },
+  {
+    "_id": "Dany Areas",
+    "names": [
+      "Dany Areas"
+    ]
+  },
+  {
+    "_id": "Olga Vinnik",
+    "names": [
+      "Olga Vinnik"
+    ]
+  },
+  {
+    "_id": "Steve Steinberg",
+    "names": [
+      "Steve Steinberg"
+    ]
+  },
+  {
+    "_id": "Richard Nelson Hall",
+    "names": [
+      "Richard Nelson Hall"
+    ]
+  },
+  {
+    "_id": "Nick Rossi",
+    "names": [
+      "Nick Rossi"
+    ]
+  },
+  {
+    "_id": "Michael Henning",
+    "names": [
+      "Michael Henning"
+    ]
+  },
+  {
+    "_id": "Wally Schnalle",
+    "names": [
+      "Wally Schnalle"
+    ]
+  },
+  {
+    "_id": "Brian Ho",
+    "names": [
+      "Brian Ho"
+    ]
+  },
+  {
+    "_id": "Hristo Vitchev",
+    "names": [
+      "Hristo Vitchev"
+    ]
+  },
+  {
+    "_id": "Oscar Pangilinan",
+    "names": [
+      "Oscar Pangilinan"
+    ]
+  },
+  {
+    "_id": "Kate Lamont",
+    "names": [
+      "Kate Lamont"
+    ]
+  },
+  {
+    "_id": "NOBL",
+    "names": [
+      "NOBL"
+    ]
+  },
+  {
+    "_id": "Alia Kuhnert",
+    "names": [
+      "Alia Kuhnert"
+    ]
+  },
+  {
+    "_id": "Ilana Thomas",
+    "names": [
+      "Ilana Thomas"
+    ]
+  },
+  {
+    "_id": "Jo DeMars",
+    "names": [
+      "Jo DeMars"
+    ]
+  },
+  {
+    "_id": "Byron Hogan",
+    "names": [
+      "Byron Hogan"
+    ]
+  },
+  {
+    "_id": "Kimiko Joy",
+    "names": [
+      "Kimiko Joy"
+    ]
+  },
+  {
+    "_id": "Lisa Forkish",
+    "names": [
+      "Lisa Forkish"
+    ]
+  },
+  {
+    "_id": "Mal Sharpe",
+    "names": [
+      "Mal Sharpe"
+    ]
+  },
+  {
+    "_id": "Paul Smith (bassist)",
+    "names": [
+      "Paul Smith"
+    ],
+    "disambiguation": "Bassist with Mal Sharpe and Big Money in Jazz"
+  },
+  {
+    "_id": "Carmen Cansino",
+    "names": [
+      "Carmen Cansino"
+    ]
+  },
+  {
+    "_id": "Si Perkoff",
+    "names": [
+      "Si Perkoff"
+    ]
+  },
+  {
+    "_id": "Leon Oakley",
+    "names": [
+      "Leon Oakley"
+    ]
+  },
+  {
+    "_id": "Waldo Carter",
+    "names": [
+      "Waldo Carter"
+    ]
+  },
+  {
+    "_id": "Bill De Kuiper",
+    "names": [
+      "Bill De Kuiper"
+    ]
+  },
+  {
+    "_id": "Denny Guyer",
+    "names": [
+      "Denny Guyer"
+    ]
+  },
+  {
+    "_id": "Ken Emerson",
+    "names": [
+      "Ken Emerson"
+    ]
+  },
+  {
+    "_id": "Sam Rocha",
+    "names": [
+      "Sam Rocha"
+    ]
+  },
+  {
+    "_id": "Roy Blumenfeld",
+    "names": [
+      "Roy Blumenfeld"
+    ]
+  },
+  {
+    "_id": "Jim Gammon",
+    "names": [
+      "Jim Gammon"
+    ]
+  },
+  {
+    "_id": "Clint Baker",
+    "names": [
+      "Clint Baker"
+    ]
+  },
+  {
+    "_id": "Dwayne Ramsey",
+    "names": [
+      "Dwayne Ramsey"
+    ]
+  },
+  {
+    "_id": "Richard Hadlock",
+    "names": [
+      "Richard Hadlock"
+    ]
+  },
+  {
+    "_id": "John Dodgshon",
+    "names": [
+      "John Dodgshon"
+    ]
+  },
+  {
+    "_id": "Tom Schmidt",
+    "names": [
+      "Tom Schmidt"
+    ]
+  },
+  {
+    "_id": "Harley White",
+    "names": [
+      "Harley White"
+    ]
+  },
+  {
+    "_id": "Andrew Storar",
+    "names": [
+      "Andrew Storar"
+    ]
+  },
+  {
+    "_id": "Don Neely",
+    "names": [
+      "Don Neely"
+    ]
+  },
+  {
+    "_id": "John Gill",
+    "names": [
+      "John Gill"
+    ]
+  },
+  {
+    "_id": "Duke Heitger",
+    "names": [
+      "Duke Heitger"
+    ]
+  },
+  {
+    "_id": "Tom Bartlett",
+    "names": [
+      "Tom Bartlett"
+    ]
+  },
+  {
+    "_id": "Orange Kellin",
+    "names": [
+      "Orange Kellin"
+    ]
+  },
+  {
+    "_id": "Conal Fowkes",
+    "names": [
+      "Conal Fowkes"
+    ]
+  },
+  {
+    "_id": "Kevin Dorn",
+    "names": [
+      "Kevin Dorn"
+    ]
+  },
+  {
+    "_id": "Herb Steward",
+    "names": [
+      "Herb Steward"
+    ]
+  },
+  {
+    "_id": "Al Obidinski",
+    "names": [
+      "Al Obidinski"
+    ]
+  },
+  {
+    "_id": "Vince Cattolica",
+    "names": [
+      "Vince Cattolica"
+    ]
+  },
+  {
+    "_id": "John Marabuto",
+    "names": [
+      "John Marabuto"
+    ]
+  },
+  {
+    "_id": "Jerry Butzen",
+    "names": [
+      "Jerry Butzen"
+    ]
+  },
+  {
+    "_id": "Ernie Figueroa",
+    "names": [
+      "Ernie Figueroa"
+    ]
+  },
+  {
+    "_id": "Kent Mikasa",
+    "names": [
+      "Kent Mikasa"
+    ]
+  },
+  {
+    "_id": "Brent Bergman",
+    "names": [
+      "Brent Bergman"
+    ]
+  },
+  {
+    "_id": "Seth Asarnow",
+    "names": [
+      "Seth Asarnow"
+    ]
+  },
+  {
+    "_id": "Marty Eggers",
+    "names": [
+      "Marty Eggers"
+    ]
+  },
+  {
+    "_id": "Dix Bruce",
+    "names": [
+      "Dix Bruce"
+    ]
+  },
+  {
+    "_id": "Al Tobari",
+    "names": [
+      "Al Tobari"
+    ]
+  },
+  {
+    "_id": "Gary Newman",
+    "names": [
+      "Gary Newman"
+    ]
+  },
+  {
+    "_id": "Bing Nathan",
+    "names": [
+      "Bing Nathan"
+    ]
+  },
+  {
+    "_id": "Steve Apple",
+    "names": [
+      "Steve Apple"
+    ]
+  },
+  {
+    "_id": "Luke Kirley",
+    "names": [
+      "Luke Kirley"
+    ]
+  },
+  {
+    "_id": "Eric Swinderman",
+    "names": [
+      "Eric Swinderman"
+    ]
+  },
+  {
+    "_id": "Kevin Eng",
+    "names": [
+      "Kevin Eng"
+    ]
+  },
+  {
+    "_id": "Kevin Scott",
+    "names": [
+      "Kevin Scott"
+    ]
+  },
+  {
+    "_id": "Donna Viscuso",
+    "names": [
+      "Donna Viscuso"
+    ]
+  },
+  {
+    "_id": "Michelle Jacques",
+    "names": [
+      "Michelle Jacques"
+    ]
+  },
+  {
+    "_id": "Bryan Dyer",
+    "names": [
+      "Bryan Dyer"
+    ]
+  },
+  {
+    "_id": "Rhonda Crane",
+    "names": [
+      "Rhonda Crane"
+    ]
+  },
+  {
+    "_id": "Tammi Brown",
+    "names": [
+      "Tammi Brown"
+    ]
+  },
+  {
+    "_id": "Jay Lamont",
+    "names": [
+      "Jay Lamont"
+    ]
+  },
+  {
+    "_id": "Marty Williams",
+    "names": [
+      "Marty Williams"
+    ]
+  },
+  {
+    "_id": "Ruth Davies",
+    "names": [
+      "Ruth Davies"
+    ]
+  },
+  {
+    "_id": "Raul Ramirez",
+    "names": [
+      "Raul Ramirez"
+    ]
+  },
+  {
+    "_id": "Wayne Wallace",
+    "names": [
+      "Wayne Wallace"
+    ]
+  },
+  {
+    "_id": "Joyce Grant",
+    "names": [
+      "Joyce Grant"
+    ]
+  },
+  {
+    "_id": "Ranzel Merritt",
+    "names": [
+      "Ranzel Merritt"
+    ]
+  },
+  {
+    "_id": "Brenda Boykin",
+    "names": [
+      "Brenda Boykin"
+    ]
+  },
+  {
+    "_id": "DJ Drez",
+    "names": [
+      "DJ Drez"
+    ]
+  },
+  {
+    "_id": "Domonic Dean Breaux",
+    "names": [
+      "Domonic Dean Breaux"
+    ]
+  },
+  {
+    "_id": "Clarence Brereton",
+    "names": [
+      "Clarence Brereton"
+    ]
+  },
+  {
+    "_id": "Russell Procope",
+    "names": [
+      "Russell Procope"
+    ]
+  },
+  {
+    "_id": "John Kirby",
+    "names": [
+      "John Kirby"
+    ]
+  },
+  {
+    "_id": "Bill Beason",
+    "names": [
+      "Bill Beason"
+    ]
+  },
+  {
+    "_id": "Aaron Bell",
+    "names": [
+      "Aaron Bell"
+    ]
+  },
+  {
+    "_id": "Specs Powell",
+    "names": [
+      "Specs Powell"
+    ]
+  },
+  {
+    "_id": "Maxine Sullivan",
+    "names": [
+      "Maxine Sullivan"
+    ]
+  },
+  {
+    "_id": "Jonah Jones",
+    "names": [
+      "Jonah Jones"
+    ]
+  },
+  {
+    "_id": "Edgar Sampson",
+    "names": [
+      "Edgar Sampson"
+    ]
+  },
+  {
+    "_id": "Cozy Cole",
+    "names": [
+      "Cozy Cole"
+    ]
+  },
+  {
+    "_id": "Eddie Tompkins",
+    "names": [
+      "Eddie Tompkins"
+    ]
+  },
+  {
+    "_id": "Joe Thomas (saxophonist)",
+    "names": [
+      "Joe Thomas"
+    ],
+    "disambiguation": "Tenor saxophonist with Jelly Roll Morton"
+  },
+  {
+    "_id": "Carmen Mastren",
+    "names": [
+      "Carmen Mastren"
+    ]
+  },
+  {
+    "_id": "Alphonse Steele",
+    "names": [
+      "Alphonse Steele"
+    ]
+  },
+  {
+    "_id": "Tyree Glenn",
+    "names": [
+      "Tyree Glenn"
+    ]
+  },
+  {
+    "_id": "Sonny White",
+    "names": [
+      "Sonny White"
+    ]
+  },
+  {
+    "_id": "John Williams (swing bassist)",
+    "names": [
+      "John Williams"
+    ],
+    "disambiguation": "Bassist with Billie Holiday in the 1930s"
+  },
+  {
+    "_id": "Tab Smith",
+    "names": [
+      "Tab Smith"
+    ]
+  },
+  {
+    "_id": "Kenneth Hollon",
+    "names": [
+      "Kenneth Hollon"
+    ]
+  },
+  {
+    "_id": "Stanley Payne",
+    "names": [
+      "Stanley Payne"
+    ]
+  },
+  {
+    "_id": "Bernard Addison",
+    "names": [
+      "Bernard Addison"
+    ]
+  },
+  {
+    "_id": "Eddie Dougherty",
+    "names": [
+      "Eddie Dougherty"
+    ]
+  },
+  {
+    "_id": "Billy Taylor (pianist)",
+    "names": [
+      "Billy Taylor"
+    ],
+    "disambiguation": "Jazz pianist with Charlie Shavers"
+  },
+  {
+    "_id": "Lenny McBrowne",
+    "names": [
+      "Lenny McBrowne"
+    ]
+  },
+  {
+    "_id": "Georgie Auld",
+    "names": [
+      "Georgie Auld"
+    ]
+  },
+  {
+    "_id": "Harry Sheppard",
+    "names": [
+      "Harry Sheppard"
+    ]
+  },
+  {
+    "_id": "Mary Osborne",
+    "names": [
+      "Mary Osborne"
+    ]
+  },
+  {
+    "_id": "Vinnie Burke",
+    "names": [
+      "Vinnie Burke"
+    ]
+  },
+  {
+    "_id": "Fred Astaire",
+    "names": [
+      "Fred Astaire"
+    ]
+  },
+  {
+    "_id": "Earl Hines",
+    "names": [
+      "Earl Hines"
+    ]
+  },
+  {
+    "_id": "Al Lucas",
+    "names": [
+      "Al Lucas"
+    ]
+  },
+  {
+    "_id": "Johnny Guarnieri",
+    "names": [
+      "Johnny Guarnieri"
+    ]
+  },
+  {
+    "_id": "Denzil Best",
+    "names": [
+      "Denzil Best"
+    ]
+  },
+  {
+    "_id": "Gerald Wiggins",
+    "names": [
+      "Gerald Wiggins"
+    ]
+  },
+  {
+    "_id": "Don Elliott",
+    "names": [
+      "Don Elliott"
+    ]
+  },
+  {
+    "_id": "Tom Mitchell",
+    "names": [
+      "Tom Mitchell"
+    ]
+  },
+  {
+    "_id": "Hal McKusick",
+    "names": [
+      "Hal McKusick"
+    ]
+  },
+  {
+    "_id": "Sleepy Anderson",
+    "names": [
+      "Sleepy Anderson"
+    ]
+  },
+  {
+    "_id": "Barry Galbraith",
+    "names": [
+      "Barry Galbraith"
+    ]
+  },
+  {
+    "_id": "Jimmy Crawford",
+    "names": [
+      "Jimmy Crawford"
+    ]
+  },
+  {
+    "_id": "Dinah Washington",
+    "names": [
+      "Dinah Washington"
+    ]
+  },
+  {
+    "_id": "Rod Levitt",
+    "names": [
+      "Rod Levitt"
+    ]
+  },
+  {
+    "_id": "Sonny Russo",
+    "names": [
+      "Sonny Russo"
+    ]
+  },
+  {
+    "_id": "Eddie Chamblee",
+    "names": [
+      "Eddie Chamblee"
+    ]
+  },
+  {
+    "_id": "Jack Wilson",
+    "names": [
+      "Jack Wilson"
+    ]
+  },
+  {
+    "_id": "Roy Burns",
+    "names": [
+      "Roy Burns"
+    ]
+  },
+  {
+    "_id": "Henry \"Red\" Allen",
+    "names": [
+      "Henry \"Red\" Allen"
+    ]
+  },
+  {
+    "_id": "Russell Smith",
+    "names": [
+      "Russell Smith"
+    ]
+  },
+  {
+    "_id": "Bobby Stark",
+    "names": [
+      "Bobby Stark"
+    ]
+  },
+  {
+    "_id": "Claude Jones",
+    "names": [
+      "Claude Jones"
+    ]
+  },
+  {
+    "_id": "Dicky Wells",
+    "names": [
+      "Dicky Wells"
+    ]
+  },
+  {
+    "_id": "Hilton Jefferson",
+    "names": [
+      "Hilton Jefferson"
+    ]
+  },
+  {
+    "_id": "Fletcher Henderson",
+    "names": [
+      "Fletcher Henderson"
+    ]
+  },
+  {
+    "_id": "Walter Johnson",
+    "names": [
+      "Walter Johnson"
+    ]
+  },
+  {
+    "_id": "J.C. Higginbotham",
+    "names": [
+      "J.C. Higginbotham"
+    ]
+  },
+  {
+    "_id": "Horace Henderson",
+    "names": [
+      "Horace Henderson"
+    ]
+  },
+  {
+    "_id": "Milt Yaner",
+    "names": [
+      "Milt Yaner"
+    ]
+  },
+  {
+    "_id": "Walter \"Foots\" Thomas",
+    "names": [
+      "Walter \"Foots\" Thomas"
+    ]
+  },
+  {
+    "_id": "Max Kaminsky",
+    "names": [
+      "Max Kaminsky"
+    ]
+  },
+  {
+    "_id": "Chelsea Quealey",
+    "names": [
+      "Chelsea Quealey"
+    ]
+  },
+  {
+    "_id": "Mezz Mezzrow",
+    "names": [
+      "Mezz Mezzrow"
+    ]
+  },
+  {
+    "_id": "Willie \"The Lion\" Smith",
+    "names": [
+      "Willie \"The Lion\" Smith"
+    ]
+  },
+  {
+    "_id": "Chick Webb",
+    "names": [
+      "Chick Webb"
+    ]
+  },
+  {
+    "_id": "George Taitt",
+    "names": [
+      "George Taitt"
+    ]
+  },
+  {
+    "_id": "Teddy Cole",
+    "names": [
+      "Teddy Cole"
+    ]
+  },
+  {
+    "_id": "Benny Morton",
+    "names": [
+      "Benny Morton"
+    ]
+  },
+  {
+    "_id": "Clarence Holiday",
+    "names": [
+      "Clarence Holiday"
+    ]
+  },
+  {
+    "_id": "O'Neil Spencer",
+    "names": [
+      "O'Neil Spencer"
+    ]
+  },
+  {
+    "_id": "Jack Parker",
+    "names": [
+      "Jack Parker"
+    ]
+  },
+  {
+    "_id": "Rudy Williams",
+    "names": [
+      "Rudy Williams"
+    ]
+  },
+  {
+    "_id": "Chuck Peterson",
+    "names": [
+      "Chuck Peterson"
+    ]
+  },
+  {
+    "_id": "Sid Harris",
+    "names": [
+      "Sid Harris"
+    ]
+  },
+  {
+    "_id": "Chuck Maxon",
+    "names": [
+      "Chuck Maxon"
+    ]
+  },
+  {
+    "_id": "Clint Neagley",
+    "names": [
+      "Clint Neagley"
+    ]
+  },
+  {
+    "_id": "Eddie Rosa",
+    "names": [
+      "Eddie Rosa"
+    ]
+  },
+  {
+    "_id": "Butch Stone",
+    "names": [
+      "Butch Stone"
+    ]
+  },
+  {
+    "_id": "Oscar Moore",
+    "names": [
+      "Oscar Moore"
+    ]
+  },
+  {
+    "_id": "Johnny Miller",
+    "names": [
+      "Johnny Miller"
+    ]
+  },
+  {
+    "_id": "Dave Barbour",
+    "names": [
+      "Dave Barbour"
+    ]
+  },
+  {
+    "_id": "Cecil Scott",
+    "names": [
+      "Cecil Scott"
+    ]
+  },
+  {
+    "_id": "Prince Robinson",
+    "names": [
+      "Prince Robinson"
+    ]
+  },
+  {
+    "_id": "Jimmy McLin",
+    "names": [
+      "Jimmy McLin"
+    ]
+  },
+  {
+    "_id": "Nan Wynn",
+    "names": [
+      "Nan Wynn"
+    ]
+  },
+  {
+    "_id": "Paul Campbell",
+    "names": [
+      "Paul Campbell"
+    ]
+  },
+  {
+    "_id": "Jimmy Wilkins",
+    "names": [
+      "Jimmy Wilkins"
+    ]
+  },
+  {
+    "_id": "Floyd Johnson",
+    "names": [
+      "Floyd Johnson"
+    ]
+  },
+  {
+    "_id": "Wayne Nichols",
+    "names": [
+      "Wayne Nichols"
+    ]
+  },
+  {
+    "_id": "Dick Sherman",
+    "names": [
+      "Dick Sherman"
+    ]
+  },
+  {
+    "_id": "Dick Kenney",
+    "names": [
+      "Dick Kenney"
+    ]
+  },
+  {
+    "_id": "Obie Massingill",
+    "names": [
+      "Obie Massingill"
+    ]
+  },
+  {
+    "_id": "John Soltaine",
+    "names": [
+      "John Soltaine"
+    ]
+  },
+  {
+    "_id": "Dick Paladino",
+    "names": [
+      "Dick Paladino"
+    ]
+  },
+  {
+    "_id": "Stan Seckler",
+    "names": [
+      "Stan Seckler"
+    ]
+  },
+  {
+    "_id": "Kurt Bloom",
+    "names": [
+      "Kurt Bloom"
+    ]
+  },
+  {
+    "_id": "Ray Norman",
+    "names": [
+      "Ray Norman"
+    ]
+  },
+  {
+    "_id": "Charlie Barnet",
+    "names": [
+      "Charlie Barnet"
+    ]
+  },
+  {
+    "_id": "Don Davidson",
+    "names": [
+      "Don Davidson"
+    ]
+  },
+  {
+    "_id": "Mundell Lowe",
+    "names": [
+      "Mundell Lowe"
+    ]
+  },
+  {
+    "_id": "Bob Peterson",
+    "names": [
+      "Bob Peterson"
+    ]
+  },
+  {
+    "_id": "Israel Crosby",
+    "names": [
+      "Israel Crosby"
+    ]
+  },
+  {
+    "_id": "Don Abney",
+    "names": [
+      "Don Abney"
+    ]
+  },
+  {
+    "_id": "Lenny Hambro",
+    "names": [
+      "Lenny Hambro"
+    ]
+  },
+  {
+    "_id": "Dave McKenna",
+    "names": [
+      "Dave McKenna"
+    ]
+  },
+  {
+    "_id": "Perry Lopez",
+    "names": [
+      "Perry Lopez"
+    ]
+  },
+  {
+    "_id": "Bob Carter",
+    "names": [
+      "Bob Carter"
+    ]
+  },
+  {
+    "_id": "Sonny Igoe",
+    "names": [
+      "Sonny Igoe"
+    ]
+  },
+  {
+    "_id": "Mary Ann McCall",
+    "names": [
+      "Mary Ann McCall"
+    ]
+  },
+  {
+    "_id": "Ted Lee",
+    "names": [
+      "Ted Lee"
+    ]
+  },
+  {
+    "_id": "Pearl Bailey",
+    "names": [
+      "Pearl Bailey"
+    ]
+  },
+  {
+    "_id": "Vincent Forchetti",
+    "names": [
+      "Vincent Forchetti"
+    ]
+  },
+  {
+    "_id": "Red Press",
+    "names": [
+      "Red Press"
+    ]
+  },
+  {
+    "_id": "Eddie Wasserman",
+    "names": [
+      "Eddie Wasserman"
+    ]
+  },
+  {
+    "_id": "Lou Stein",
+    "names": [
+      "Lou Stein"
+    ]
+  },
+  {
+    "_id": "Lenny Carlson",
+    "names": [
+      "Lenny Carlson"
+    ]
+  },
+  {
+    "_id": "Dave Koonse",
+    "names": [
+      "Dave Koonse"
+    ]
+  },
+  {
+    "_id": "Ted Hughart",
+    "names": [
+      "Ted Hughart"
+    ]
+  },
+  {
+    "_id": "John Clauder",
+    "names": [
+      "John Clauder"
+    ]
+  },
+  {
+    "_id": "Joe Diorio",
+    "names": [
+      "Joe Diorio"
+    ]
+  },
+  {
+    "_id": "Ted Harkins",
+    "names": [
+      "Ted Harkins"
+    ]
+  },
+  {
+    "_id": "Fred Whiting",
+    "names": [
+      "Fred Whiting"
+    ]
+  },
+  {
+    "_id": "Russ Case",
+    "names": [
+      "Russ Case"
+    ]
+  },
+  {
+    "_id": "Red McKenzie",
+    "names": [
+      "Red McKenzie"
+    ]
+  },
+  {
+    "_id": "Dorothy Collins",
+    "names": [
+      "Dorothy Collins"
+    ]
+  },
+  {
+    "_id": "Bucky Coslow",
+    "names": [
+      "Bucky Coslow"
+    ]
+  },
+  {
+    "_id": "Jelly Roll Morton",
+    "names": [
+      "Jelly Roll Morton"
+    ]
+  },
+  {
+    "_id": "George Mitchell",
+    "names": [
+      "George Mitchell"
+    ]
+  },
+  {
+    "_id": "Kid Ory",
+    "names": [
+      "Kid Ory"
+    ]
+  },
+  {
+    "_id": "Omer Simeon",
+    "names": [
+      "Omer Simeon"
+    ]
+  },
+  {
+    "_id": "Johnny St. Cyr",
+    "names": [
+      "Johnny St. Cyr"
+    ]
+  },
+  {
+    "_id": "John Lindsay",
+    "names": [
+      "John Lindsay"
+    ]
+  },
+  {
+    "_id": "Andrew Hilaire",
+    "names": [
+      "Andrew Hilaire"
+    ]
+  },
+  {
+    "_id": "Johnny Dodds",
+    "names": [
+      "Johnny Dodds"
+    ]
+  },
+  {
+    "_id": "Baby Dodds",
+    "names": [
+      "Baby Dodds"
+    ]
+  },
+  {
+    "_id": "Paul Mares",
+    "names": [
+      "Paul Mares"
+    ]
+  },
+  {
+    "_id": "Leon Roppolo",
+    "names": [
+      "Leon Roppolo"
+    ]
+  },
+  {
+    "_id": "Jack Pettis",
+    "names": [
+      "Jack Pettis"
+    ]
+  },
+  {
+    "_id": "Glen Scoville",
+    "names": [
+      "Glen Scoville"
+    ]
+  },
+  {
+    "_id": "Ben Pollack",
+    "names": [
+      "Ben Pollack"
+    ]
+  },
+  {
+    "_id": "Ward Pinkett",
+    "names": [
+      "Ward Pinkett"
+    ]
+  },
+  {
+    "_id": "Geechie Fields",
+    "names": [
+      "Geechie Fields"
+    ]
+  },
+  {
+    "_id": "Lee Blair",
+    "names": [
+      "Lee Blair"
+    ]
+  },
+  {
+    "_id": "Bill Benford",
+    "names": [
+      "Bill Benford"
+    ]
+  },
+  {
+    "_id": "Tommy Benford",
+    "names": [
+      "Tommy Benford"
+    ]
+  },
+  {
+    "_id": "Ed Anderson",
+    "names": [
+      "Ed Anderson"
+    ]
+  },
+  {
+    "_id": "Edwin Swayzee",
+    "names": [
+      "Edwin Swayzee"
+    ]
+  },
+  {
+    "_id": "William Kato",
+    "names": [
+      "William Kato"
+    ]
+  },
+  {
+    "_id": "Joe Garland",
+    "names": [
+      "Joe Garland"
+    ]
+  },
+  {
+    "_id": "Manzie Johnson",
+    "names": [
+      "Manzie Johnson"
+    ]
+  },
+  {
+    "_id": "Charlie Irvis",
+    "names": [
+      "Charlie Irvis"
+    ]
+  },
+  {
+    "_id": "George Baquet",
+    "names": [
+      "George Baquet"
+    ]
+  },
+  {
+    "_id": "Paul Barnes",
+    "names": [
+      "Paul Barnes"
+    ]
+  },
+  {
+    "_id": "Barney Alexander",
+    "names": [
+      "Barney Alexander"
+    ]
+  },
+  {
+    "_id": "Harry Prather",
+    "names": [
+      "Harry Prather"
+    ]
+  },
+  {
+    "_id": "Albert Nicholas",
+    "names": [
+      "Albert Nicholas"
+    ]
+  },
+  {
+    "_id": "Will Johnson",
+    "names": [
+      "Will Johnson"
+    ]
+  },
+  {
+    "_id": "George \"Pops\" Foster",
+    "names": [
+      "George \"Pops\" Foster"
+    ]
+  },
+  {
+    "_id": "Paul Barbarin",
+    "names": [
+      "Paul Barbarin"
+    ]
+  },
+  {
+    "_id": "Zutty Singleton",
+    "names": [
+      "Zutty Singleton"
+    ]
+  },
+  {
+    "_id": "Bubber Miley",
+    "names": [
+      "Bubber Miley"
+    ]
+  },
+  {
+    "_id": "Wilbur de Paris",
+    "names": [
+      "Wilbur de Paris"
+    ]
+  },
+  {
+    "_id": "Shelton Hemphill",
+    "names": [
+      "Shelton Hemphill"
+    ]
+  },
+  {
+    "_id": "Happy Caldwell",
+    "names": [
+      "Happy Caldwell"
+    ]
+  },
+  {
+    "_id": "Howard Hill",
+    "names": [
+      "Howard Hill"
+    ]
+  },
+  {
+    "_id": "Pete Briggs",
+    "names": [
+      "Pete Briggs"
+    ]
+  },
+  {
+    "_id": "Sidney de Paris",
+    "names": [
+      "Sidney de Paris"
+    ]
+  },
+  {
+    "_id": "Lawrence Lucie",
+    "names": [
+      "Lawrence Lucie"
+    ]
+  },
+  {
+    "_id": "Sidney Bechet",
+    "names": [
+      "Sidney Bechet"
+    ]
+  },
+  {
+    "_id": "Fred Robinson",
+    "names": [
+      "Fred Robinson"
+    ]
+  },
+  {
+    "_id": "Eddie Williams",
+    "names": [
+      "Eddie Williams"
+    ]
+  },
+  {
+    "_id": "Joe Britton",
+    "names": [
+      "Joe Britton"
+    ]
+  },
+  {
+    "_id": "Babe Russin",
+    "names": [
+      "Babe Russin"
+    ]
+  },
+  {
+    "_id": "Midge Williams",
+    "names": [
+      "Midge Williams"
+    ]
+  },
+  {
+    "_id": "Pete Brown",
+    "names": [
+      "Pete Brown"
+    ]
+  },
+  {
+    "_id": "Una Mae Carlisle",
+    "names": [
+      "Una Mae Carlisle"
+    ]
+  },
+  {
+    "_id": "Lil Hardin Armstrong",
+    "names": [
+      "Lil Hardin Armstrong"
+    ]
+  },
+  {
+    "_id": "Teddy Bunn",
+    "names": [
+      "Teddy Bunn"
+    ]
+  },
+  {
+    "_id": "Trixie Smith",
+    "names": [
+      "Trixie Smith"
+    ]
+  },
+  {
+    "_id": "Sammy Price",
+    "names": [
+      "Sammy Price"
+    ]
+  },
+  {
+    "_id": "Richard Fullbright",
+    "names": [
+      "Richard Fullbright"
+    ]
+  },
+  {
+    "_id": "George Johnson (saxophonist)",
+    "names": [
+      "George Johnson"
+    ],
+    "disambiguation": "Alto saxophonist with John Kirby"
+  },
+  {
+    "_id": "John Conte",
+    "names": [
+      "John Conte"
+    ]
+  },
+  {
+    "_id": "Putney Dandridge",
+    "names": [
+      "Putney Dandridge"
+    ]
+  },
+  {
+    "_id": "Joe Thomas (trumpeter)",
+    "names": [
+      "Joe Thomas"
+    ],
+    "disambiguation": "Trumpeter with Fletcher Henderson"
+  },
+  {
+    "_id": "Dick Vance",
+    "names": [
+      "Dick Vance"
+    ]
+  },
+  {
+    "_id": "Fernando Arbello",
+    "names": [
+      "Fernando Arbello"
+    ]
+  },
+  {
+    "_id": "Ed Cuffee",
+    "names": [
+      "Ed Cuffee"
+    ]
+  },
+  {
+    "_id": "Scoops Carry",
+    "names": [
+      "Scoops Carry"
+    ]
+  },
+  {
+    "_id": "Elmer Williams",
+    "names": [
+      "Elmer Williams"
+    ]
+  },
+  {
+    "_id": "Bob Lessey",
+    "names": [
+      "Bob Lessey"
+    ]
+  },
+  {
+    "_id": "Frankie Newton",
+    "names": [
+      "Frankie Newton"
+    ]
+  },
+  {
+    "_id": "Don Frye",
+    "names": [
+      "Don Frye"
+    ]
+  },
+  {
+    "_id": "Jerry Kruger",
+    "names": [
+      "Jerry Kruger"
+    ]
+  },
+  {
+    "_id": "Nat Gonella",
+    "names": [
+      "Nat Gonella"
+    ]
+  },
+  {
+    "_id": "Brick Fleagle",
+    "names": [
+      "Brick Fleagle"
+    ]
+  },
+  {
+    "_id": "Jack Maisel",
+    "names": [
+      "Jack Maisel"
+    ]
+  },
+  {
+    "_id": "Dave Le Winter",
+    "names": [
+      "Dave Le Winter"
+    ]
+  },
+  {
+    "_id": "Bill Coleman",
+    "names": [
+      "Bill Coleman"
+    ]
+  },
+  {
+    "_id": "Emmett Berry",
+    "names": [
+      "Emmett Berry"
+    ]
+  },
+  {
+    "_id": "Ram Ramirez",
+    "names": [
+      "Ram Ramirez"
+    ]
+  },
+  {
+    "_id": "Tiny Mayberry",
+    "names": [
+      "Tiny Mayberry"
+    ]
+  },
+  {
+    "_id": "Teddy Grace",
+    "names": [
+      "Teddy Grace"
+    ]
+  },
+  {
+    "_id": "Delmar Kaplan",
+    "names": [
+      "Delmar Kaplan"
+    ]
+  },
+  {
+    "_id": "Alberta Hunter",
+    "names": [
+      "Alberta Hunter"
+    ]
+  },
+  {
+    "_id": "Judy Ellington",
+    "names": [
+      "Judy Ellington"
+    ]
+  },
+  {
+    "_id": "Eddie South",
+    "names": [
+      "Eddie South"
+    ]
+  },
+  {
+    "_id": "Dave Martin",
+    "names": [
+      "Dave Martin"
+    ]
+  },
+  {
+    "_id": "Eddie Gibbs",
+    "names": [
+      "Eddie Gibbs"
+    ]
+  },
+  {
+    "_id": "Doles Dickens",
+    "names": [
+      "Doles Dickens"
+    ]
+  },
+  {
+    "_id": "Ginny Simms",
+    "names": [
+      "Ginny Simms"
+    ]
+  },
+  {
+    "_id": "Jack Sneed",
+    "names": [
+      "Jack Sneed"
+    ]
+  },
+  {
+    "_id": "Vernon Brown",
+    "names": [
+      "Vernon Brown"
+    ]
+  },
+  {
+    "_id": "Dave Matthews (saxophonist)",
+    "names": [
+      "Dave Matthews"
+    ],
+    "disambiguation": "Alto saxophonist with Lionel Hampton"
+  },
+  {
+    "_id": "Herschel Evans",
+    "names": [
+      "Herschel Evans"
+    ]
+  },
+  {
+    "_id": "Howard Smith",
+    "names": [
+      "Howard Smith"
+    ]
+  },
+  {
+    "_id": "Leo Watson",
+    "names": [
+      "Leo Watson"
+    ]
+  },
+  {
+    "_id": "Johnny Mercer",
+    "names": [
+      "Johnny Mercer"
+    ]
+  },
+  {
+    "_id": "John Trueheart",
+    "names": [
+      "John Trueheart"
+    ]
+  },
+  {
+    "_id": "Irving Randolph",
+    "names": [
+      "Irving Randolph"
+    ]
+  },
+  {
+    "_id": "Vido Musso",
+    "names": [
+      "Vido Musso"
+    ]
+  },
+  {
+    "_id": "Helen Ward",
+    "names": [
+      "Helen Ward"
+    ]
+  },
+  {
+    "_id": "Eddie Barefield",
+    "names": [
+      "Eddie Barefield"
+    ]
+  },
+  {
+    "_id": "Kenny Kersey",
+    "names": [
+      "Kenny Kersey"
+    ]
+  },
+  {
+    "_id": "Panama Francis",
+    "names": [
+      "Panama Francis"
+    ]
+  },
+  {
+    "_id": "Dave Tough",
+    "names": [
+      "Dave Tough"
+    ]
+  },
+  {
+    "_id": "Bob Casey",
+    "names": [
+      "Bob Casey"
+    ]
+  },
+  {
+    "_id": "Ralph Burns",
+    "names": [
+      "Ralph Burns"
+    ]
+  },
+  {
+    "_id": "Bill DeArango",
+    "names": [
+      "Bill DeArango"
+    ]
+  },
+  {
+    "_id": "Chubby Jackson",
+    "names": [
+      "Chubby Jackson"
+    ]
+  },
+  {
+    "_id": "Buddy Stewart",
+    "names": [
+      "Buddy Stewart"
+    ]
+  },
+  {
+    "_id": "Nick Travis",
+    "names": [
+      "Nick Travis"
+    ]
+  },
+  {
+    "_id": "Jimmy Maxwell",
+    "names": [
+      "Jimmy Maxwell"
+    ]
+  },
+  {
+    "_id": "Al Hall",
+    "names": [
+      "Al Hall"
+    ]
+  },
+  {
+    "_id": "Marjorie Hyams",
+    "names": [
+      "Marjorie Hyams"
+    ]
+  },
+  {
+    "_id": "Mary Lou Williams",
+    "names": [
+      "Mary Lou Williams"
+    ]
+  },
+  {
+    "_id": "Al Sears",
+    "names": [
+      "Al Sears"
+    ]
+  },
+  {
+    "_id": "Teddy Brannon",
+    "names": [
+      "Teddy Brannon"
+    ]
+  },
+  {
+    "_id": "Wendell Marshall",
+    "names": [
+      "Wendell Marshall"
+    ]
+  },
+  {
+    "_id": "Jerry Cook",
+    "names": [
+      "Jerry Cook"
+    ]
+  },
+  {
+    "_id": "Bob Newman",
+    "names": [
+      "Bob Newman"
+    ]
+  },
+  {
+    "_id": "Roy Palmer",
+    "names": [
+      "Roy Palmer"
+    ]
+  },
+  {
+    "_id": "Wilson Townes",
+    "names": [
+      "Wilson Townes"
+    ]
+  },
+  {
+    "_id": "Arville Harris",
+    "names": [
+      "Arville Harris"
+    ]
+  },
+  {
+    "_id": "Jasper Taylor",
+    "names": [
+      "Jasper Taylor"
+    ]
+  },
+  {
+    "_id": "Boyd Senter",
+    "names": [
+      "Boyd Senter"
+    ]
+  },
+  {
+    "_id": "W.E. Burton",
+    "names": [
+      "W.E. Burton"
+    ]
+  },
+  {
+    "_id": "Lee Collins",
+    "names": [
+      "Lee Collins"
+    ]
+  },
+  {
+    "_id": "King Oliver",
+    "names": [
+      "King Oliver"
+    ]
+  },
+  {
+    "_id": "Volly De Faut",
+    "names": [
+      "Volly De Faut"
+    ]
+  },
+  {
+    "_id": "Ray Bowling",
+    "names": [
+      "Ray Bowling"
+    ]
+  },
+  {
+    "_id": "Clay Jefferson",
+    "names": [
+      "Clay Jefferson"
+    ]
+  },
+  {
+    "_id": "Hal Singer",
+    "names": [
+      "Hal Singer"
+    ]
+  },
+  {
+    "_id": "Tommy Bryant",
+    "names": [
+      "Tommy Bryant"
+    ]
+  },
+  {
+    "_id": "Al DeRisi",
+    "names": [
+      "Al DeRisi"
+    ]
+  },
+  {
+    "_id": "Al Stewart",
+    "names": [
+      "Al Stewart"
+    ]
+  },
+  {
+    "_id": "Sam Marowitz",
+    "names": [
+      "Sam Marowitz"
+    ]
+  },
+  {
+    "_id": "Frank Socolow",
+    "names": [
+      "Frank Socolow"
+    ]
+  },
+  {
+    "_id": "Jimmy Gannon",
+    "names": [
+      "Jimmy Gannon"
+    ]
+  },
+  {
+    "_id": "Herb Geller",
+    "names": [
+      "Herb Geller"
+    ]
+  },
+  {
+    "_id": "Skeets Herfurt",
+    "names": [
+      "Skeets Herfurt"
+    ]
+  },
+  {
+    "_id": "George Mathews",
+    "names": [
+      "George Mathews"
+    ]
+  },
+  {
+    "_id": "Rudy Powell",
+    "names": [
+      "Rudy Powell"
+    ]
+  },
+  {
+    "_id": "Sol Moore",
+    "names": [
+      "Sol Moore"
+    ]
+  },
+  {
+    "_id": "Shadow Wilson",
+    "names": [
+      "Shadow Wilson"
+    ]
+  },
+  {
+    "_id": "Ollie Wilson",
+    "names": [
+      "Ollie Wilson"
+    ]
+  },
+  {
+    "_id": "Pete Mondello",
+    "names": [
+      "Pete Mondello"
+    ]
+  },
+  {
+    "_id": "Taft Jordan",
+    "names": [
+      "Taft Jordan"
+    ]
+  },
+  {
+    "_id": "Francis Williams",
+    "names": [
+      "Francis Williams"
+    ]
+  },
+  {
+    "_id": "Jimmy Hamilton",
+    "names": [
+      "Jimmy Hamilton"
+    ]
+  },
+  {
+    "_id": "Bob Lawson",
+    "names": [
+      "Bob Lawson"
+    ]
+  },
+  {
+    "_id": "Gene Ramey",
+    "names": [
+      "Gene Ramey"
+    ]
+  },
+  {
+    "_id": "Ermet Perry",
+    "names": [
+      "Ermet Perry"
+    ]
+  },
+  {
+    "_id": "Idrees Sulieman",
+    "names": [
+      "Idrees Sulieman"
+    ]
+  },
+  {
+    "_id": "Wade Legge",
+    "names": [
+      "Wade Legge"
+    ]
+  },
+  {
+    "_id": "Sy Oliver",
+    "names": [
+      "Sy Oliver"
+    ]
+  },
+  {
+    "_id": "Herb Pomeroy",
+    "names": [
+      "Herb Pomeroy"
+    ]
+  },
+  {
+    "_id": "Willie Dennis",
+    "names": [
+      "Willie Dennis"
+    ]
+  },
+  {
+    "_id": "Al Cohn",
+    "names": [
+      "Al Cohn"
+    ]
+  },
+  {
+    "_id": "Sol Schlinger",
+    "names": [
+      "Sol Schlinger"
+    ]
+  },
+  {
+    "_id": "Shad Collins",
+    "names": [
+      "Shad Collins"
+    ]
+  },
+  {
+    "_id": "Earl Bostic",
+    "names": [
+      "Earl Bostic"
+    ]
+  },
+  {
+    "_id": "Remo Palmieri",
+    "names": [
+      "Remo Palmieri"
+    ]
+  },
+  {
+    "_id": "Lou Oles",
+    "names": [
+      "Lou Oles"
+    ]
+  },
+  {
+    "_id": "Ted Romersa",
+    "names": [
+      "Ted Romersa"
+    ]
+  },
+  {
+    "_id": "Sammy Benskin",
+    "names": [
+      "Sammy Benskin"
+    ]
+  },
+  {
+    "_id": "Serge Chaloff",
+    "names": [
+      "Serge Chaloff"
+    ]
+  },
+  {
+    "_id": "Teddy Charles",
+    "names": [
+      "Teddy Charles"
+    ]
+  },
+  {
+    "_id": "Tal Farlow",
+    "names": [
+      "Tal Farlow"
+    ]
+  },
+  {
+    "_id": "Cat Anderson",
+    "names": [
+      "Cat Anderson"
+    ]
+  },
+  {
+    "_id": "Willie Cook",
+    "names": [
+      "Willie Cook"
+    ]
+  },
+  {
+    "_id": "John Sanders",
+    "names": [
+      "John Sanders"
+    ]
+  },
+  {
+    "_id": "Jimmy Woode",
+    "names": [
+      "Jimmy Woode"
+    ]
+  },
+  {
+    "_id": "Al Gold",
+    "names": [
+      "Al Gold"
+    ]
+  },
+  {
+    "_id": "James P. Johnson",
+    "names": [
+      "James P. Johnson"
+    ]
+  },
+  {
+    "_id": "Jimmy Jones",
+    "names": [
+      "Jimmy Jones"
+    ]
+  },
+  {
+    "_id": "Henderson Chambers",
+    "names": [
+      "Henderson Chambers"
+    ]
+  },
+  {
+    "_id": "Herbie Fields",
+    "names": [
+      "Herbie Fields"
+    ]
+  },
+  {
+    "_id": "Leonard Feather",
+    "names": [
+      "Leonard Feather"
+    ]
+  },
+  {
+    "_id": "Chuck Wayne",
+    "names": [
+      "Chuck Wayne"
+    ]
+  },
+  {
+    "_id": "Helen Humes",
+    "names": [
+      "Helen Humes"
+    ]
+  },
+  {
+    "_id": "Artie Bernstein",
+    "names": [
+      "Artie Bernstein"
+    ]
+  },
+  {
+    "_id": "Meade \"Lux\" Lewis",
+    "names": [
+      "Meade \"Lux\" Lewis"
+    ]
+  },
+  {
+    "_id": "Sid Cooper",
+    "names": [
+      "Sid Cooper"
+    ]
+  },
+  {
+    "_id": "George Berg",
+    "names": [
+      "George Berg"
+    ]
+  },
+  {
+    "_id": "Hot Lips Page",
+    "names": [
+      "Hot Lips Page"
+    ]
+  },
+  {
+    "_id": "Illinois Jacquet",
+    "names": [
+      "Illinois Jacquet"
+    ]
+  },
+  {
+    "_id": "Doc Cheatham",
+    "names": [
+      "Doc Cheatham"
+    ]
+  },
+  {
+    "_id": "Ted McRae",
+    "names": [
+      "Ted McRae"
+    ]
+  },
+  {
+    "_id": "Irving Josephs",
+    "names": [
+      "Irving Josephs"
+    ]
+  },
+  {
+    "_id": "Benjamin Lundy",
+    "names": [
+      "Benjamin Lundy"
+    ]
+  },
+  {
+    "_id": "Carlos Vidal",
+    "names": [
+      "Carlos Vidal"
+    ]
+  },
+  {
+    "_id": "Gigi Gryce",
+    "names": [
+      "Gigi Gryce"
+    ]
+  },
+  {
+    "_id": "Pee Wee Moore",
+    "names": [
+      "Pee Wee Moore"
+    ]
+  },
+  {
+    "_id": "Jimmy Archey",
+    "names": [
+      "Jimmy Archey"
+    ]
+  },
+  {
+    "_id": "Frank Galbraith",
+    "names": [
+      "Frank Galbraith"
+    ]
+  },
+  {
+    "_id": "Russell Royster",
+    "names": [
+      "Russell Royster"
+    ]
+  },
+  {
+    "_id": "Johnny Hicks",
+    "names": [
+      "Johnny Hicks"
+    ]
+  },
+  {
+    "_id": "Larry Belton",
+    "names": [
+      "Larry Belton"
+    ]
+  },
+  {
+    "_id": "Red Richards",
+    "names": [
+      "Red Richards"
+    ]
+  },
+  {
+    "_id": "Dave Rivera",
+    "names": [
+      "Dave Rivera"
+    ]
+  },
+  {
+    "_id": "Alvin Raglin",
+    "names": [
+      "Alvin Raglin"
+    ]
+  },
+  {
+    "_id": "Carl Frye",
+    "names": [
+      "Carl Frye"
+    ]
+  },
+  {
+    "_id": "Jimmy Powell",
+    "names": [
+      "Jimmy Powell"
+    ]
+  },
+  {
+    "_id": "Kermit Scott",
+    "names": [
+      "Kermit Scott"
+    ]
+  },
+  {
+    "_id": "Hal West",
+    "names": [
+      "Hal West"
+    ]
+  },
+  {
+    "_id": "Ruby Braff",
+    "names": [
+      "Ruby Braff"
+    ]
+  },
+  {
+    "_id": "Jimmy Welch",
+    "names": [
+      "Jimmy Welch"
+    ]
+  },
+  {
+    "_id": "Sam Margolis",
+    "names": [
+      "Sam Margolis"
+    ]
+  },
+  {
+    "_id": "Buzzy Drootin",
+    "names": [
+      "Buzzy Drootin"
+    ]
+  },
+  {
+    "_id": "Tommy Turk",
+    "names": [
+      "Tommy Turk"
+    ]
+  },
+  {
+    "_id": "Leon Comegys",
+    "names": [
+      "Leon Comegys"
+    ]
+  },
+  {
+    "_id": "Lou Hackney",
+    "names": [
+      "Lou Hackney"
+    ]
+  },
+  {
+    "_id": "George Barnes",
+    "names": [
+      "George Barnes"
+    ]
+  },
+  {
+    "_id": "Sid Block",
+    "names": [
+      "Sid Block"
+    ]
+  },
+  {
+    "_id": "Bunny Shawker",
+    "names": [
+      "Bunny Shawker"
+    ]
+  },
+  {
+    "_id": "Andre Ekyan",
+    "names": [
+      "Andre Ekyan"
+    ]
+  },
+  {
+    "_id": "Eugene d'Hellemmes",
+    "names": [
+      "Eugene d'Hellemmes"
+    ]
+  },
+  {
+    "_id": "Teddy Waters",
+    "names": [
+      "Teddy Waters"
+    ]
+  },
+  {
+    "_id": "Bunny Berigan",
+    "names": [
+      "Bunny Berigan"
+    ]
+  },
+  {
+    "_id": "Grachan Moncur",
+    "names": [
+      "Grachan Moncur"
+    ]
+  },
+  {
+    "_id": "Sam Rubinowitch",
+    "names": [
+      "Sam Rubinowitch"
+    ]
+  },
+  {
+    "_id": "Sidney Brown",
+    "names": [
+      "Sidney Brown"
+    ]
+  },
+  {
+    "_id": "Billy Mitchell",
+    "names": [
+      "Billy Mitchell"
+    ]
+  },
+  {
+    "_id": "Harold Baker",
+    "names": [
+      "Harold Baker"
+    ]
+  },
+  {
+    "_id": "Mitchell \"Bootie\" Wood",
+    "names": [
+      "Mitchell \"Bootie\" Wood"
+    ]
+  },
+  {
+    "_id": "Harold Ashby",
+    "names": [
+      "Harold Ashby"
+    ]
+  },
+  {
+    "_id": "Sonny Berman",
+    "names": [
+      "Sonny Berman"
+    ]
+  },
+  {
+    "_id": "Tony Aless",
+    "names": [
+      "Tony Aless"
+    ]
+  },
+  {
+    "_id": "Kitty White",
+    "names": [
+      "Kitty White"
+    ]
+  },
+  {
+    "_id": "Joe Eldridge",
+    "names": [
+      "Joe Eldridge"
+    ]
+  },
+  {
+    "_id": "Dave Young",
+    "names": [
+      "Dave Young"
+    ]
+  },
+  {
+    "_id": "Truck Parham",
+    "names": [
+      "Truck Parham"
+    ]
+  },
+  {
+    "_id": "Ted Brannon",
+    "names": [
+      "Ted Brannon"
+    ]
+  },
+  {
+    "_id": "Barney Richmond",
+    "names": [
+      "Barney Richmond"
+    ]
+  },
+  {
+    "_id": "Al Walker",
+    "names": [
+      "Al Walker"
+    ]
+  },
+  {
+    "_id": "Tommy Ladnier",
+    "names": [
+      "Tommy Ladnier"
+    ]
+  },
+  {
+    "_id": "Gene Allen",
+    "names": [
+      "Gene Allen"
+    ]
+  },
+  {
+    "_id": "Eddie Costa",
+    "names": [
+      "Eddie Costa"
+    ]
+  },
+  {
+    "_id": "Turk Van Lake",
+    "names": [
+      "Turk Van Lake"
+    ]
+  },
+  {
+    "_id": "Jack Dulong",
+    "names": [
+      "Jack Dulong"
+    ]
+  },
+  {
+    "_id": "Vic Coulsen",
+    "names": [
+      "Vic Coulsen"
+    ]
+  },
+  {
+    "_id": "Eddie Vanderveer",
+    "names": [
+      "Eddie Vanderveer"
+    ]
+  },
+  {
+    "_id": "Leonard Lowry",
+    "names": [
+      "Leonard Lowry"
+    ]
+  },
+  {
+    "_id": "Leo Parker",
+    "names": [
+      "Leo Parker"
+    ]
+  },
+  {
+    "_id": "Ray Abrams",
+    "names": [
+      "Ray Abrams"
+    ]
+  },
+  {
+    "_id": "Clyde Hurley",
+    "names": [
+      "Clyde Hurley"
+    ]
+  },
+  {
+    "_id": "Murray McEachern",
+    "names": [
+      "Murray McEachern"
+    ]
+  },
+  {
+    "_id": "Tommy Todd",
+    "names": [
+      "Tommy Todd"
+    ]
+  },
+  {
+    "_id": "Carl Perkins",
+    "names": [
+      "Carl Perkins"
+    ]
+  },
+  {
+    "_id": "Irving \"Marky\" Markowitz",
+    "names": [
+      "Irving \"Marky\" Markowitz"
+    ]
+  },
+  {
+    "_id": "Mike Mainieri",
+    "names": [
+      "Mike Mainieri"
+    ]
+  },
+  {
+    "_id": "Earl May",
+    "names": [
+      "Earl May"
+    ]
+  },
+  {
+    "_id": "George Clarke",
+    "names": [
+      "George Clarke"
+    ]
+  },
+  {
+    "_id": "Ernestine Anderson",
+    "names": [
+      "Ernestine Anderson"
+    ]
+  },
+  {
+    "_id": "Vic Dickenson",
+    "names": [
+      "Vic Dickenson"
+    ]
+  },
+  {
+    "_id": "Karl George",
+    "names": [
+      "Karl George"
+    ]
+  },
+  {
+    "_id": "Lady Will Carr",
+    "names": [
+      "Lady Will Carr"
+    ]
+  },
+  {
+    "_id": "Irving Ashby",
+    "names": [
+      "Irving Ashby"
+    ]
+  },
+  {
+    "_id": "Lee Young",
+    "names": [
+      "Lee Young"
+    ]
+  },
+  {
+    "_id": "Charlie Christian",
+    "names": [
+      "Charlie Christian"
+    ]
+  },
+  {
+    "_id": "Don Redman",
+    "names": [
+      "Don Redman"
+    ]
+  },
+  {
+    "_id": "Andrew Blakeney",
+    "names": [
+      "Andrew Blakeney"
+    ]
+  },
+  {
+    "_id": "Buster Wilson",
+    "names": [
+      "Buster Wilson"
+    ]
+  },
+  {
+    "_id": "Bud Scott",
+    "names": [
+      "Bud Scott"
+    ]
+  },
+  {
+    "_id": "Ed Garland",
+    "names": [
+      "Ed Garland"
+    ]
+  },
+  {
+    "_id": "Minor Hall",
+    "names": [
+      "Minor Hall"
+    ]
+  },
+  {
+    "_id": "Jimmy McPartland",
+    "names": [
+      "Jimmy McPartland"
+    ]
+  },
+  {
+    "_id": "Harry Leon",
+    "names": [
+      "Harry Leon"
+    ]
+  },
+  {
+    "_id": "Cliff Jackson",
+    "names": [
+      "Cliff Jackson"
+    ]
+  },
+  {
+    "_id": "Muggsy Spanier",
+    "names": [
+      "Muggsy Spanier"
+    ]
+  },
+  {
+    "_id": "Oliver \"Rev.\" Mesheux",
+    "names": [
+      "Oliver \"Rev.\" Mesheux"
+    ]
+  },
+  {
+    "_id": "Art Hodes",
+    "names": [
+      "Art Hodes"
+    ]
+  },
+  {
+    "_id": "Fred Moore",
+    "names": [
+      "Fred Moore"
+    ]
+  },
+  {
+    "_id": "Hymie Shertzer",
+    "names": [
+      "Hymie Shertzer"
+    ]
+  },
+  {
+    "_id": "Gene Fields",
+    "names": [
+      "Gene Fields"
+    ]
+  },
+  {
+    "_id": "Elmer Snowden",
+    "names": [
+      "Elmer Snowden"
+    ]
+  },
+  {
+    "_id": "Ulysses Livingston",
+    "names": [
+      "Ulysses Livingston"
+    ]
+  },
+  {
+    "_id": "Wilson Myers",
+    "names": [
+      "Wilson Myers"
+    ]
+  },
+  {
+    "_id": "Yank Porter",
+    "names": [
+      "Yank Porter"
+    ]
+  },
+  {
+    "_id": "Johnny Glasel",
+    "names": [
+      "Johnny Glasel"
+    ]
+  },
+  {
+    "_id": "Bob Wilber",
+    "names": [
+      "Bob Wilber"
+    ]
+  },
+  {
+    "_id": "Tommy Goodman",
+    "names": [
+      "Tommy Goodman"
+    ]
+  },
+  {
+    "_id": "Eddie Phyfe",
+    "names": [
+      "Eddie Phyfe"
+    ]
+  },
+  {
+    "_id": "Fortunatus Fip Ricard",
+    "names": [
+      "Fortunatus Fip Ricard"
+    ]
+  },
+  {
+    "_id": "McKinley Gene Easton",
+    "names": [
+      "McKinley Gene Easton"
+    ]
+  },
+  {
+    "_id": "James Craig",
+    "names": [
+      "James Craig"
+    ]
+  },
+  {
+    "_id": "Robare Edmondson",
+    "names": [
+      "Robare Edmondson"
+    ]
+  },
+  {
+    "_id": "James Slaughter",
+    "names": [
+      "James Slaughter"
+    ]
+  },
+  {
+    "_id": "Robert Paige",
+    "names": [
+      "Robert Paige"
+    ]
+  },
+  {
+    "_id": "Elmer James",
+    "names": [
+      "Elmer James"
+    ]
+  },
+  {
+    "_id": "Lem Davis",
+    "names": [
+      "Lem Davis"
+    ]
+  },
+  {
+    "_id": "John Hardee",
+    "names": [
+      "John Hardee"
+    ]
+  },
+  {
+    "_id": "Sanford Gold",
+    "names": [
+      "Sanford Gold"
+    ]
+  },
+  {
+    "_id": "Johnny Smith",
+    "names": [
+      "Johnny Smith"
+    ]
+  },
+  {
+    "_id": "Morey Feld",
+    "names": [
+      "Morey Feld"
+    ]
+  },
+  {
+    "_id": "Duke Garrette",
+    "names": [
+      "Duke Garrette"
+    ]
+  },
+  {
+    "_id": "Morris Lane",
+    "names": [
+      "Morris Lane"
+    ]
+  },
+  {
+    "_id": "Bill Dougherty",
+    "names": [
+      "Bill Dougherty"
+    ]
+  },
+  {
+    "_id": "Curley Hamner",
+    "names": [
+      "Curley Hamner"
+    ]
+  },
+  {
+    "_id": "Wini Brown",
+    "names": [
+      "Wini Brown"
+    ]
+  },
+  {
+    "_id": "Pete Johnson",
+    "names": [
+      "Pete Johnson"
+    ]
+  },
+  {
+    "_id": "Jimmy Shirley",
+    "names": [
+      "Jimmy Shirley"
+    ]
+  },
+  {
+    "_id": "John Letman",
+    "names": [
+      "John Letman"
+    ]
+  },
+  {
+    "_id": "Gene Sedric",
+    "names": [
+      "Gene Sedric"
+    ]
+  },
+  {
+    "_id": "Cedric Wallace",
+    "names": [
+      "Cedric Wallace"
+    ]
+  },
+  {
+    "_id": "Slick Jones",
+    "names": [
+      "Slick Jones"
+    ]
+  },
+  {
+    "_id": "Pee Wee Erwin",
+    "names": [
+      "Pee Wee Erwin"
+    ]
+  },
+  {
+    "_id": "Sandy Williams",
+    "names": [
+      "Sandy Williams"
+    ]
+  },
+  {
+    "_id": "Sid Weiss",
+    "names": [
+      "Sid Weiss"
+    ]
+  },
+  {
+    "_id": "Billy Butterfield",
+    "names": [
+      "Billy Butterfield"
+    ]
+  },
+  {
+    "_id": "Vermon Brown",
+    "names": [
+      "Vermon Brown"
+    ]
+  },
+  {
+    "_id": "Carl Kress",
+    "names": [
+      "Carl Kress"
+    ]
+  },
+  {
+    "_id": "Bob Haggart",
+    "names": [
+      "Bob Haggart"
+    ]
+  },
+  {
+    "_id": "George Wettling",
+    "names": [
+      "George Wettling"
+    ]
+  },
+  {
+    "_id": "Harold Ousley",
+    "names": [
+      "Harold Ousley"
+    ]
+  },
+  {
+    "_id": "Paul West",
+    "names": [
+      "Paul West"
+    ]
+  },
+  {
+    "_id": "Anita O'Day",
+    "names": [
+      "Anita O'Day"
+    ]
+  },
+  {
+    "_id": "Sir Charles Thompson",
+    "names": [
+      "Sir Charles Thompson"
+    ]
+  },
+  {
+    "_id": "Hall Overton",
+    "names": [
+      "Hall Overton"
+    ]
+  },
+  {
+    "_id": "Freddie Webster",
+    "names": [
+      "Freddie Webster"
+    ]
+  },
+  {
+    "_id": "Reuben \"June\" Cole",
+    "names": [
+      "Reuben \"June\" Cole"
+    ]
+  },
+  {
+    "_id": "Harold Underhill",
+    "names": [
+      "Harold Underhill"
+    ]
+  },
+  {
+    "_id": "Miss Rhapsody",
+    "names": [
+      "Miss Rhapsody"
+    ]
+  },
+  {
+    "_id": "Vivian Smith",
+    "names": [
+      "Vivian Smith"
+    ]
+  },
+  {
+    "_id": "\"Pigmeat\" Alamo Markham",
+    "names": [
+      "\"Pigmeat\" Alamo Markham"
+    ]
+  },
+  {
+    "_id": "Ted Brown",
+    "names": [
+      "Ted Brown"
+    ]
+  },
+  {
+    "_id": "Warne Marsh",
+    "names": [
+      "Warne Marsh"
+    ]
+  },
+  {
+    "_id": "Ronnie Free",
+    "names": [
+      "Ronnie Free"
+    ]
+  },
+  {
+    "_id": "Mickey Sheen",
+    "names": [
+      "Mickey Sheen"
+    ]
+  },
+  {
+    "_id": "Rudy Collins",
+    "names": [
+      "Rudy Collins"
+    ]
+  },
+  {
+    "_id": "Johnny Mandel",
+    "names": [
+      "Johnny Mandel"
+    ]
+  },
+  {
+    "_id": "Tony Ortega",
+    "names": [
+      "Tony Ortega"
+    ]
+  },
+  {
+    "_id": "Johnny Hartman",
+    "names": [
+      "Johnny Hartman"
+    ]
+  },
+  {
+    "_id": "Corky Corcoran",
+    "names": [
+      "Corky Corcoran"
+    ]
+  },
+  {
+    "_id": "Ed Mihelich",
+    "names": [
+      "Ed Mihelich"
+    ]
+  },
+  {
+    "_id": "John LaPorta",
+    "names": [
+      "John LaPorta"
+    ]
+  },
+  {
+    "_id": "Terry Gibbs",
+    "names": [
+      "Terry Gibbs"
+    ]
+  },
+  {
+    "_id": "Les Spann",
+    "names": [
+      "Les Spann"
+    ]
+  },
+  {
+    "_id": "Don Ferrara",
+    "names": [
+      "Don Ferrara"
+    ]
+  },
+  {
+    "_id": "Dick Meldonian",
+    "names": [
+      "Dick Meldonian"
+    ]
+  },
+  {
+    "_id": "Gene Quill",
+    "names": [
+      "Gene Quill"
+    ]
+  },
+  {
+    "_id": "Shorty Baker",
+    "names": [
+      "Shorty Baker"
+    ]
+  },
+  {
+    "_id": "Sam Taylor",
+    "names": [
+      "Sam Taylor"
+    ]
+  },
+  {
+    "_id": "Mickey Baker",
+    "names": [
+      "Mickey Baker"
+    ]
+  },
+  {
+    "_id": "David \"Panama\" Francis",
+    "names": [
+      "David \"Panama\" Francis"
+    ]
+  },
+  {
+    "_id": "Neal Hefti",
+    "names": [
+      "Neal Hefti"
+    ]
+  },
+  {
+    "_id": "Herbie Stewart",
+    "names": [
+      "Herbie Stewart"
+    ]
+  },
+  {
+    "_id": "Iggy Shevak",
+    "names": [
+      "Iggy Shevak"
+    ]
+  },
+  {
+    "_id": "\"Blacky\" Gardner",
+    "names": [
+      "\"Blacky\" Gardner"
+    ]
+  },
+  {
+    "_id": "George Lugg",
+    "names": [
+      "George Lugg"
+    ]
+  },
+  {
+    "_id": "Dick Katz",
+    "names": [
+      "Dick Katz"
+    ]
+  },
+  {
+    "_id": "Rene Thomas",
+    "names": [
+      "Rene Thomas"
+    ]
+  },
+  {
+    "_id": "Henry Grimes",
+    "names": [
+      "Henry Grimes"
+    ]
+  },
+  {
+    "_id": "Ike Quebec",
+    "names": [
+      "Ike Quebec"
+    ]
+  },
+  {
+    "_id": "Roger Ramirez",
+    "names": [
+      "Roger Ramirez"
+    ]
+  },
+  {
+    "_id": "Clifford Brown",
+    "names": [
+      "Clifford Brown"
+    ]
+  },
+  {
+    "_id": "Curtis Counce",
+    "names": [
+      "Curtis Counce"
+    ]
+  },
+  {
+    "_id": "Al Bartee",
+    "names": [
+      "Al Bartee"
+    ]
+  },
+  {
+    "_id": "Ronnie Woellner",
+    "names": [
+      "Ronnie Woellner"
+    ]
+  },
+  {
+    "_id": "Al Epstein",
+    "names": [
+      "Al Epstein"
+    ]
+  },
+  {
+    "_id": "Bobby Scott",
+    "names": [
+      "Bobby Scott"
+    ]
+  },
+  {
+    "_id": "\"Little\" Benny Harris",
+    "names": [
+      "\"Little\" Benny Harris"
+    ]
+  },
+  {
+    "_id": "Joe Gregory",
+    "names": [
+      "Joe Gregory"
+    ]
+  },
+  {
+    "_id": "Paul Gonsalves",
+    "names": [
+      "Paul Gonsalves"
+    ]
+  },
+  {
+    "_id": "Luckey Roberts",
+    "names": [
+      "Luckey Roberts"
+    ]
+  },
+  {
+    "_id": "Cyrus St. Clair",
+    "names": [
+      "Cyrus St. Clair"
+    ]
+  },
+  {
+    "_id": "Mickey Crane",
+    "names": [
+      "Mickey Crane"
+    ]
+  },
+  {
+    "_id": "Clyde Lombardi",
+    "names": [
+      "Clyde Lombardi"
+    ]
+  },
+  {
+    "_id": "Eddie Shu",
+    "names": [
+      "Eddie Shu"
+    ]
+  },
+  {
+    "_id": "Teo Macero",
+    "names": [
+      "Teo Macero"
+    ]
+  },
+  {
+    "_id": "Rudy Nichols",
+    "names": [
+      "Rudy Nichols"
+    ]
+  },
+  {
+    "_id": "Doug Mettome",
+    "names": [
+      "Doug Mettome"
+    ]
+  },
+  {
+    "_id": "Allen Eager",
+    "names": [
+      "Allen Eager"
+    ]
+  },
+  {
+    "_id": "Gus Chappel",
+    "names": [
+      "Gus Chappel"
+    ]
+  },
+  {
+    "_id": "Rick Henderson",
+    "names": [
+      "Rick Henderson"
+    ]
+  },
+  {
+    "_id": "Ronnie Odrich",
+    "names": [
+      "Ronnie Odrich"
+    ]
+  },
+  {
+    "_id": "Don Burns",
+    "names": [
+      "Don Burns"
+    ]
+  },
+  {
+    "_id": "Joe Cinderella",
+    "names": [
+      "Joe Cinderella"
+    ]
+  },
+  {
+    "_id": "Art Mardigan",
+    "names": [
+      "Art Mardigan"
+    ]
+  },
+  {
+    "_id": "Chris Connor",
+    "names": [
+      "Chris Connor"
+    ]
+  },
+  {
+    "_id": "Al Jones",
+    "names": [
+      "Al Jones"
+    ]
+  },
+  {
+    "_id": "Joe Carroll",
+    "names": [
+      "Joe Carroll"
+    ]
+  },
+  {
+    "_id": "Henry Goodwin",
+    "names": [
+      "Henry Goodwin"
+    ]
+  },
+  {
+    "_id": "Dick Wellstood",
+    "names": [
+      "Dick Wellstood"
+    ]
+  },
+  {
+    "_id": "Howard Rich",
+    "names": [
+      "Howard Rich"
+    ]
+  },
+  {
+    "_id": "Mel Zelnick",
+    "names": [
+      "Mel Zelnick"
+    ]
+  },
+  {
+    "_id": "Chink Martin",
+    "names": [
+      "Chink Martin"
+    ]
+  },
+  {
+    "_id": "Jimmy Wisner",
+    "names": [
+      "Jimmy Wisner"
+    ]
+  },
+  {
+    "_id": "Ace Tesone",
+    "names": [
+      "Ace Tesone"
+    ]
+  },
+  {
+    "_id": "Chick Kenny",
+    "names": [
+      "Chick Kenny"
+    ]
+  },
+  {
+    "_id": "Roy McCurdy",
+    "names": [
+      "Roy McCurdy"
+    ]
+  },
+  {
+    "_id": "Charlie Perry",
+    "names": [
+      "Charlie Perry"
+    ]
+  },
+  {
+    "_id": "Bobby Tucker",
+    "names": [
+      "Bobby Tucker"
+    ]
+  },
+  {
+    "_id": "Bennie Green",
+    "names": [
+      "Bennie Green"
+    ]
+  },
+  {
+    "_id": "Bob Gordon",
+    "names": [
+      "Bob Gordon"
+    ]
+  },
+  {
+    "_id": "Ian Bernard",
+    "names": [
+      "Ian Bernard"
+    ]
+  },
+  {
+    "_id": "Louis McCreary",
+    "names": [
+      "Louis McCreary"
+    ]
+  },
+  {
+    "_id": "Russ Freeman",
+    "names": [
+      "Russ Freeman"
+    ]
+  },
+  {
+    "_id": "Stuff Smith",
+    "names": [
+      "Stuff Smith"
+    ]
+  },
+  {
+    "_id": "Dave Schildkraut",
+    "names": [
+      "Dave Schildkraut"
+    ]
+  },
+  {
+    "_id": "Earl Knight",
+    "names": [
+      "Earl Knight"
+    ]
+  },
+  {
+    "_id": "Elmer Schoebel",
+    "names": [
+      "Elmer Schoebel"
+    ]
+  },
+  {
+    "_id": "Lew Black",
+    "names": [
+      "Lew Black"
+    ]
+  },
+  {
+    "_id": "Frank Snyder",
+    "names": [
+      "Frank Snyder"
+    ]
+  },
+  {
+    "_id": "Mel Stitzel",
+    "names": [
+      "Mel Stitzel"
+    ]
+  },
+  {
+    "_id": "Honoré Dutrey",
+    "names": [
+      "Honoré Dutrey"
+    ]
+  },
+  {
+    "_id": "Bill Johnson",
+    "names": [
+      "Bill Johnson"
+    ]
+  },
+  {
+    "_id": "Stomp Evans",
+    "names": [
+      "Stomp Evans"
+    ]
+  },
+  {
+    "_id": "Lovie Austin",
+    "names": [
+      "Lovie Austin"
+    ]
+  },
+  {
+    "_id": "Ida Cox",
+    "names": [
+      "Ida Cox"
+    ]
+  },
+  {
+    "_id": "Guy Carey",
+    "names": [
+      "Guy Carey"
+    ]
+  },
+  {
+    "_id": "Joe Gish",
+    "names": [
+      "Joe Gish"
+    ]
+  },
+  {
+    "_id": "Tiny Parham",
+    "names": [
+      "Tiny Parham"
+    ]
+  },
+  {
+    "_id": "Natty Dominique",
+    "names": [
+      "Natty Dominique"
+    ]
+  },
+  {
+    "_id": "Jimmy Blythe",
+    "names": [
+      "Jimmy Blythe"
+    ]
+  },
+  {
+    "_id": "Blind Blake",
+    "names": [
+      "Blind Blake"
+    ]
+  },
+  {
+    "_id": "Jimmy Bertrand",
+    "names": [
+      "Jimmy Bertrand"
+    ]
+  },
+  {
+    "_id": "Ed Allen",
+    "names": [
+      "Ed Allen"
+    ]
+  },
+  {
+    "_id": "Benny Waters",
+    "names": [
+      "Benny Waters"
+    ]
+  },
+  {
+    "_id": "Clarence Williams",
+    "names": [
+      "Clarence Williams"
+    ]
+  },
+  {
+    "_id": "Sara Martin",
+    "names": [
+      "Sara Martin"
+    ]
+  },
+  {
+    "_id": "LeRoy Harris",
+    "names": [
+      "LeRoy Harris"
+    ]
+  },
+  {
+    "_id": "John Thomas (trombonist)",
+    "names": [
+      "John Thomas"
+    ],
+    "disambiguation": "Trombonist with Louis Armstrong’s Hot Seven"
+  },
+  {
+    "_id": "Will Bradley",
+    "names": [
+      "Will Bradley"
+    ]
+  },
+  {
+    "_id": "Jack Jenney",
+    "names": [
+      "Jack Jenney"
+    ]
+  },
+  {
+    "_id": "Eric White",
+    "names": [
+      "Eric White"
+    ]
+  },
+  {
+    "_id": "Toots Mondello",
+    "names": [
+      "Toots Mondello"
+    ]
+  },
+  {
+    "_id": "Hank Ross",
+    "names": [
+      "Hank Ross"
+    ]
+  },
+  {
+    "_id": "Henry Wade",
+    "names": [
+      "Henry Wade"
+    ]
+  },
+  {
+    "_id": "Larry Hall (guitarist)",
+    "names": [
+      "Larry Hall"
+    ],
+    "disambiguation": "Guitarist with Toots Mondello"
+  },
+  {
+    "_id": "Sam Weiss",
+    "names": [
+      "Sam Weiss"
+    ]
+  },
+  {
+    "_id": "Barry McKinley",
+    "names": [
+      "Barry McKinley"
+    ]
+  },
+  {
+    "_id": "Jack Cressey",
+    "names": [
+      "Jack Cressey"
+    ]
+  },
+  {
+    "_id": "Larry Binyon",
+    "names": [
+      "Larry Binyon"
+    ]
+  },
+  {
+    "_id": "Dave Bowman",
+    "names": [
+      "Dave Bowman"
+    ]
+  },
+  {
+    "_id": "Haig Stephens",
+    "names": [
+      "Haig Stephens"
+    ]
+  },
+  {
+    "_id": "Paul Ricci",
+    "names": [
+      "Paul Ricci"
+    ]
+  },
+  {
+    "_id": "Johnny Blowers",
+    "names": [
+      "Johnny Blowers"
+    ]
+  },
+  {
+    "_id": "Willie Pickens",
+    "names": [
+      "Willie Pickens"
+    ]
+  },
+  {
+    "_id": "Bill Yancey",
+    "names": [
+      "Bill Yancey"
+    ]
+  },
+  {
+    "_id": "Dan Gellert",
+    "names": [
+      "Dan Gellert"
+    ]
+  },
+  {
+    "_id": "Rayna Gellert",
+    "names": [
+      "Rayna Gellert"
+    ]
+  },
+  {
+    "_id": "Amir Yaghmai",
+    "names": [
+      "Amir Yaghmai"
+    ]
+  },
+  {
+    "_id": "Gene Nelson",
+    "names": [
+      "Gene Nelson"
+    ]
+  },
+  {
+    "_id": "Alexis Smith",
+    "names": [
+      "Alexis Smith"
+    ]
+  },
+  {
+    "_id": "Harvey Evans",
+    "names": [
+      "Harvey Evans"
+    ]
+  },
+  {
+    "_id": "Kurt Peterson",
+    "names": [
+      "Kurt Peterson"
+    ]
+  },
+  {
+    "_id": "Virginia Sandifur",
+    "names": [
+      "Virginia Sandifur"
+    ]
+  },
+  {
+    "_id": "Marti Rolph",
+    "names": [
+      "Marti Rolph"
+    ]
+  },
+  {
+    "_id": "John McMartin",
+    "names": [
+      "John McMartin"
+    ]
+  },
+  {
+    "_id": "Chris Griffin",
+    "names": [
+      "Chris Griffin"
+    ]
+  },
+  {
+    "_id": "Red Ballard",
+    "names": [
+      "Red Ballard"
+    ]
+  },
+  {
+    "_id": "George Koenig",
+    "names": [
+      "George Koenig"
+    ]
+  },
+  {
+    "_id": "Art Rollini",
+    "names": [
+      "Art Rollini"
+    ]
+  },
+  {
+    "_id": "Gene Duermeyer",
+    "names": [
+      "Gene Duermeyer"
+    ]
+  },
+  {
+    "_id": "Carlton McBeath",
+    "names": [
+      "Carlton McBeath"
+    ]
+  },
+  {
+    "_id": "Ralph Mullens",
+    "names": [
+      "Ralph Mullens"
+    ]
+  },
+  {
+    "_id": "Roy Anderson",
+    "names": [
+      "Roy Anderson"
+    ]
+  },
+  {
+    "_id": "Bob Burgess",
+    "names": [
+      "Bob Burgess"
+    ]
+  },
+  {
+    "_id": "Bob Dawes",
+    "names": [
+      "Bob Dawes"
+    ]
+  },
+  {
+    "_id": "Norman Pockrandt",
+    "names": [
+      "Norman Pockrandt"
+    ]
+  },
+  {
+    "_id": "Red Wooten",
+    "names": [
+      "Red Wooten"
+    ]
+  },
+  {
+    "_id": "Carl Elmer",
+    "names": [
+      "Carl Elmer"
+    ]
+  },
+  {
+    "_id": "Fred Zito",
+    "names": [
+      "Fred Zito"
+    ]
+  },
+  {
+    "_id": "Gene DiNovi",
+    "names": [
+      "Gene DiNovi"
+    ]
+  },
+  {
+    "_id": "Roy Burrowes",
+    "names": [
+      "Roy Burrowes"
+    ]
+  },
+  {
+    "_id": "Chuck Connors",
+    "names": [
+      "Chuck Connors"
+    ]
+  },
+  {
+    "_id": "Buster Cooper",
+    "names": [
+      "Buster Cooper"
+    ]
+  },
+  {
+    "_id": "Ernie Shepard",
+    "names": [
+      "Ernie Shepard"
+    ]
+  },
+  {
+    "_id": "Jesse Brown",
+    "names": [
+      "Jesse Brown"
+    ]
+  },
+  {
+    "_id": "Joe Keyes",
+    "names": [
+      "Joe Keyes"
+    ]
+  },
+  {
+    "_id": "Floyd \"Horsecollar\" Williams",
+    "names": [
+      "Floyd \"Horsecollar\" Williams"
+    ]
+  },
+  {
+    "_id": "John Howell",
+    "names": [
+      "John Howell"
+    ]
+  },
+  {
+    "_id": "Jack Scarda",
+    "names": [
+      "Jack Scarda"
+    ]
+  },
+  {
+    "_id": "Carl Fontana",
+    "names": [
+      "Carl Fontana"
+    ]
+  },
+  {
+    "_id": "Jack Green",
+    "names": [
+      "Jack Green"
+    ]
+  },
+  {
+    "_id": "Sam Staff",
+    "names": [
+      "Sam Staff"
+    ]
+  },
+  {
+    "_id": "Robert Mason",
+    "names": [
+      "Robert Mason"
+    ]
+  },
+  {
+    "_id": "Pinky Savitt",
+    "names": [
+      "Pinky Savitt"
+    ]
+  },
+  {
+    "_id": "George Stevenson",
+    "names": [
+      "George Stevenson"
+    ]
+  },
+  {
+    "_id": "Curby Alexander",
+    "names": [
+      "Curby Alexander"
+    ]
+  },
+  {
+    "_id": "Franz Jackson",
+    "names": [
+      "Franz Jackson"
+    ]
+  },
+  {
+    "_id": "Dave McRae",
+    "names": [
+      "Dave McRae"
+    ]
+  },
+  {
+    "_id": "Snags Allen",
+    "names": [
+      "Snags Allen"
+    ]
+  },
+  {
+    "_id": "John Coppola",
+    "names": [
+      "John Coppola"
+    ]
+  },
+  {
+    "_id": "Andy Peele",
+    "names": [
+      "Andy Peele"
+    ]
+  },
+  {
+    "_id": "Danny Stiles",
+    "names": [
+      "Danny Stiles"
+    ]
+  },
+  {
+    "_id": "Jimmy Cook",
+    "names": [
+      "Jimmy Cook"
+    ]
+  },
+  {
+    "_id": "Roger Pemberton",
+    "names": [
+      "Roger Pemberton"
+    ]
+  },
+  {
+    "_id": "Don Michaels",
+    "names": [
+      "Don Michaels"
+    ]
+  },
+  {
+    "_id": "Charlie Dixon",
+    "names": [
+      "Charlie Dixon"
+    ]
+  },
+  {
+    "_id": "Frank Teschemacher",
+    "names": [
+      "Frank Teschemacher"
+    ]
+  },
+  {
+    "_id": "Joe Sullivan (jazz pianist)",
+    "names": [
+      "Joe Sullivan"
+    ],
+    "disambiguation": "Pianist with the Jungle Kings"
+  },
+  {
+    "_id": "Jim Lannigan",
+    "names": [
+      "Jim Lannigan"
+    ]
+  },
+  {
+    "_id": "Mario Bauza",
+    "names": [
+      "Mario Bauza"
+    ]
+  },
+  {
+    "_id": "Lammar Wright",
+    "names": [
+      "Lammar Wright"
+    ]
+  },
+  {
+    "_id": "De Priest Wheeler",
+    "names": [
+      "De Priest Wheeler"
+    ]
+  },
+  {
+    "_id": "Andrew Brown",
+    "names": [
+      "Andrew Brown"
+    ]
+  },
+  {
+    "_id": "Chauncey Haughton",
+    "names": [
+      "Chauncey Haughton"
+    ]
+  },
+  {
+    "_id": "Bennie Payne",
+    "names": [
+      "Bennie Payne"
+    ]
+  },
+  {
+    "_id": "Kenny Drew",
+    "names": [
+      "Kenny Drew"
+    ]
+  },
+  {
+    "_id": "Bill Doggett",
+    "names": [
+      "Bill Doggett"
+    ]
+  },
+  {
+    "_id": "Dick Clark",
+    "names": [
+      "Dick Clark"
+    ]
+  },
+  {
+    "_id": "Bill Dillard",
+    "names": [
+      "Bill Dillard"
+    ]
+  },
+  {
+    "_id": "Eddie Mallory",
+    "names": [
+      "Eddie Mallory"
+    ]
+  },
+  {
+    "_id": "Glyn Pacque",
+    "names": [
+      "Glyn Pacque"
+    ]
+  },
+  {
+    "_id": "Wayman Carver",
+    "names": [
+      "Wayman Carver"
+    ]
+  },
+  {
+    "_id": "Johnny Russell",
+    "names": [
+      "Johnny Russell"
+    ]
+  },
+  {
+    "_id": "Ernest \"Bass\" Hill",
+    "names": [
+      "Ernest \"Bass\" Hill"
+    ]
+  },
+  {
+    "_id": "Joe Smith",
+    "names": [
+      "Joe Smith"
+    ]
+  },
+  {
+    "_id": "Jimmy Harrison",
+    "names": [
+      "Jimmy Harrison"
+    ]
+  },
+  {
+    "_id": "June Coles",
+    "names": [
+      "June Coles"
+    ]
+  },
+  {
+    "_id": "Don Pasquall",
+    "names": [
+      "Don Pasquall"
+    ]
+  },
+  {
+    "_id": "Kaiser Marshall",
+    "names": [
+      "Kaiser Marshall"
+    ]
+  },
+  {
+    "_id": "Buddy Tate",
+    "names": [
+      "Buddy Tate"
+    ]
+  },
+  {
+    "_id": "Charlie Smith",
+    "names": [
+      "Charlie Smith"
+    ]
+  },
+  {
+    "_id": "Jimmy O'Bryant",
+    "names": [
+      "Jimmy O'Bryant"
+    ]
+  },
+  {
+    "_id": "Priscilla Stewart",
+    "names": [
+      "Priscilla Stewart"
+    ]
+  },
+  {
+    "_id": "Joe Venuti",
+    "names": [
+      "Joe Venuti"
+    ]
+  },
+  {
+    "_id": "Henry Burbig",
+    "names": [
+      "Henry Burbig"
+    ]
+  },
+  {
+    "_id": "Buddy Weed",
+    "names": [
+      "Buddy Weed"
+    ]
+  },
+  {
+    "_id": "Georgia Gibbs",
+    "names": [
+      "Georgia Gibbs"
     ]
   }
 ]
