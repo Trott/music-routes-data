@@ -1,5 +1,12 @@
 # Changelog
 
+## [6.23.1](https://github.com/Trott/music-routes-data/compare/v6.23.0...v6.23.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* add data ([80b7df3](https://github.com/Trott/music-routes-data/commit/80b7df30a796b74db339fe43fe906d7cad989718))
+
 ## [6.23.0](https://github.com/Trott/music-routes-data/compare/v6.22.12...v6.23.0) (2026-12-29)
 
 
