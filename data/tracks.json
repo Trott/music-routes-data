@@ -373947,5 +373947,37 @@
         ]
       }
     ]
+  },
+  {
+    "_id": "17392",
+    "names": [
+      "Blue Skies"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Preservation Hall Jazz Band"
+        ]
+      },
+      {
+        "names": [
+          "Pete Seeger"
+        ]
+      },
+      {
+        "names": [
+          "Tao Rodríguez-Seeger"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Preservation: An Album to Benefit Preservation Hall & the Preservation Hall Music Outreach Program"
+        ]
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=8MtLgAqIIRQ",
+    "embedUrl": "https://www.youtube.com/embed/8MtLgAqIIRQ"
   }
 ]
