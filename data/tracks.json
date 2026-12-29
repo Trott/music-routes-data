@@ -373979,5 +373979,49 @@
     ],
     "url": "https://www.youtube.com/watch?v=8MtLgAqIIRQ",
     "embedUrl": "https://www.youtube.com/embed/8MtLgAqIIRQ"
+  },
+  {
+    "_id": "17393",
+    "names": [
+      "Japanese Cowboy (Live in Santa Monica, CA, 10/96)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Ween"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Paintin' the Town Brown (Ween Live '90-'98)"
+        ]
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=vJ73OHn0P0s",
+    "embedUrl": "https://www.youtube.com/embed/vJ73OHn0P0s"
+  },
+  {
+    "_id": "17394",
+    "names": [
+      "Timber Trail"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Don McLean"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "The Western Album"
+        ]
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=7Ur7hnlZTzM",
+    "embedUrl": "https://www.youtube.com/embed/7Ur7hnlZTzM"
   }
 ]
