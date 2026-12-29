@@ -1,5 +1,15 @@
 # Changelog
 
+## [6.23.3](https://github.com/Trott/music-routes-data/compare/v6.23.2...v6.23.3) (2026-12-29)
+
+
+### Bug Fixes
+
+* add data ([1ba2238](https://github.com/Trott/music-routes-data/commit/1ba2238b44f0b426a1d969adaae7e238af7c59c2))
+* add data ([dfd6eef](https://github.com/Trott/music-routes-data/commit/dfd6eefa86360be22460c81b74e91cbd459d488e))
+* add data ([ccabf27](https://github.com/Trott/music-routes-data/commit/ccabf272e5d9ddc40eb3b1015167cdc0d865f13a))
+* add url/embedUrl ([121aeed](https://github.com/Trott/music-routes-data/commit/121aeedb5c059ffb0c0c6d8976efcef4c8b37b13))
+
 ## [6.23.2](https://github.com/Trott/music-routes-data/compare/v6.23.1...v6.23.2) (2026-12-29)
 
 
