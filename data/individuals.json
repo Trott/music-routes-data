@@ -10981,7 +10981,8 @@
     "_id": "Tom Hamilton",
     "names": [
       "Tom Hamilton"
-    ]
+    ],
+    "disambiguation": "Bassist with Aerosmith"
   },
   {
     "_id": "Rick Dufay",
@@ -99151,6 +99152,86 @@
     "_id": "Paul Halley",
     "names": [
       "Paul Halley"
+    ]
+  },
+  {
+    "_id": "Scott Metzger",
+    "names": [
+      "Scott Metzger"
+    ]
+  },
+  {
+    "_id": "Tom Hamilton (guitarist)",
+    "names": [
+      "Tom Hamilton"
+    ],
+    "disambiguation": "Guitarist with Joe Russo’s Almost Dead"
+  },
+  {
+    "_id": "Mike Gamble",
+    "names": [
+      "Mike Gamble"
+    ]
+  },
+  {
+    "_id": "Marty Ehrlich",
+    "names": [
+      "Marty Ehrlich"
+    ]
+  },
+  {
+    "_id": "Michael Kammers",
+    "names": [
+      "Michael Kammers"
+    ]
+  },
+  {
+    "_id": "Jonathan Talbott",
+    "names": [
+      "Jonathan Talbott"
+    ]
+  },
+  {
+    "_id": "Terence Murren",
+    "names": [
+      "Terence Murren"
+    ]
+  },
+  {
+    "_id": "Otto Hauser",
+    "names": [
+      "Otto Hauser"
+    ]
+  },
+  {
+    "_id": "Sanda Weigl",
+    "names": [
+      "Sanda Weigl"
+    ]
+  },
+  {
+    "_id": "Rutha Mae Harris",
+    "names": [
+      "Rutha Mae Harris"
+    ]
+  },
+  {
+    "_id": "Bernice Johnson Reagon",
+    "names": [
+      "Bernice Johnson Reagon",
+      "Bernice Johnson"
+    ]
+  },
+  {
+    "_id": "Charles Neblett",
+    "names": [
+      "Charles Neblett"
+    ]
+  },
+  {
+    "_id": "Cordell Reagon",
+    "names": [
+      "Cordell Reagon"
     ]
   }
 ]

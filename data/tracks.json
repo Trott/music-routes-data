@@ -373792,5 +373792,133 @@
     ],
     "url": "https://paulwinter.bandcamp.com/track/bright-angel-4",
     "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=2036342045/size=large/tracklist=false/artwork=small/"
+  },
+  {
+    "_id": "17385",
+    "names": [
+      "A Hard Rain's A-Gonna Fall (Live)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Joe Russo's Almost Dead"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Live at the Fox Theater, Oakland, November 12, 2016"
+        ]
+      }
+    ],
+    "url": "https://archive.org/details/jrad2016-11-12.cmc621.sbd.matrix.flac24"
+  },
+  {
+    "_id": "17386",
+    "names": [
+      "Bitches Brew, Live from Helsinki Hudson"
+    ],
+    "artists": [
+      {
+        "names": [
+          "The Voodoo Orchestra North"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Live at Club Helsinki Hudson, August 19, 2013"
+        ]
+      }
+    ],
+    "url": "https://wavefarm.org/wf/archive/rj0swy"
+  },
+  {
+    "_id": "17387",
+    "names": [
+      "Trenule Masina"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Sanda Weigl"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Gypsy Killer"
+        ]
+      }
+    ],
+    "url": "https://sandaweigl.bandcamp.com/track/trenule-masina",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=1932224069/size=large/tracklist=false/artwork=small/"
+  },
+  {
+    "_id": "17388",
+    "names": [
+      "This Land Is Your Land (Live)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Pete Seeger"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Farm Aid 2013"
+        ]
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=mt9jWoXmrLw",
+    "embedUrl": "https://www.youtube.com/embed/mt9jWoXmrLw"
+  },
+  {
+    "_id": "17389",
+    "names": [
+      "Blowin' in the Wind (Live)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bob Dylan"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Evening Concerts: Newport Folk Festival 1963"
+        ]
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=q8pRCi9zS7c",
+    "embedUrl": "https://www.youtube.com/embed/q8pRCi9zS7c"
+  },
+  {
+    "_id": "17390",
+    "names": [
+      "Trouble in Mind"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Jorma Kaukonen"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "River of Time"
+        ]
+      }
+    ]
   }
 ]
