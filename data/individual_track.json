@@ -438606,5 +438606,45 @@
     "credits": [
       "drums"
     ]
+  },
+  {
+    "individual_id": "Jorma Kaukonen",
+    "track_id": "17391",
+    "credits": [
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Jack Casady",
+    "track_id": "17391",
+    "credits": [
+      "bass"
+    ]
+  },
+  {
+    "individual_id": "Barry Mitterhoff",
+    "track_id": "17391"
+  },
+  {
+    "individual_id": "Jim Lauderdale",
+    "track_id": "17391",
+    "credits": [
+      "acoustic guitar",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "G.E. Smith",
+    "track_id": "17391",
+    "credits": [
+      "acoustic guitar"
+    ]
+  },
+  {
+    "individual_id": "Charlie Musselwhite",
+    "track_id": "17391",
+    "credits": [
+      "harmonica"
+    ]
   }
 ]
