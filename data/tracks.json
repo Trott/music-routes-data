@@ -373644,5 +373644,153 @@
     ],
     "url": "https://paulwinter.bandcamp.com/track/conquistador",
     "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=3922257904/size=large/tracklist=false/artwork=small/"
+  },
+  {
+    "_id": "17378",
+    "names": [
+      "I Know You Rider (Live)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Jorma Kaukonen"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "2013-02-05 Sweetwater Music Hall, Mill Valley, CA (Live)"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "17379",
+    "names": [
+      "This Land Is Your Land"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bruce Springsteen, Pete Seeger and Tao Rodríguez-Seeger"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "We Are One: The Obama Inaugural Celebration at the Lincoln Memorial"
+        ]
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=pJ7nEg1s6qU",
+    "embedUrl": "https://www.youtube.com/embed/pJ7nEg1s6qU"
+  },
+  {
+    "_id": "17380",
+    "names": [
+      "Linda Paloma"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Bruce Springsteen and Patti Scialfa"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Looking Into You: A Tribute to Jackson Browne"
+        ]
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=1kSCXcjw7ek",
+    "embedUrl": "https://www.youtube.com/embed/1kSCXcjw7ek"
+  },
+  {
+    "_id": "17381",
+    "names": [
+      "Prestidigitation"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Marco Benevento"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Live at Tonic"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "17382",
+    "names": [
+      "The Weathermen"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Marco Benevento"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Live at Tonic"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "17383",
+    "names": [
+      "Locked Out of Heaven"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Omaha Diner"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Omaha Diner"
+        ]
+      }
+    ],
+    "url": "https://charliehunter1.bandcamp.com/track/locked-out-of-heaven",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=2728535916/size=large/tracklist=false/artwork=small/"
+  },
+  {
+    "_id": "17384",
+    "names": [
+      "Bright Angel"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Paul McCandless with the Paul Winter Consort"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Morning Sun: Adventures with Oboe"
+        ]
+      }
+    ],
+    "url": "https://paulwinter.bandcamp.com/track/bright-angel-4",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=2036342045/size=large/tracklist=false/artwork=small/"
   }
 ]
