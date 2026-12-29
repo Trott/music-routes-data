@@ -1,5 +1,17 @@
 # Changelog
 
+## [6.23.0](https://github.com/Trott/music-routes-data/compare/v6.22.12...v6.23.0) (2026-12-29)
+
+
+### Features
+
+* add gordon bok ([1e93c9e](https://github.com/Trott/music-routes-data/commit/1e93c9e210b7b47f9344c162fa0f37fddab0d2c5))
+
+
+### Bug Fixes
+
+* update 3.0 info ([7a67672](https://github.com/Trott/music-routes-data/commit/7a67672401e2deb9c0fa97b3179ac69ce63a6eee))
+
 ## [6.22.12](https://github.com/Trott/music-routes-data/compare/v6.22.11...v6.22.12) (2026-12-28)
 
 
