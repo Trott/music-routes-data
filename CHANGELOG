@@ -1,5 +1,16 @@
 # Changelog
 
+## [6.23.5](https://github.com/Trott/music-routes-data/compare/v6.23.4...v6.23.5) (2026-12-30)
+
+
+### Bug Fixes
+
+* add Bacon Brothers URLs ([3c13424](https://github.com/Trott/music-routes-data/commit/3c1342459829c3f742a6fffb15738d3e6c1f911f))
+* add Dylan URLs ([3dbb53f](https://github.com/Trott/music-routes-data/commit/3dbb53f030a9f0d62c695a66263dea829a955fdf))
+* add more URLs ([6133513](https://github.com/Trott/music-routes-data/commit/6133513f55fe7a9f9f93f21062b8f416e7053eb5))
+* add URLs ([84ac08a](https://github.com/Trott/music-routes-data/commit/84ac08ac238face403f379dcae0adba5f1e359e6))
+* add URLs for some classic releases ([0ef9738](https://github.com/Trott/music-routes-data/commit/0ef9738dc6821682607576f9d572bb945c736344))
+
 ## [6.23.4](https://github.com/Trott/music-routes-data/compare/v6.23.3...v6.23.4) (2026-12-29)
 
 
