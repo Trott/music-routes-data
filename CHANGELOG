@@ -1,5 +1,17 @@
 # Changelog
 
+## [6.24.0](https://github.com/Trott/music-routes-data/compare/v6.23.6...v6.24.0) (2026-12-31)
+
+
+### Features
+
+* add Larry Kreisberg ([f729275](https://github.com/Trott/music-routes-data/commit/f72927596ba3a9b7ce06dc762c35c2b339b570c6))
+
+
+### Bug Fixes
+
+* expand peter bernstein ([9b8b48c](https://github.com/Trott/music-routes-data/commit/9b8b48cd51e673c6bfc9b651f9881db6b1275c6d))
+
 ## [6.23.6](https://github.com/Trott/music-routes-data/compare/v6.23.5...v6.23.6) (2026-12-30)
 
 
