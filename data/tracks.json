@@ -92742,7 +92742,8 @@
           "An Observer"
         ]
       }
-    ]
+    ],
+    "url": "https://alonetone.com/anu/playlists/an-observer-an-observer/brown-study.mp3"
   },
   {
     "_id": "4299",
@@ -92762,7 +92763,8 @@
           "An Observer"
         ]
       }
-    ]
+    ],
+    "url": "https://alonetone.com/anu/playlists/an-observer-an-observer/seven-corners.mp3"
   },
   {
     "_id": "4300",
@@ -92782,7 +92784,8 @@
           "An Observer"
         ]
       }
-    ]
+    ],
+    "url": "https://alonetone.com/anu/playlists/an-observer-an-observer/comedown.mp3"
   },
   {
     "_id": "4301",
@@ -92802,7 +92805,8 @@
           "An Observer"
         ]
       }
-    ]
+    ],
+    "url": "https://alonetone.com/anu/playlists/an-observer-an-observer/overwhelmed.mp3"
   },
   {
     "_id": "4302",
@@ -92822,7 +92826,8 @@
           "An Observer"
         ]
       }
-    ]
+    ],
+    "url": "https://alonetone.com/anu/playlists/an-observer-an-observer/hibernia.mp3"
   },
   {
     "_id": "4303",
@@ -92842,7 +92847,8 @@
           "An Observer"
         ]
       }
-    ]
+    ],
+    "url": "https://alonetone.com/anu/playlists/an-observer-an-observer/by-degrees.mp3"
   },
   {
     "_id": "4304",
@@ -384496,5 +384502,47 @@
       }
     ],
     "url": "https://archive.org/details/LosLobos2024-09-07.flac16-schoepsmk4/loslobos2024-09-07-mk4-t-15.flac"
+  },
+  {
+    "_id": "17781",
+    "names": [
+      "Float"
+    ],
+    "artists": [
+      {
+        "names": [
+          "An Observer"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "An Observer"
+        ]
+      }
+    ],
+    "url": "https://alonetone.com/anu/playlists/an-observer-an-observer/float.mp3"
+  },
+  {
+    "_id": "17782",
+    "names": [
+      "She Lost Her Mind"
+    ],
+    "artists": [
+      {
+        "names": [
+          "An Observer"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "An Observer"
+        ]
+      }
+    ],
+    "url": "https://alonetone.com/anu/playlists/an-observer-an-observer/she-lost-her-mind.mp3"
   }
 ]
