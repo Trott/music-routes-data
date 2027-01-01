@@ -3778,7 +3778,10 @@
   {
     "_id": "John \"J. R.\" Robinson",
     "names": [
-      "John \"J. R.\" Robinson"
+      "John \"J. R.\" Robinson",
+      "John Robinson",
+      "John \"JR\" Robinson",
+      "JR Robinson"
     ]
   },
   {
@@ -26210,7 +26213,8 @@
   {
     "_id": "Maxie Anderson",
     "names": [
-      "Maxie Anderson"
+      "Maxie Anderson",
+      "Maxi Anderson"
     ]
   },
   {
@@ -35831,7 +35835,8 @@
   {
     "_id": "Gonzales",
     "names": [
-      "Gonzales"
+      "Gonzales",
+      "Chilly Gonzales"
     ]
   },
   {
@@ -46591,7 +46596,9 @@
   {
     "_id": "Robert Kilgore",
     "names": [
-      "Robert Kilgore"
+      "Robert Kilgore",
+      "Robbie Kilgore",
+      "Robby Kilgore"
     ]
   },
   {
@@ -100814,6 +100821,502 @@
     "_id": "Sae Hashimoto",
     "names": [
       "Sae Hashimoto"
+    ]
+  },
+  {
+    "_id": "Bruce Swedien",
+    "names": [
+      "Bruce Swedien"
+    ]
+  },
+  {
+    "_id": "Tevin Campbell",
+    "names": [
+      "Tevin Campbell"
+    ]
+  },
+  {
+    "_id": "Gerald Albright",
+    "names": [
+      "Gerald Albright"
+    ]
+  },
+  {
+    "_id": "McKinley Brown",
+    "names": [
+      "McKinley Brown"
+    ]
+  },
+  {
+    "_id": "Chad Durio",
+    "names": [
+      "Chad Durio"
+    ]
+  },
+  {
+    "_id": "Kenneth Ford",
+    "names": [
+      "Kenneth Ford"
+    ]
+  },
+  {
+    "_id": "Jania Foxworth",
+    "names": [
+      "Jania Foxworth"
+    ]
+  },
+  {
+    "_id": "Reginale Green",
+    "names": [
+      "Reginale Green"
+    ]
+  },
+  {
+    "_id": "Kwame James",
+    "names": [
+      "Kwame James"
+    ]
+  },
+  {
+    "_id": "Alex Harris",
+    "names": [
+      "Alex Harris"
+    ]
+  },
+  {
+    "_id": "Tiffany Johnson",
+    "names": [
+      "Tiffany Johnson"
+    ]
+  },
+  {
+    "_id": "Donovan McCrary",
+    "names": [
+      "Donovan McCrary"
+    ]
+  },
+  {
+    "_id": "Tyren Perry",
+    "names": [
+      "Tyren Perry"
+    ]
+  },
+  {
+    "_id": "Shane Shoaf",
+    "names": [
+      "Shane Shoaf"
+    ]
+  },
+  {
+    "_id": "Charity Young",
+    "names": [
+      "Charity Young"
+    ]
+  },
+  {
+    "_id": "LaLomie Washburn",
+    "names": [
+      "LaLomie Washburn"
+    ]
+  },
+  {
+    "_id": "Charles May",
+    "names": [
+      "Charles May"
+    ]
+  },
+  {
+    "_id": "Craig Huxley",
+    "names": [
+      "Craig Huxley"
+    ]
+  },
+  {
+    "_id": "Kasey Cisyk",
+    "names": [
+      "Kasey Cisyk"
+    ]
+  },
+  {
+    "_id": "Rini Kramer",
+    "names": [
+      "Rini Kramer"
+    ]
+  },
+  {
+    "_id": "Howard Hewett",
+    "names": [
+      "Howard Hewett"
+    ]
+  },
+  {
+    "_id": "Andrew Thomas",
+    "names": [
+      "Andrew Thomas"
+    ]
+  },
+  {
+    "_id": "Eddie Martinez",
+    "names": [
+      "Eddie Martinez"
+    ],
+    "disambiguation": "Guitarist on Steve Winwood’s Higher Love"
+  },
+  {
+    "_id": "David Frank",
+    "names": [
+      "David Frank"
+    ]
+  },
+  {
+    "_id": "Dan Hartman",
+    "names": [
+      "Dan Hartman"
+    ]
+  },
+  {
+    "_id": "Jocelyn Brown",
+    "names": [
+      "Jocelyn Brown"
+    ]
+  },
+  {
+    "_id": "Connie Harvey",
+    "names": [
+      "Connie Harvey"
+    ]
+  },
+  {
+    "_id": "Mark Stevens",
+    "names": [
+      "Mark Stevens"
+    ]
+  },
+  {
+    "_id": "Diva Gray",
+    "names": [
+      "Diva Gray"
+    ]
+  },
+  {
+    "_id": "Tony Maiden",
+    "names": [
+      "Tony Maiden"
+    ]
+  },
+  {
+    "_id": "Kevin Murphy",
+    "names": [
+      "Kevin Murphy"
+    ]
+  },
+  {
+    "_id": "Bobby Watson",
+    "names": [
+      "Bobby Watson"
+    ]
+  },
+  {
+    "_id": "Richard Heath",
+    "names": [
+      "Richard Heath"
+    ]
+  },
+  {
+    "_id": "Marcus Ryle",
+    "names": [
+      "Marcus Ryle"
+    ]
+  },
+  {
+    "_id": "Larry Jacobs",
+    "names": [
+      "Larry Jacobs"
+    ]
+  },
+  {
+    "_id": "Phil Perry",
+    "names": [
+      "Phil Perry"
+    ]
+  },
+  {
+    "_id": "Carlos Rios",
+    "names": [
+      "Carlos Rios"
+    ]
+  },
+  {
+    "_id": "Aaron Zigman",
+    "names": [
+      "Aaron Zigman"
+    ]
+  },
+  {
+    "_id": "David Cochrane",
+    "names": [
+      "David Cochrane"
+    ]
+  },
+  {
+    "_id": "Deborah Thomas",
+    "names": [
+      "Deborah Thomas"
+    ]
+  },
+  {
+    "_id": "Howard Kenny",
+    "names": [
+      "Howard Kenny"
+    ]
+  },
+  {
+    "_id": "Darrell Jones",
+    "names": [
+      "Darrell Jones"
+    ]
+  },
+  {
+    "_id": "Andrea Corr",
+    "names": [
+      "Andrea Corr"
+    ]
+  },
+  {
+    "_id": "Caroline Corr",
+    "names": [
+      "Caroline Corr"
+    ]
+  },
+  {
+    "_id": "Jim Corr",
+    "names": [
+      "Jim Corr"
+    ]
+  },
+  {
+    "_id": "Sharon Corr",
+    "names": [
+      "Sharon Corr"
+    ]
+  },
+  {
+    "_id": "Felipe Elgueta",
+    "names": [
+      "Felipe Elgueta"
+    ]
+  },
+  {
+    "_id": "Ramon Stagnaro",
+    "names": [
+      "Ramon Stagnaro"
+    ]
+  },
+  {
+    "_id": "Fred McFarlane",
+    "names": [
+      "Fred McFarlane"
+    ]
+  },
+  {
+    "_id": "Quinn",
+    "names": [
+      "Quinn"
+    ],
+    "disambiguation": "Percussionist on Daft Punk’s Random Access Memories"
+  },
+  {
+    "_id": "Giorgio Moroder",
+    "names": [
+      "Giorgio Moroder"
+    ]
+  },
+  {
+    "_id": "James Genus",
+    "names": [
+      "James Genus"
+    ]
+  },
+  {
+    "_id": "Kevin Maloney",
+    "names": [
+      "Kevin Maloney"
+    ]
+  },
+  {
+    "_id": "Frank DiLeo",
+    "names": [
+      "Frank DiLeo"
+    ]
+  },
+  {
+    "_id": "George Perilli",
+    "names": [
+      "George Perilli"
+    ]
+  },
+  {
+    "_id": "Bernie Chiaravalle",
+    "names": [
+      "Bernie Chiaravalle"
+    ]
+  },
+  {
+    "_id": "Tom Keane",
+    "names": [
+      "Tom Keane"
+    ]
+  },
+  {
+    "_id": "Jean Johnson",
+    "names": [
+      "Jean Johnson"
+    ]
+  },
+  {
+    "_id": "Von Faggett",
+    "names": [
+      "Von Faggett"
+    ]
+  },
+  {
+    "_id": "Gary Faggett",
+    "names": [
+      "Gary Faggett"
+    ]
+  },
+  {
+    "_id": "Louis Pardini",
+    "names": [
+      "Louis Pardini"
+    ]
+  },
+  {
+    "_id": "Roberto Noriega",
+    "names": [
+      "Roberto Noriega"
+    ]
+  },
+  {
+    "_id": "Gloria Augustus",
+    "names": [
+      "Gloria Augustus"
+    ]
+  },
+  {
+    "_id": "Janet Mims",
+    "names": [
+      "Janet Mims"
+    ]
+  },
+  {
+    "_id": "Jackie Gouche",
+    "names": [
+      "Jackie Gouche"
+    ]
+  },
+  {
+    "_id": "Patty Howard",
+    "names": [
+      "Patty Howard"
+    ]
+  },
+  {
+    "_id": "John Keane (drummer)",
+    "names": [
+      "John Keane"
+    ],
+    "disambiguation": "Drummer on Love Is On Our Side Again by Julio Iglesias"
+  },
+  {
+    "_id": "Kathleen Lenski",
+    "names": [
+      "Kathleen Lenski"
+    ]
+  },
+  {
+    "_id": "Karen Jones",
+    "names": [
+      "Karen Jones"
+    ]
+  },
+  {
+    "_id": "Sheldon Sanov",
+    "names": [
+      "Sheldon Sanov"
+    ]
+  },
+  {
+    "_id": "Renée Mandel",
+    "names": [
+      "Renée Mandel"
+    ]
+  },
+  {
+    "_id": "William Hybel",
+    "names": [
+      "William Hybel"
+    ]
+  },
+  {
+    "_id": "Robert Brosseau",
+    "names": [
+      "Robert Brosseau"
+    ]
+  },
+  {
+    "_id": "Alan de Veritch",
+    "names": [
+      "Alan de Veritch"
+    ]
+  },
+  {
+    "_id": "Dan Neufeld",
+    "names": [
+      "Dan Neufeld"
+    ]
+  },
+  {
+    "_id": "Mihail Zinovyev",
+    "names": [
+      "Mihail Zinovyev"
+    ]
+  },
+  {
+    "_id": "David Speltz",
+    "names": [
+      "David Speltz"
+    ]
+  },
+  {
+    "_id": "Glenn Garrett",
+    "names": [
+      "Glenn Garrett"
+    ]
+  },
+  {
+    "_id": "David Duke",
+    "names": [
+      "David Duke"
+    ]
+  },
+  {
+    "_id": "Brian O'Connor (horn player)",
+    "names": [
+      "Brian O'Connor"
+    ],
+    "disambiguation": "French horn player on Michael Bolton’s Yesterday"
+  },
+  {
+    "_id": "Miko Brando",
+    "names": [
+      "Miko Brando"
+    ]
+  },
+  {
+    "_id": "Letta Mbulu",
+    "names": [
+      "Letta Mbulu"
     ]
   }
 ]
