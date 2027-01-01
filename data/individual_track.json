@@ -452307,5 +452307,50 @@
   {
     "individual_id": "Ryan Kirk",
     "track_id": "17782"
+  },
+  {
+    "individual_id": "David Hidalgo",
+    "track_id": "17783",
+    "credits": [
+      "guitar",
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Louie Pérez",
+    "track_id": "17783",
+    "credits": [
+      "vocals"
+    ]
+  },
+  {
+    "individual_id": "Cesar Rosas",
+    "track_id": "17783",
+    "credits": [
+      "vocals",
+      "guitar"
+    ]
+  },
+  {
+    "individual_id": "Conrad Lozano",
+    "track_id": "17783",
+    "credits": [
+      "bass",
+      "background vocals"
+    ]
+  },
+  {
+    "individual_id": "Pete Thomas",
+    "track_id": "17783",
+    "credits": [
+      "drums"
+    ]
+  },
+  {
+    "individual_id": "Steve Berlin",
+    "track_id": "17783",
+    "credits": [
+      "reeds"
+    ]
   }
 ]
