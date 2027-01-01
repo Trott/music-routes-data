@@ -1,5 +1,12 @@
 # Changelog
 
+## [6.27.3](https://github.com/Trott/music-routes-data/compare/v6.27.2...v6.27.3) (2027-01-01)
+
+
+### Bug Fixes
+
+* move from flac to mp3 for better embeddability on the front end ([dc6d559](https://github.com/Trott/music-routes-data/commit/dc6d559a1ae35c51c8742b23565cff64df6567ec))
+
 ## [6.27.2](https://github.com/Trott/music-routes-data/compare/v6.27.1...v6.27.2) (2027-01-01)
 
 
