@@ -387084,5 +387084,70 @@
         ]
       }
     ]
+  },
+  {
+    "_id": "17903",
+    "names": [
+      "Bright Moments / Song for Brother Rahsaan"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Avotcja & Modúpue"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Live at Bird & Beckett, April 11, 2015"
+        ]
+      }
+    ],
+    "url": "https://avotcja.org/wp-content/uploads/2021/01/Bright-Moments-Avotcja-with-Friends-at-Bird-n-Beckett.mp4"
+  },
+  {
+    "_id": "17904",
+    "names": [
+      "Avotcja + Modúpue"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Avotcja & Modúpue"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Live at Bird & Beckett, July 30, 2021"
+        ]
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=8gu7Ou1VQWA",
+    "embedUrl": "https://www.youtube.com/embed/8gu7Ou1VQWA"
+  },
+  {
+    "_id": "17905",
+    "names": [
+      "Avotcja & Modúpue"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Avotcja & Modúpue"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Live at Bird & Beckett, January 4, 2026"
+        ]
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=dvc_gvBM8MY",
+    "embedUrl": "https://www.youtube.com/embed/dvc_gvBM8MY"
   }
 ]
