@@ -46003,7 +46003,9 @@
           "Graceland"
         ]
       }
-    ]
+    ],
+    "url": "https://open.spotify.com/track/5fXlc2Q3q8zUqknfvdk77M",
+    "embedUrl": "https://open.spotify.com/embed/track/5fXlc2Q3q8zUqknfvdk77M"
   },
   {
     "_id": "2122",
@@ -384566,5 +384568,103 @@
     ],
     "url": "https://open.spotify.com/track/2JxHZfZM0ysnwPDefDl8Mz",
     "embedUrl": "https://open.spotify.com/embed/track/2JxHZfZM0ysnwPDefDl8Mz"
+  },
+  {
+    "_id": "17784",
+    "names": [
+      "A Soldier's Story (Radio Play)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "Dave Soldier"
+        ]
+      },
+      {
+        "names": [
+          "Kurt Vonnegut"
+        ]
+      },
+      {
+        "names": [
+          "Richard Auldon Clark"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "Dave Soldier with Kurt Vonnegut"
+        ]
+      }
+    ],
+    "url": "https://davesoldier.bandcamp.com/track/a-soldiers-story-radio-play",
+    "embedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=2821596944/size=large/tracklist=false/artwork=small/"
+  },
+  {
+    "_id": "17785",
+    "names": [
+      "Daphne"
+    ],
+    "artists": [
+      {
+        "names": [
+          "1 Giant Leap"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "1 Giant Leap"
+        ]
+      }
+    ],
+    "url": "https://open.spotify.com/track/54e78iDGE2DMtS8Y4KsjKh",
+    "embedUrl": "https://open.spotify.com/embed/track/54e78iDGE2DMtS8Y4KsjKh"
+  },
+  {
+    "_id": "17786",
+    "names": [
+      "Racing Away"
+    ],
+    "artists": [
+      {
+        "names": [
+          "1 Giant Leap"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "1 Giant Leap"
+        ]
+      }
+    ],
+    "url": "https://open.spotify.com/track/1mj8eZGdXOaf847V1kY8ga",
+    "embedUrl": "https://open.spotify.com/embed/track/1mj8eZGdXOaf847V1kY8ga"
+  },
+  {
+    "_id": "17787",
+    "names": [
+      "My Culture (We Love This Mix)"
+    ],
+    "artists": [
+      {
+        "names": [
+          "1 Giant Leap"
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "names": [
+          "My Culture"
+        ]
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=DBwBJ-xO1dY",
+    "embedUrl": "https://www.youtube.com/embed/DBwBJ-xO1dY"
   }
 ]
