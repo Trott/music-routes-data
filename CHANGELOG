@@ -1,5 +1,21 @@
 # Changelog
 
+## [6.28.0](https://github.com/Trott/music-routes-data/compare/v6.27.4...v6.28.0) (2027-01-02)
+
+
+### Features
+
+* add Avotcja ([a0dcf62](https://github.com/Trott/music-routes-data/commit/a0dcf6267be9c7944a896be0e304a66240747bd1))
+* add Kurt Vonnegut ([34d81ca](https://github.com/Trott/music-routes-data/commit/34d81ca03bc9dea8a2e1ddae8d2dc21f846c54a4))
+* add Noel Jewkes ([3476910](https://github.com/Trott/music-routes-data/commit/347691086e829f0d15d1f425b08586ec31b0ce3f))
+
+
+### Bug Fixes
+
+* add Craig handy ([ed1a73c](https://github.com/Trott/music-routes-data/commit/ed1a73c874814757df6fbdd711fd003d48307e1b))
+* expand Avotcja ([31f6aac](https://github.com/Trott/music-routes-data/commit/31f6aac1f6aa916d03125fa2f9ee1fe44545217b))
+* expand dr lonnie smith ([068d911](https://github.com/Trott/music-routes-data/commit/068d9119e1374e5b283942ee2f7a9ea5477a9cb1))
+
 ## [6.27.4](https://github.com/Trott/music-routes-data/compare/v6.27.3...v6.27.4) (2027-01-01)
 
 
